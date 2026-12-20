@@ -1,0 +1,1885 @@
+{
+  "comparison_sha256": "ee87d55d763b721024a45a5ebe44f5a33b289abc153d3f8350758de76f68de25",
+  "mujoco": "3.3.0",
+  "numpy": "2.3.5",
+  "hz": 1000,
+  "scope": "Replay of existing CP2 inputs, no new scored attempts.",
+  "pad_height_definition": "Minimum world Z of each pad box minus the fixture top when that box overlaps the fixture in XY. Conservative lower bound. Null means no projected overlap. Frame uses the two load-bearing strips.",
+  "sensitivity_definition": "Filter recorded successes by a stricter shaft/rim depth limit without changing contacts or rerunning a stiffer model.",
+  "runs": {
+    "solar_pcb": {
+      "attempts": 10,
+      "success": 10,
+      "replay_matches": true,
+      "successes_both_faces": 10,
+      "trials": [
+        {
+          "name": "case_01",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016427292917305204,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4590189282774375,
+                "at_ms": 11279,
+                "geom": "left_pad1",
+                "overlap_ms": 2202
+              },
+              "right": {
+                "min_mm": 0.4547245353937086,
+                "at_ms": 11294,
+                "geom": "right_pad1",
+                "overlap_ms": 2920
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4590189282774375,
+                "at_ms": 11279,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.4547245353937086,
+                "at_ms": 11294,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.01817548743733606,
+            "upper": 0.01817559802121816
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_02",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01644218638985846,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4589368615110132,
+                "at_ms": 11282,
+                "geom": "left_pad1",
+                "overlap_ms": 1982
+              },
+              "right": {
+                "min_mm": 0.4546425106654439,
+                "at_ms": 11291,
+                "geom": "right_pad1",
+                "overlap_ms": 2905
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.458936861511013,
+                "at_ms": 11282,
+                "geom": "left_pad1",
+                "overlap_ms": 5938
+              },
+              "right": {
+                "min_mm": 3.454642510665444,
+                "at_ms": 11291,
+                "geom": "right_pad1",
+                "overlap_ms": 5938
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.021042150785663027,
+            "upper": 0.021042358127200473
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_03",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01641926234983231,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4588761466826341,
+                "at_ms": 11260,
+                "geom": "left_pad1",
+                "overlap_ms": 2690
+              },
+              "right": {
+                "min_mm": 0.45492354172387195,
+                "at_ms": 11259,
+                "geom": "right_pad1",
+                "overlap_ms": 2305
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.458876146682634,
+                "at_ms": 11260,
+                "geom": "left_pad1",
+                "overlap_ms": 5938
+              },
+              "right": {
+                "min_mm": 3.454923541723872,
+                "at_ms": 11259,
+                "geom": "right_pad1",
+                "overlap_ms": 5938
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.017371968421521274,
+            "upper": 0.017371936454533138
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_04",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01643456419964702,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.45894904347916565,
+                "at_ms": 11274,
+                "geom": "left_pad1",
+                "overlap_ms": 1983
+              },
+              "right": {
+                "min_mm": 0.4546009972074998,
+                "at_ms": 11274,
+                "geom": "right_pad1",
+                "overlap_ms": 2935
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4589490434791657,
+                "at_ms": 11274,
+                "geom": "left_pad1",
+                "overlap_ms": 5969
+              },
+              "right": {
+                "min_mm": 3.4546009972075,
+                "at_ms": 11274,
+                "geom": "right_pad1",
+                "overlap_ms": 5969
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.020863610330681362,
+            "upper": 0.020863820808240948
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_05",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016412520996038446,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4590624156878249,
+                "at_ms": 11260,
+                "geom": "left_pad1",
+                "overlap_ms": 2719
+              },
+              "right": {
+                "min_mm": 0.45506106791178524,
+                "at_ms": 11259,
+                "geom": "right_pad1",
+                "overlap_ms": 2303
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.459062415687825,
+                "at_ms": 11260,
+                "geom": "left_pad1",
+                "overlap_ms": 5969
+              },
+              "right": {
+                "min_mm": 3.4550610679117852,
+                "at_ms": 11259,
+                "geom": "right_pad1",
+                "overlap_ms": 5969
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.01724142141473367,
+            "upper": 0.017241412391544756
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_06",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01643852127683064,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.45893857341673794,
+                "at_ms": 11282,
+                "geom": "left_pad1",
+                "overlap_ms": 1983
+              },
+              "right": {
+                "min_mm": 0.45461459930261583,
+                "at_ms": 11282,
+                "geom": "right_pad1",
+                "overlap_ms": 2920
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.458938573416738,
+                "at_ms": 11282,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.454614599302616,
+                "at_ms": 11282,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.0208460800846757,
+            "upper": 0.020846290504463606
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_07",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01641603902140627,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.45897628833829174,
+                "at_ms": 11260,
+                "geom": "left_pad1",
+                "overlap_ms": 2704
+              },
+              "right": {
+                "min_mm": 0.4549984221233814,
+                "at_ms": 11259,
+                "geom": "right_pad1",
+                "overlap_ms": 2304
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4589762883382917,
+                "at_ms": 11260,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.4549984221233814,
+                "at_ms": 11259,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.017296414479779646,
+            "upper": 0.017296394644302892
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_08",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016430727914093102,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4589610530273873,
+                "at_ms": 11285,
+                "geom": "left_pad1",
+                "overlap_ms": 2138
+              },
+              "right": {
+                "min_mm": 0.45466393144202755,
+                "at_ms": 11285,
+                "geom": "right_pad1",
+                "overlap_ms": 2905
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4589610530273873,
+                "at_ms": 11285,
+                "geom": "left_pad1",
+                "overlap_ms": 5938
+              },
+              "right": {
+                "min_mm": 3.4546639314420275,
+                "at_ms": 11285,
+                "geom": "right_pad1",
+                "overlap_ms": 5938
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.018431756043148347,
+            "upper": 0.01843185920196057
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_09",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016423557637929777,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.45904186446549033,
+                "at_ms": 11283,
+                "geom": "left_pad1",
+                "overlap_ms": 2275
+              },
+              "right": {
+                "min_mm": 0.4547140225288686,
+                "at_ms": 11290,
+                "geom": "right_pad1",
+                "overlap_ms": 2935
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4590418644654903,
+                "at_ms": 11283,
+                "geom": "left_pad1",
+                "overlap_ms": 5969
+              },
+              "right": {
+                "min_mm": 3.4547140225288686,
+                "at_ms": 11290,
+                "geom": "right_pad1",
+                "overlap_ms": 5969
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.018558070767129047,
+            "upper": 0.01855818614914447
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "case_10",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01642337252611101,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4589742252579754,
+                "at_ms": 11289,
+                "geom": "left_pad1",
+                "overlap_ms": 2693
+              },
+              "right": {
+                "min_mm": 0.4546710091014319,
+                "at_ms": 11289,
+                "geom": "right_pad1",
+                "overlap_ms": 2361
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4589742252579754,
+                "at_ms": 11289,
+                "geom": "left_pad1",
+                "overlap_ms": 5945
+              },
+              "right": {
+                "min_mm": 3.454671009101432,
+                "at_ms": 11289,
+                "geom": "right_pad1",
+                "overlap_ms": 5945
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.018006343263642928,
+            "upper": 0.01800638762230631
+          },
+          "both_faces_in_tolerance": true
+        }
+      ],
+      "controls": [
+        {
+          "name": "miss_x",
+          "samples": 3337,
+          "success": false,
+          "failure": "collision",
+          "last_phase": "descend",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.0021528253508078937,
+              "pair": [
+                "left_pad1",
+                "pcb"
+              ],
+              "at_ms": 3337,
+              "phase": "descend"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": null,
+              "right": null
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": null,
+              "right": null
+            }
+          },
+          "verify_ms": 0,
+          "hole_max_mm": null,
+          "both_faces_in_tolerance": false
+        },
+        {
+          "name": "bias_x",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.0164487987008807,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4537899987360845,
+                "at_ms": 11255,
+                "geom": "left_pad1",
+                "overlap_ms": 2689
+              },
+              "right": {
+                "min_mm": 0.4485499721096744,
+                "at_ms": 11211,
+                "geom": "right_pad1",
+                "overlap_ms": 2709
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4537899987360845,
+                "at_ms": 11255,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.4485499721096744,
+                "at_ms": 11211,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.018761725700088532,
+            "upper": 0.018761831684822858
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "bias_y",
+          "samples": 14000,
+          "success": false,
+          "failure": "unstable_seat",
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01642696116884607,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4585721291525928,
+                "at_ms": 11266,
+                "geom": "left_pad1",
+                "overlap_ms": 2197
+              },
+              "right": {
+                "min_mm": 0.45370286115381475,
+                "at_ms": 11266,
+                "geom": "right_pad1",
+                "overlap_ms": 2921
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.458572129152593,
+                "at_ms": 11266,
+                "geom": "left_pad1",
+                "overlap_ms": 5954
+              },
+              "right": {
+                "min_mm": 3.4537028611538148,
+                "at_ms": 11266,
+                "geom": "right_pad1",
+                "overlap_ms": 5954
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.5045077318501836,
+            "upper": 0.5045084310176712
+          },
+          "both_faces_in_tolerance": false
+        },
+        {
+          "name": "fine_x",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016436026013965665,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4569385616378909,
+                "at_ms": 11268,
+                "geom": "left_pad1",
+                "overlap_ms": 2697
+              },
+              "right": {
+                "min_mm": 0.45229866201302116,
+                "at_ms": 11268,
+                "geom": "right_pad1",
+                "overlap_ms": 2921
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.456938561637891,
+                "at_ms": 11268,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.452298662013021,
+                "at_ms": 11268,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.018875524506003997,
+            "upper": 0.018875658793382634
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "fine_y",
+          "samples": 14000,
+          "success": false,
+          "failure": "alignment",
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016427226654738582,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4589347840185525,
+                "at_ms": 11280,
+                "geom": "left_pad1",
+                "overlap_ms": 2203
+              },
+              "right": {
+                "min_mm": 0.4545399641310439,
+                "at_ms": 11280,
+                "geom": "right_pad1",
+                "overlap_ms": 2920
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.4589347840185525,
+                "at_ms": 11280,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.454539964131044,
+                "at_ms": 11280,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.10576601517846981,
+            "upper": 0.10576643112060616
+          },
+          "both_faces_in_tolerance": false
+        },
+        {
+          "name": "high_rail",
+          "samples": 10631,
+          "success": false,
+          "failure": "collision",
+          "last_phase": "seat",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.016427292917305204,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 2.4552620974507207,
+                "at_ms": 10631,
+                "geom": "left_pad1",
+                "overlap_ms": 1530
+              },
+              "right": {
+                "min_mm": 2.4509139948365544,
+                "at_ms": 10631,
+                "geom": "right_pad1",
+                "overlap_ms": 2148
+              }
+            },
+            "rail": {
+              "top_z_mm": 48.0,
+              "left": {
+                "min_mm": 0.45526209745072066,
+                "at_ms": 10631,
+                "geom": "left_pad1",
+                "overlap_ms": 2584
+              },
+              "right": {
+                "min_mm": 0.45091399483655437,
+                "at_ms": 10631,
+                "geom": "right_pad1",
+                "overlap_ms": 2584
+              }
+            }
+          },
+          "verify_ms": 0,
+          "hole_max_mm": null,
+          "both_faces_in_tolerance": false
+        },
+        {
+          "name": "open_hand",
+          "samples": 4550,
+          "success": false,
+          "failure": "no_grasp",
+          "last_phase": "grasp",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022346,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": null,
+              "right": null
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": null,
+              "right": null
+            }
+          },
+          "verify_ms": 0,
+          "hole_max_mm": null,
+          "both_faces_in_tolerance": false
+        },
+        {
+          "name": "higher_grip",
+          "samples": 14000,
+          "success": false,
+          "failure": "alignment",
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.020943174396124094,
+              "pair": [
+                "land_1",
+                "pcb"
+              ],
+              "at_ms": 11532,
+              "phase": "release"
+            },
+            "pad": {
+              "mm": 0.11242598358617696,
+              "pair": [
+                "left_pad1",
+                "pcb"
+              ],
+              "at_ms": 9756,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4203800339436441,
+                "at_ms": 11330,
+                "geom": "left_pad1",
+                "overlap_ms": 3317
+              },
+              "right": {
+                "min_mm": 0.41870328731312867,
+                "at_ms": 11334,
+                "geom": "right_pad1",
+                "overlap_ms": 3436
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.420380033943644,
+                "at_ms": 11330,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.4187032873131287,
+                "at_ms": 11334,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.12846835109418284,
+            "upper": 0.12847004661278108
+          },
+          "both_faces_in_tolerance": false
+        },
+        {
+          "name": "mass_40g",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.01665407106402234,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.01815374734192701,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 5406,
+              "phase": "lift"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 4.181807831741466,
+                "at_ms": 10384,
+                "geom": "left_pad1",
+                "overlap_ms": 677
+              },
+              "right": {
+                "min_mm": 0.460886879746333,
+                "at_ms": 11365,
+                "geom": "right_pad1",
+                "overlap_ms": 2927
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.467603786266203,
+                "at_ms": 11363,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.460886879746333,
+                "at_ms": 11365,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.03305340709750107,
+            "upper": 0.03305353128656182
+          },
+          "both_faces_in_tolerance": true
+        },
+        {
+          "name": "mass_15g",
+          "samples": 14000,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.016654071064022342,
+              "pair": [
+                "support",
+                "pcb"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.021944231587997347,
+              "pair": [
+                "right_pad1",
+                "pcb"
+              ],
+              "at_ms": 9157,
+              "phase": "align"
+            }
+          },
+          "pad_height": {
+            "frame": {
+              "top_z_mm": 46.0,
+              "left": {
+                "min_mm": 0.4493621781645558,
+                "at_ms": 11254,
+                "geom": "left_pad1",
+                "overlap_ms": 2805
+              },
+              "right": {
+                "min_mm": 0.446336135214608,
+                "at_ms": 11254,
+                "geom": "right_pad1",
+                "overlap_ms": 2923
+              }
+            },
+            "rail": {
+              "top_z_mm": 43.0,
+              "left": {
+                "min_mm": 3.449362178164556,
+                "at_ms": 11254,
+                "geom": "left_pad1",
+                "overlap_ms": 5953
+              },
+              "right": {
+                "min_mm": 3.446336135214608,
+                "at_ms": 11254,
+                "geom": "right_pad1",
+                "overlap_ms": 5953
+              }
+            }
+          },
+          "verify_ms": 1000,
+          "hole_max_mm": {
+            "lower": 0.011038665175870016,
+            "upper": 0.01103878339875831
+          },
+          "both_faces_in_tolerance": true
+        }
+      ]
+    },
+    "inhibit_pin": {
+      "attempts": 10,
+      "success": 9,
+      "replay_matches": true,
+      "shaft_rim_sensitivity": [
+        {
+          "limit_mm": 0.01,
+          "remaining_successes": 8
+        },
+        {
+          "limit_mm": 0.0,
+          "remaining_successes": 7
+        }
+      ],
+      "trials": [
+        {
+          "name": "case_01",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12775062227038447,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.008534667013210805,
+              "pair": [
+                "cap",
+                "rim_27"
+              ],
+              "at_ms": 11365,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_02",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03391579162730401,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.1277624684664122,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.008097444265481077,
+              "pair": [
+                "cap",
+                "rim_26"
+              ],
+              "at_ms": 11365,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_03",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03391579162730401,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12775492171374853,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.05028743749477208,
+              "pair": [
+                "cap",
+                "rim_2"
+              ],
+              "at_ms": 11359,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_04",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03391579162730235,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12794372855183733,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.008622113427647153,
+              "pair": [
+                "cap",
+                "rim_6"
+              ],
+              "at_ms": 11364,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_05",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03391579162730402,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.1277360830244296,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.00884409833475836,
+              "pair": [
+                "cap",
+                "rim_25"
+              ],
+              "at_ms": 11365,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_06",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03545028156166094,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12765437947029537,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "shaft_rim": {
+              "mm": 0.004726191119496758,
+              "pair": [
+                "shaft",
+                "rim_25"
+              ],
+              "at_ms": 10833,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.015317815575320002,
+              "pair": [
+                "cap",
+                "rim_24"
+              ],
+              "at_ms": 11364,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_07",
+          "samples": 11477,
+          "success": false,
+          "failure": "penetration",
+          "last_phase": "seat",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03503803942548806,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12805927294432695,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 3.376103581018062,
+              "pair": [
+                "cap",
+                "rim_7"
+              ],
+              "at_ms": 11477,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_08",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.035038039425488006,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.11121358739693264,
+              "pair": [
+                "cap",
+                "right_pad1"
+              ],
+              "at_ms": 9456,
+              "phase": "align"
+            },
+            "shaft_rim": {
+              "mm": 0.06678547197192394,
+              "pair": [
+                "shaft",
+                "rim_26"
+              ],
+              "at_ms": 10698,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.1452639041436393,
+              "pair": [
+                "cap",
+                "rim_8"
+              ],
+              "at_ms": 11592,
+              "phase": "release"
+            }
+          }
+        },
+        {
+          "name": "case_09",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03545028156166094,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12777016980431638,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.009339169548495575,
+              "pair": [
+                "cap",
+                "rim_25"
+              ],
+              "at_ms": 11365,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "case_10",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.03415933137105175,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 6,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12777202617540556,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.009274243058400347,
+              "pair": [
+                "cap",
+                "rim_3"
+              ],
+              "at_ms": 11359,
+              "phase": "seat"
+            }
+          }
+        }
+      ],
+      "controls": [
+        {
+          "name": "miss_x",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12710087095293837,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "shaft_rim": {
+              "mm": 0.005917502013679353,
+              "pair": [
+                "shaft",
+                "rim_9"
+              ],
+              "at_ms": 10909,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.011058909801190184,
+              "pair": [
+                "cap",
+                "rim_22"
+              ],
+              "at_ms": 11387,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "bias_x",
+          "samples": 11476,
+          "success": false,
+          "failure": "penetration",
+          "last_phase": "seat",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.12965470475305646,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 2.660129731784062,
+              "pair": [
+                "cap",
+                "rim_5"
+              ],
+              "at_ms": 11476,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "bias_y",
+          "samples": 10661,
+          "success": false,
+          "failure": "collision",
+          "last_phase": "seat",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.11125148660993839,
+              "pair": [
+                "cap",
+                "right_pad1"
+              ],
+              "at_ms": 9406,
+              "phase": "align"
+            },
+            "shaft_rim": {
+              "mm": 0.026263765742867803,
+              "pair": [
+                "shaft",
+                "rim_30"
+              ],
+              "at_ms": 10661,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "fine_x",
+          "samples": 14850,
+          "success": true,
+          "failure": null,
+          "last_phase": "verify",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.1284461072438489,
+              "pair": [
+                "cap",
+                "left_pad1"
+              ],
+              "at_ms": 11452,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.009808666348820133,
+              "pair": [
+                "cap",
+                "rim_25"
+              ],
+              "at_ms": 11367,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "fine_y",
+          "samples": 11364,
+          "success": false,
+          "failure": "collision",
+          "last_phase": "seat",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.1111893502351169,
+              "pair": [
+                "cap",
+                "right_pad1"
+              ],
+              "at_ms": 9456,
+              "phase": "align"
+            },
+            "shaft_rim": {
+              "mm": 0.011843263687761535,
+              "pair": [
+                "shaft",
+                "rim_24"
+              ],
+              "at_ms": 10936,
+              "phase": "seat"
+            },
+            "cap_rim": {
+              "mm": 0.016508021451015067,
+              "pair": [
+                "cap",
+                "rim_8"
+              ],
+              "at_ms": 11362,
+              "phase": "seat"
+            }
+          }
+        },
+        {
+          "name": "higher_grip",
+          "samples": 4639,
+          "success": false,
+          "failure": "penetration",
+          "last_phase": "grasp",
+          "peak_penetration": {
+            "other": {
+              "mm": 0.033671925331148864,
+              "pair": [
+                "shaft",
+                "support"
+              ],
+              "at_ms": 7,
+              "phase": "settle"
+            },
+            "pad": {
+              "mm": 0.20022086631522198,
+              "pair": [
+                "cap",
+                "right_pad1"
+              ],
+              "at_ms": 4639,
+              "phase": "grasp"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

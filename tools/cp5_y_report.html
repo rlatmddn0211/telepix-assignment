@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Y축 방향과 이동량 · OreSat · Phase 2 CP5</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f8;color:#172c42;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+main{max-width:1130px;padding:24px;margin:auto}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,34px);letter-spacing:-.04em}h2{font-size:19px;margin-bottom:6px;letter-spacing:-.025em}
+small,footer,.fine{color:#526478;font-size:13px}a,b,.ink{color:#1251a0}a{text-underline-offset:3px}
+.top,nav,.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.top,.bar{justify-content:space-between}
+.top{color:#356187;font-size:13px;letter-spacing:.04em;font-weight:700}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-radius:15px;overflow:hidden;background:#13304a;color:white;margin:18px 0 12px}
+.metrics div{padding:15px 20px;border-right:1px solid #ffffff30}strong{display:block;font-size:24px;line-height:1.2;margin-bottom:4px;color:#9ef2db}
+nav{padding:7px 0}select,button{font:inherit;border:1px solid #c5d2df;background:white;padding:6px 12px;border-radius:7px;color:inherit;cursor:pointer}button:hover,select:hover{border-color:#326d98}
+select#case{font-family:monospace;font-weight:700;min-width:14em}
+section{background:#fff;border:1px solid #d7e1ec;padding:20px;border-radius:14px;margin:12px 0}
+.cols{display:grid;grid-template-columns:minmax(245px,320px) 1fr;gap:22px;align-items:start}
+img{display:block;width:100%;border-radius:8px;background:#eee}figure{margin:0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px}th,td{padding:5px 8px;border-bottom:1px solid #dee6ed}th{font-weight:500;color:#526478}td:first-child,th:first-child{text-align:left}
+.note{padding:10px 14px;background:#eff5fb;border-left:3px solid #3474ae;margin:10px 0 0;border-radius:3px}
+.act{color:#c04515}.ik{color:#00765e}.chart{max-width:780px;margin:auto}svg{width:100%;display:block}
+header p,.sub{color:#45596c}.sub{margin-bottom:9px}.table{overflow:auto}footer{padding:8px 0 20px}
+@media(max-width:800px){main{padding:14px}.cols{grid-template-columns:1fr;gap:10px}figure{max-width:320px;margin:auto}section{padding:14px}.metrics div{padding:10px;font-size:13px}strong{font-size:19px}td,th{padding:4px}select#case{min-width:0}}
+</style>
+<main>
+<header>
+<div class="top"><span>ORESAT　/　PHASE 2　/　CP5　·　RECOVERY A</span><a href="../index.html">전체 복구 사례 ↗</a></div>
+<h1>기판이 있는 방향으로 얼마나 움직였나?</h1>
+<p>200K ACT의 파지 전 실패 40곳을 다시 살펴봤습니다. 판별기는 ACT가 받은 영상과 로봇 상태를 따로 분석한 도구입니다.</p>
+</header>
+<div class="metrics">
+<div><strong>6 / 9</strong>판별기가 +Y를 맞힌 위치</div>
+<div><strong>3 / 9</strong>+Y 오차가 줄어든 위치 · 200 ms</div>
+<div><strong>0 / 24쌍</strong>±1 mm 양쪽 오차가 모두 줄어든 쌍</div>
+</div>
+<nav aria-label="위치 탐색">
+<select id="filter" aria-label="사례 유형"><option value="all">전체 40곳</option><option value="miss">판별 오류 6곳</option><option value="plus">+Y 보정 9곳</option><option value="rev">+Y 역방향 3곳</option><option value="stop">조기 종료 3곳</option></select>
+<select id="case" aria-label="위치"></select>
+<button id="prev" aria-label="이전 위치">← 이전</button><button id="next" aria-label="다음 위치">다음 →</button>
+<span class="fine" id="where"></span>
+</nav>
+<section>
+<h2>01　인계 시점과 원래 ACT의 다음 네 명령</h2>
+<p class="sub" id="start"></p>
+<div class="cols">
+<figure><img id="image" alt="ACT가 받은 320 × 240 손목 RGB"><figcaption id="caption" class="fine"></figcaption></figure>
+<div>
+<p id="probe"></p>
+<div class="table"><table>
+<thead><tr><th>경과</th><th>ACT 요청</th><th>제한 후 목표</th><th class="act">ACT 실측</th><th class="ik">전문가 실측</th></tr></thead>
+<tbody id="steps"></tbody></table></div>
+<p class="fine">원점은 인계 당시 손 중심입니다. 관절 목표는 순기구학으로 Y 위치를 계산했습니다. 단위는 mm입니다. *는 팔 명령 제한을 뜻합니다.</p>
+<p class="note" id="verdict"></p>
+</div></div>
+</section>
+<section>
+<div class="bar"><h2>02　손의 자세를 고정하고 기판만 옮긴 경우</h2><select id="radius" aria-label="기판 Y 거리"><option value="1">±1 mm</option><option value="4">±4 mm</option></select></div>
+<p class="sub">같은 제어 이력에서 시작해 기판 위치가 뒤바뀌면 네 번째 목표와 실제 이동 방향도 바뀌는지 비교합니다.</p>
+<div id="pair"></div>
+</section>
+<section>
+<h2>03　전문가가 제동하고 손을 올린 뒤 ACT를 다시 실행한 경우</h2>
+<p class="sub" id="when"></p>
+<div class="bar"><span>기판 중심 Y − 손 중심 Y　(mm)</span><span><b class="act">● ACT 재개</b>　<b class="ik">● 전문가 계속 제어</b></span></div>
+<div id="plot" class="chart"></div>
+<div class="table"><table><thead><tr><th>경과</th><th class="act">ACT Y 오차</th><th class="ik">전문가 Y 오차</th><th class="act">ACT 높이</th><th class="ik">전문가 높이</th></tr></thead>
+<tbody id="later"></tbody></table></div>
+<p class="fine">높이는 기판 중심에서 손 중심까지의 수직 거리입니다. 점은 관측 시점이며 선은 점을 잇습니다. 마지막 시점 전 충돌하면 관측을 끝냅니다.</p>
+<p class="note" id="finish"></p>
+</section>
+<footer>기판이 손보다 월드 +Y 쪽이면 오차가 양수입니다. ±0.2 mm는 파지 전 방향 판별 범위입니다. 최종 조립 허용 오차는 0.05 mm입니다. 모든 실험은 학습 위치에서 실시했으며 ACT 가중치와 CP5 승인 결과는 그대로입니다.　<a href="README.md">방법과 한계</a>　<a href="motion.csv">원본 측정표</a></footer>
+</main>
+<script>
+const cases = __CASES__;
+const $ = id => document.getElementById(id);
+const num = n => n == null ? '—' : Math.abs(n)<.005 ? '0.00' : (n>0?'+':'') + Number(n).toFixed(2).replace('-','−');
+const label = y => ({nominal:'정렬 범위 안',plus:'+Y',minus:'−Y'})[y];
+const tr = arr => '<tr>' + arr.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+function chart(r) {
+ const pts = [{ms:0,tcp_to_pcb_y_mm:r.required_mm[1],teacher_y_mm:r.required_mm[1]},...r.trace];
+ const m = Math.max(1,Math.ceil(Math.max(...pts.flatMap(t=>[Math.abs(t.tcp_to_pcb_y_mm),Math.abs(t.teacher_y_mm)]))));
+ const x = t=>54+t*.61, y = v=>94-v*73/m;
+ let svg='<svg viewBox="0 0 692 202" role="img" aria-label="ACT와 전문가의 시간별 Y 오차 추이"><g fill="#526478" font-size="13">';
+ for(const val of [-m,-m/2,0,m/2,m]){
+  svg+='<path d="M54 '+y(val)+'h610" stroke="'+(val===0?'#6b859b':'#e3eaf3')+'"/><text x="42" y="'+(y(val)+5)+'" text-anchor="end">'+val+'</text>';
+ }
+ for(let ms=0;ms<=1000;ms+=200)svg+='<text x="'+x(ms)+'" y="191" text-anchor="middle">'+ms+(ms===1000?' ms':'')+'</text>';
+ for(const [key,col] of [['teacher_y_mm','#00765e'],['tcp_to_pcb_y_mm','#c04515']]){
+  svg+='<polyline stroke="'+col+'" fill="none" stroke-width="2.5" points="'+pts.map(p=>x(p.ms)+','+y(p[key])).join(' ')+'"/>';
+  for(const p of pts)svg+='<circle fill="'+col+'" r="4" cx="'+x(p.ms)+'" cy="'+y(p[key])+'"><title>'+p.ms+' ms · '+num(p[key])+' mm</title></circle>';
+ }
+ $('plot').innerHTML=svg+'</g></svg>';
+}
+function render() {
+ const id=$('case').value, c=cases[id], r=c.before, run=c.later, complete=r.full_200ms==='True';
+ $('where').textContent=($('case').selectedIndex+1)+' / '+$('case').length+'　·　'+id;
+ $('image').src=c.wrist;
+ $('caption').textContent='손목 원본 RGB · 그리퍼 간격 '+Number(r.gap_mm).toFixed(2)+' mm';
+ $('start').textContent='시작 후 '+(r.query_ms/1000).toFixed(2)+'초　·　기판은 손 중심에서 Y '+num(r.required_y_mm)+' mm　·　손목 RGB와 관절각으로 추정한 값은 '+num(c.y_rgb)+' mm';
+ $('probe').innerHTML='실제 방향 <b>'+label(r.y_label)+'</b>　/　판별기 <b>'+label(r.y_probe)+'</b>　'+(r.probe_miss==='True'?'오판':'일치');
+ $('steps').innerHTML=c.ticks.map(s=>tr([s.step*50+' ms',num(s.request_fk_mm),num(s.applied_goal_fk_mm)+(s.limited_arm?' *':''),s.executed_ms===50?num(s.measured_mm):'—',num(s.teacher_measured_mm)])).join('');
+ const result=r.y_error_reduced==='True'?'절대 오차가 줄었습니다.':r.act_same_direction==='True'?'기판 중심을 지나쳐 절대 오차가 커졌습니다.':'손이 기판 반대 방향으로 움직였습니다.';
+ $('verdict').textContent=(complete?result:'충돌로 '+r.observed_ms+' ms에 끝났습니다. 이후 목표는 예측값입니다.')+' 잔여 Y 오차는 '+num(r.act_residual_until_end_mm)+' mm입니다.';
+ const drawPair=(group,title)=>{
+  const pair=group[$('radius').value];
+  if(pair.skip) return '<tr><td>'+title+'</td><td colspan="5">배치 중 하나가 작업 범위를 벗어나 비교에서 제외했습니다.</td></tr>';
+  return [pair.minus,pair.plus].map(s=>tr([title,num(s.needed_y_mm),label(s.probe),num(s.requested_mm),num(s.applied_mm),s.measured_mm===null?s.observed_ms+' ms 종료':num(s.measured_mm)])).join('');
+ };
+ $('pair').innerHTML='<div class="table"><table><thead><tr><th>시점</th><th>기판 위치</th><th>판별기</th><th>ACT 요청</th><th>제한 후 목표</th><th class="act">ACT 실측</th></tr></thead><tbody>'+drawPair(c.pairs,'인계 당시')+drawPair(c.post,'전문가 개입 후')+'</tbody></table></div><p class="fine">각 시점 안에서 두 행을 비교합니다. 시점에 따라 손 자세와 속도가 다르며, 판별기는 각 시점의 자료로 따로 맞췄습니다. ACT는 같습니다.</p>';
+ $('when').textContent='인계 후 '+(run.grid_ms-r.query_ms)+' ms에 같은 ACT를 재개했습니다. 전문가의 수평 정렬 시작'+(run.lead_ms?' '+run.lead_ms+' ms 전':' 시점')+'입니다. 두 경로의 초기 Y 오차는 '+num(run.required_mm[1])+' mm입니다.';
+ chart(run);
+ $('later').innerHTML=run.trace.map(t=>tr([t.ms+' ms',num(t.tcp_to_pcb_y_mm),num(t.teacher_y_mm),num(t.h_mm),num(t.teacher_h_mm)])).join('');
+ const last=run.trace[run.trace.length-1];
+ $('finish').textContent=(last.failure?'ACT를 재개한 지 '+last.ms+' ms 만에 충돌했습니다.':'ACT를 재개하고 1초간 충돌이 없었습니다.')+' 이 구간에서는 파지와 조립 성공을 평가하지 않았습니다.';
+}
+function select(id) {
+ const ids=Object.keys(cases).filter(k=>{
+  const r=cases[k].before;
+  return {all:true,miss:r.probe_miss==='True',plus:r.y_label==='plus',rev:r.y_label==='plus'&&r.act_same_direction==='False',stop:r.full_200ms==='False'}[$('filter').value];
+ });
+ $('case').innerHTML=ids.map(k=>'<option value="'+k+'">'+k+(cases[k].before.probe_miss==='True'?' · 오판':'')+'</option>').join('');
+ $('case').value=ids.includes(id)?id:ids[0];
+ render();
+}
+function go(d) {
+ const menu=$('case');
+ menu.selectedIndex=(menu.selectedIndex+d+menu.length)%menu.length;
+ render();
+}
+$('filter').onchange=()=>select($('case').value);
+$('case').onchange=$('radius').onchange=render;
+$('prev').onclick=()=>go(-1);
+$('next').onclick=()=>go(1);
+select(location.hash.slice(1)||'train_19_00');
+</script>
+</html>

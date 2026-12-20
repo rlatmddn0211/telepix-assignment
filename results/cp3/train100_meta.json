@@ -1,0 +1,851 @@
+{
+  "repo_id": "local/telepix-train100",
+  "episodes": [
+    {
+      "id": "train_00_00",
+      "start": 0,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 0,
+      "source": "1a2db8b0b996d773946f325880ee55e3549b67695ead4664d66028172c146097"
+    },
+    {
+      "id": "train_04_00",
+      "start": 272,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 1,
+      "source": "7b1ab1ceb94d30ab8ef502c93fd7a403a0b4e9921263813047116f16c81e55c2"
+    },
+    {
+      "id": "train_06_00",
+      "start": 544,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 2,
+      "source": "111262d89d5e4cbcfc45cfef45f002c93f424696c8564b0a0b561f044cd9fc2d"
+    },
+    {
+      "id": "train_07_00",
+      "start": 816,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 3,
+      "source": "098e84eed65ffc6cde5552f15a3b598cdf58b7a755491d02359ca16913b61ea0"
+    },
+    {
+      "id": "train_12_00",
+      "start": 1088,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 4,
+      "source": "8d5747715162679c8dce7c6e27391ff13cb6f5220e08ddef58f82f9afdb09781"
+    },
+    {
+      "id": "train_13_00",
+      "start": 1360,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 5,
+      "source": "a96108b67cdc87e676a06f2bc5fe0c9986642bb00e969beca207bc9dc1a2c6af"
+    },
+    {
+      "id": "train_16_00",
+      "start": 1632,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 6,
+      "source": "883bcff8062d89c7999a0b90e0c0e97703f63e0f97ef4fe384504cfc6ee1939f"
+    },
+    {
+      "id": "train_18_00",
+      "start": 1904,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 7,
+      "source": "91b30c8309c9136f6f982b1b769de56e65f670980bf6d05393aaa939bf897ebc"
+    },
+    {
+      "id": "train_20_00",
+      "start": 2176,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 8,
+      "source": "2a37d8ad2208ca7aaf92888a497791299dfa78b2a8afedc62c8e60fd3a9b333a"
+    },
+    {
+      "id": "train_24_00",
+      "start": 2448,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 9,
+      "source": "8dd8fbd170235aba736a88f0b528d1cfad1ed0c0dfe3558485252bdab627df1b"
+    },
+    {
+      "id": "train_00_01",
+      "start": 2720,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 10,
+      "source": "c3cec6507458c9ef45b73c2c35fe101b4fca28c712dcff45ae2810a527ebe635"
+    },
+    {
+      "id": "train_00_02",
+      "start": 2992,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 11,
+      "source": "d49f97d3e3e1f1b69addb8a7fccc617aa772803fd67b58f4e2dd50418b540f69"
+    },
+    {
+      "id": "train_00_03",
+      "start": 3264,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 12,
+      "source": "79a33444eff0cee8a7becf6b3bfd63bd2760a4c6c657de03e67565ad7fe06f44"
+    },
+    {
+      "id": "train_01_00",
+      "start": 3536,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 13,
+      "source": "99e56d238239bcfb1da70e6ff09eea4fd240230baef004f530b5977876b5ddce"
+    },
+    {
+      "id": "train_01_01",
+      "start": 3808,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 14,
+      "source": "b64aac33b4d237ee3d47ea017f69a9250d0a51fb0b6e710891ec680d83fa5db1"
+    },
+    {
+      "id": "train_01_02",
+      "start": 4080,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 15,
+      "source": "280df038d7e8a8b461f9f330f12f53dbedb72e0348f1437efc3f0d3a60f7f597"
+    },
+    {
+      "id": "train_01_03",
+      "start": 4352,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 16,
+      "source": "ca6aaaee89e2e9092a0bfe4e62bf17fb58dda3c404755931e91303d4dfb469da"
+    },
+    {
+      "id": "train_02_00",
+      "start": 4624,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 17,
+      "source": "28f87a1081b8866c516cb191153b60574d96093fdfc85605ee694d3fd4886b00"
+    },
+    {
+      "id": "train_02_01",
+      "start": 4896,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 18,
+      "source": "d7277e82a057564c0c25c202c42ee9281071624fe049b25bffea869e6b0198e1"
+    },
+    {
+      "id": "train_02_02",
+      "start": 5168,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 19,
+      "source": "2a00721967708da1180db0d5d768c6f7cfb71b1a03257b579e083ee3f315183f"
+    },
+    {
+      "id": "train_02_03",
+      "start": 5440,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 20,
+      "source": "ea1d1caddad70aa4cebce6153a5744979f5847317b8a54427114b20c1aa15b34"
+    },
+    {
+      "id": "train_03_00",
+      "start": 5712,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 21,
+      "source": "9df5d324aae4f84a75fea14a44663d3299579e295afe522b590d274afcae070a"
+    },
+    {
+      "id": "train_03_01",
+      "start": 5984,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 22,
+      "source": "dfb2a089d2b6f91f1dc35206bc45359b268b1b5174544b823c7e35fd02f4e9ad"
+    },
+    {
+      "id": "train_03_02",
+      "start": 6256,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 23,
+      "source": "0771b1c8fcfc0f3b51f6ea2a030d8c63511c07d00d8104b3c670a069b6100846"
+    },
+    {
+      "id": "train_03_03",
+      "start": 6528,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 24,
+      "source": "4317b9a0378db96a003674bbb879833311d19fd794bdb306e4ea895c55695d81"
+    },
+    {
+      "id": "train_04_01",
+      "start": 6800,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 25,
+      "source": "8e8de3e19292cbf78c1cbc8eac2abe4c43dc278f5a50fb4a76c459d589bcf4ec"
+    },
+    {
+      "id": "train_04_02",
+      "start": 7072,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 26,
+      "source": "e18b6ea6327bc91014217fc2443a1eacfa2746f3e83dd1dcb24a5dc1cf966758"
+    },
+    {
+      "id": "train_04_03",
+      "start": 7344,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 27,
+      "source": "05de7a82c44180a33428b1c3c5325681c390dbd3faafa7c7fe5aaef92372839c"
+    },
+    {
+      "id": "train_05_00",
+      "start": 7616,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 28,
+      "source": "5c357d83153cae1a860da726deb167bfc1dd6bd68cb8feae8f65b9d48f4342d2"
+    },
+    {
+      "id": "train_05_01",
+      "start": 7888,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 29,
+      "source": "641805656b4273302d82dc2f77ae8b7d28c65ced72fadea77ef213c9863e662a"
+    },
+    {
+      "id": "train_05_02",
+      "start": 8160,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 30,
+      "source": "86db8f5dfedcb70e813e9ce59188e0debe7b5c9eab0633bed3552db591ae74e9"
+    },
+    {
+      "id": "train_05_03",
+      "start": 8432,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 31,
+      "source": "82d0772fc7f97df8b253aed3145b3521f8798d928cf5ac98e3f860c35a592789"
+    },
+    {
+      "id": "train_06_01",
+      "start": 8704,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 32,
+      "source": "2850aafc9b4bc841840c425ac51506ef0f69331f6b51cecd602cc18a132a5213"
+    },
+    {
+      "id": "train_06_02",
+      "start": 8976,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 33,
+      "source": "776a7c11cb168242274e566b0fd4c14a6714565917ef31ac0705d241d74d3da7"
+    },
+    {
+      "id": "train_06_03",
+      "start": 9248,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 34,
+      "source": "c07f940d5ad1000952dcb692b60fcec5e8e551c87bff8c6352533db5e6e886a8"
+    },
+    {
+      "id": "train_07_01",
+      "start": 9520,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 35,
+      "source": "323e825e88254a3acd099c12b04d31dc28f77247fa31526e32a3873f1e087fb4"
+    },
+    {
+      "id": "train_07_02",
+      "start": 9792,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 36,
+      "source": "ff923fdc657447ac8288b79519c9b2f392a6e59b4619261dd4fa77c47bab28cb"
+    },
+    {
+      "id": "train_07_03",
+      "start": 10064,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 37,
+      "source": "358f682e86e171c197f114ef7b596d66a4f3b916fbe096c04056fff8663adf4b"
+    },
+    {
+      "id": "train_08_00",
+      "start": 10336,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 38,
+      "source": "a887b904f2c0bbe2eec25478216681ec45104731836012c74538593f14577fa4"
+    },
+    {
+      "id": "train_08_01",
+      "start": 10608,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 39,
+      "source": "b342103d5c8c9d1da67d998374b20d651315bd6ccf36c4038a398185af9128f5"
+    },
+    {
+      "id": "train_08_02",
+      "start": 10880,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 40,
+      "source": "0e309097bbece387436de1058b80d73933ca92d90eeb8bf38bad08a0b694e917"
+    },
+    {
+      "id": "train_08_03",
+      "start": 11152,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 41,
+      "source": "5719c2aed7a45e267880b3401b35f71b6b056e630a6207ceb08df81a78c96242"
+    },
+    {
+      "id": "train_09_00",
+      "start": 11424,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 42,
+      "source": "e57fd09167b520a4f0a055187e67e0211823351a78218be6029e0884aa6b156c"
+    },
+    {
+      "id": "train_09_01",
+      "start": 11696,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 43,
+      "source": "89537f7f72a0462984469da1a195fd32c20e7fbe92e76d0670e87c7be40c3986"
+    },
+    {
+      "id": "train_09_02",
+      "start": 11968,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 44,
+      "source": "6f268fd0ecbf70e299450779f82b36f2e2fcf397e023ae8f43dc000548de3ba9"
+    },
+    {
+      "id": "train_09_03",
+      "start": 12240,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 45,
+      "source": "16adf00d25c526593f8a362e58ebca15dc63b6a1eb7ecc4cf551c5d9cc4c74a1"
+    },
+    {
+      "id": "train_10_00",
+      "start": 12512,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 46,
+      "source": "1f17007d8159abb14844e47e5bafad7129cb2400c03181b897da879d019ab215"
+    },
+    {
+      "id": "train_10_01",
+      "start": 12784,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 47,
+      "source": "fb9fad850717024dfccd09cd433346046df80dd562e4f225846ec14a9810ec6c"
+    },
+    {
+      "id": "train_10_02",
+      "start": 13056,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 48,
+      "source": "19e81e9ea7520958b3d357a8dd5a5c22db2160a678040245ae1a6ea4e2620408"
+    },
+    {
+      "id": "train_10_03",
+      "start": 13328,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 49,
+      "source": "74f62ffd88a2d0cdfb4c8852434e0cffd84c4e4cf85d0bce65694aab8e4d9868"
+    },
+    {
+      "id": "train_11_00",
+      "start": 13600,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 50,
+      "source": "8d02ec897c0a237e3907cd3ed66e577f3960b7b60d03c40165cec5c8f24fbc98"
+    },
+    {
+      "id": "train_11_01",
+      "start": 13872,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 51,
+      "source": "13b2a516aaf90fc56a787d9011e4e79b551a82b491e12d4781de5b39a16fada5"
+    },
+    {
+      "id": "train_11_02",
+      "start": 14144,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 52,
+      "source": "8b4a29ca80f42eb2760855bef20c3a6827047f367870d2ffd074ccf8573b00b6"
+    },
+    {
+      "id": "train_11_03",
+      "start": 14416,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 53,
+      "source": "f65b4be1851cdd30d0f8917cb6c45035e6bccf3534fa24451e0c5d4cc9133e03"
+    },
+    {
+      "id": "train_12_01",
+      "start": 14688,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 54,
+      "source": "2f993eef13e4c9f202fbd1f11b306bb1157fcb34ec920c0eab5383fb0ba8b78a"
+    },
+    {
+      "id": "train_12_02",
+      "start": 14960,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 55,
+      "source": "9b3395800ded5226514a5b66f52cdf6e456471d7bd6668c07096f01c701bf187"
+    },
+    {
+      "id": "train_12_03",
+      "start": 15232,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 56,
+      "source": "3c4de33e2ba753dd60b0f38f63f9f747c4c4bbfea101a615ac74a4a425b63da9"
+    },
+    {
+      "id": "train_13_01",
+      "start": 15504,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 57,
+      "source": "1cf260351b913a70a071693fda1b658e4825ecbcd3de4b588774ab1ee42bebed"
+    },
+    {
+      "id": "train_13_02",
+      "start": 15776,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 58,
+      "source": "72a6925e9aa5cde56eeb9fca49c88db1bb1387b47718d1698f2030e110d1bd6f"
+    },
+    {
+      "id": "train_13_03",
+      "start": 16048,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 59,
+      "source": "aa183db600475d4008d652a72268facd36821e6661ab204c9aa6c6613eb956d0"
+    },
+    {
+      "id": "train_14_00",
+      "start": 16320,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 60,
+      "source": "6e2bf79b611d7e1871e74d8b1efc297cba69260ebdfcb5d42e2416ad2232a822"
+    },
+    {
+      "id": "train_14_01",
+      "start": 16592,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 61,
+      "source": "a3dd14ead9d6df36b8447e2f064f099c7c2bdfb7cf98ef363a4060c4cb75b10c"
+    },
+    {
+      "id": "train_14_02",
+      "start": 16864,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 62,
+      "source": "2a8356feb7997c1c60ed2d0ed51730d970d46ad3e778dbe83a9064499bb9919a"
+    },
+    {
+      "id": "train_14_03",
+      "start": 17136,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 63,
+      "source": "c5b55f93f6a7160e9a290aa00077a0fd8496790e9a9a9c82cb3036c2f19a873c"
+    },
+    {
+      "id": "train_15_00",
+      "start": 17408,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 64,
+      "source": "9d9b916604b70f7834209ceb467cfd1ca0a35ca6855dede0d4e7ac7f6491b5c2"
+    },
+    {
+      "id": "train_15_01",
+      "start": 17680,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 65,
+      "source": "1616e550bdf88a346776b5714215840bd67aad96e425f9ddf57e7ff8b31661a1"
+    },
+    {
+      "id": "train_15_02",
+      "start": 17952,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 66,
+      "source": "96f39a9b0f39ae5b4666b9e17f44b9816f99391c78597c9d3e3426d1162235e8"
+    },
+    {
+      "id": "train_15_03",
+      "start": 18224,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 67,
+      "source": "cb9ee70eda6b9e1215cc5296cf9fcf56c24a440cd64f42d07eb6c4de246911bb"
+    },
+    {
+      "id": "train_16_01",
+      "start": 18496,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 68,
+      "source": "b8fbcee60a76f1dba1aaae9b0bfd57cc0e964cc7c05cfdf1e1c682ec28c40ffc"
+    },
+    {
+      "id": "train_16_02",
+      "start": 18768,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 69,
+      "source": "703492cd4266cfba4b24828daf88a6eacb7424b5154fce72009650ff6c04e93b"
+    },
+    {
+      "id": "train_16_03",
+      "start": 19040,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 70,
+      "source": "7f51176ec76d5a914b4ff1ccbf9767ca31a4e470a9b2a618b3885f2897decb84"
+    },
+    {
+      "id": "train_17_00",
+      "start": 19312,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 71,
+      "source": "394b36809d7e9fffbc0e2f1d3c40223e7b47b5c86aa6ed951278a7c591097aa3"
+    },
+    {
+      "id": "train_17_01",
+      "start": 19584,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 72,
+      "source": "605e2c8ba8c062f0a259419eeb4471faf98368b0e5da551f5b9fa5a7b3452f5e"
+    },
+    {
+      "id": "train_17_02",
+      "start": 19856,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 73,
+      "source": "5cb37fa90c2332a2e561958c3fde18063c91b0a1708140477ab893835834cc2f"
+    },
+    {
+      "id": "train_17_03",
+      "start": 20128,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 74,
+      "source": "14276ee7890d467eaa6bd43d1875fbb4addffdb15e0e631c73cb0d052780dd33"
+    },
+    {
+      "id": "train_18_01",
+      "start": 20400,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 75,
+      "source": "89a4daf7374cf305a0df9bbf313dc8b614cf52fa739226b60c22044194c00190"
+    },
+    {
+      "id": "train_18_02",
+      "start": 20672,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 76,
+      "source": "08f984e1b51570bbb3933f1ebb71d056d76c45362fd6b87707d66b80d349d13b"
+    },
+    {
+      "id": "train_18_03",
+      "start": 20944,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 77,
+      "source": "1fb923663feabf1b6b23a7f1ec2b69ab6e97ec24957fcac83f98a75ed95745b4"
+    },
+    {
+      "id": "train_19_00",
+      "start": 21216,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 78,
+      "source": "ff87e133ab18e94fe3caef1c266eee1c01014b55e80ec28afdf6bc5cc5b19cd1"
+    },
+    {
+      "id": "train_19_01",
+      "start": 21488,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 79,
+      "source": "ae8b7ffd62c94ad94be7f6a1b3fb74f82098d25e77692c33a0a9aca0dd071b41"
+    },
+    {
+      "id": "train_19_02",
+      "start": 21760,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 80,
+      "source": "d2d5a695ec4deb8c397496faa3c02c181305f88c3b75cf6c049f02e400230549"
+    },
+    {
+      "id": "train_19_03",
+      "start": 22032,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 81,
+      "source": "35b8fec9aee394babe6ef9a6b989ec42af986e537eaefe6b44b7427108e64a94"
+    },
+    {
+      "id": "train_20_01",
+      "start": 22304,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 82,
+      "source": "dae26fddc4268d7999698d3e2eb1f80dd6addb20a9115dd2ec92db6c9c48bcb2"
+    },
+    {
+      "id": "train_20_02",
+      "start": 22576,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 83,
+      "source": "ca1dba2ca292dbcafcb2a167151972b7d44e033934c953e00567900771ba206e"
+    },
+    {
+      "id": "train_20_03",
+      "start": 22848,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 84,
+      "source": "e804a7f5712e06bd595ec7df0c5cc72357fb678390958e5926de3a088376273c"
+    },
+    {
+      "id": "train_21_00",
+      "start": 23120,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 85,
+      "source": "77487527bcb41088ce67fb13788d6f56e10444908414a4753b7882c08c8554ed"
+    },
+    {
+      "id": "train_21_01",
+      "start": 23392,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 86,
+      "source": "ce0e470bc830a462e4699ecd59b052aff4b2f9d4612f94f987ce50164aefe622"
+    },
+    {
+      "id": "train_21_02",
+      "start": 23664,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 87,
+      "source": "2b3a07c672fa6f24c1f452fa8a420ca8a46b60f6767de4c36c9901af3bb2d98d"
+    },
+    {
+      "id": "train_21_03",
+      "start": 23936,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 88,
+      "source": "60a2e189ed368460523f55daac43fbeaeb48edd9a31a6461d57a0c9115761dd6"
+    },
+    {
+      "id": "train_22_00",
+      "start": 24208,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 89,
+      "source": "c2262fc50e3cfd788567bc61543ce248b2d6d716f08929720fcb28dc7346f9bd"
+    },
+    {
+      "id": "train_22_01",
+      "start": 24480,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 90,
+      "source": "3d9a8ad8ece0ce729be7e8b3d22324de428f88d0aade4ef6a50713ad5f4158a1"
+    },
+    {
+      "id": "train_22_02",
+      "start": 24752,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 91,
+      "source": "910b22755e97b75ce9b266d52f0aa2cda266d2ac803f7cbfd3b789bd43ca3451"
+    },
+    {
+      "id": "train_22_03",
+      "start": 25024,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 92,
+      "source": "b280d3b4169f18f56e25772daa4d21bf050bad04f06064b169e84265dbee6d82"
+    },
+    {
+      "id": "train_23_00",
+      "start": 25296,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 93,
+      "source": "d5230c8ece7980d6926941d29a8e93f8bd1d791338325ccbde1edcf9fc204d29"
+    },
+    {
+      "id": "train_23_01",
+      "start": 25568,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 94,
+      "source": "10108464150e27776ecfeec5c0178e05633de6fdfa9079ea14ff191d321dcfe7"
+    },
+    {
+      "id": "train_23_02",
+      "start": 25840,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 95,
+      "source": "ff2f2dd9f673925af90890974d6ef3e942149315de2bcfc14938588a83725c2a"
+    },
+    {
+      "id": "train_23_03",
+      "start": 26112,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 96,
+      "source": "440518d294c249f932ee8edb8d5ea586c1c8ae085cabb96c13d54614cf01fb05"
+    },
+    {
+      "id": "train_24_01",
+      "start": 26384,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 97,
+      "source": "711d16a776b0958a4cd4814839d7f5d52457f74beeb0e3383fe48b32e4d7c2a6"
+    },
+    {
+      "id": "train_24_02",
+      "start": 26656,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 98,
+      "source": "90e8a50f3b25b2edf29b2b44a94e5f04699fc461e2178e5cc0d9ff7b99ebfd32"
+    },
+    {
+      "id": "train_24_03",
+      "start": 26928,
+      "length": 272,
+      "raw_start": 6,
+      "episode_index": 99,
+      "source": "22a841ffa67f1ad63ff239103bca470cc772430a2150226b13a5d2f8489e1a64"
+    }
+  ],
+  "rows": 27200,
+  "stats": {
+    "observation.state": {
+      "mean": [
+        -0.07600860426113513,
+        0.38567970699137627,
+        1.8461494377606056,
+        3.1419146375621065,
+        -0.9096539149104672,
+        -0.07673301397494837,
+        0.0612898616540684
+      ],
+      "std": [
+        0.21120174877019743,
+        0.0709420879854621,
+        0.07273932581435608,
+        9.159544450072447e-05,
+        0.11258404533030225,
+        0.21117031012211224,
+        0.018801336608234194
+      ]
+    },
+    "action": {
+      "mean": [
+        -0.0753981810564282,
+        0.3859717739367967,
+        1.8467446602442685,
+        3.1419161830754843,
+        -0.9086726557726369,
+        -0.07612514094966909,
+        0.31257351858007226
+      ],
+      "std": [
+        0.21162851705070324,
+        0.0705309719769969,
+        0.07181619897732233,
+        7.129869906073742e-05,
+        0.11103072512431408,
+        0.2116270752471329,
+        0.24827540981503865
+      ]
+    }
+  },
+  "floor": 1e-06,
+  "chunk": 20,
+  "fps": 20
+}

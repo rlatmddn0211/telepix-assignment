@@ -1,0 +1,867 @@
+{
+  "reference": {
+    "samples": 50,
+    "descent": {
+      "57": [
+        [
+          -0.014125578713731102,
+          -0.01742860990199091
+        ],
+        [
+          0.06977098999965847,
+          0.14185060499900742
+        ]
+      ],
+      "56": [
+        [
+          0.07664530439450346,
+          -0.01954770286113927
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "55": [
+        [
+          0.0891594837945604,
+          -0.02090600491494854
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "54": [
+        [
+          0.09415442455355105,
+          -0.020830141823260817
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "52": [
+        [
+          0.09261632927433538,
+          -0.01943626657273967
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "50": [
+        [
+          0.08537229925639167,
+          -0.01688169338815726
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "48": [
+        [
+          0.07322600001538149,
+          -0.013382612375281155
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "45": [
+        [
+          0.056994879257956654,
+          -0.00918240699021311
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "43": [
+        [
+          0.03753395107781898,
+          -0.0045365479521777274
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "40": [
+        [
+          0.015815333407942944,
+          0.00030989360733002513
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "38": [
+        [
+          -0.007190370897831144,
+          0.005098782985648143
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "35": [
+        [
+          -0.03039629594144344,
+          0.009639458102029153
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "33": [
+        [
+          -0.052628993014650405,
+          0.013693585338046432
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "31": [
+        [
+          -0.0726803695352487,
+          0.017083567836458258
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "29": [
+        [
+          -0.08932904483833681,
+          0.019635602209099545
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "28": [
+        [
+          -0.10134388508294023,
+          0.021184397952296763
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "27": [
+        [
+          -0.10751423323398512,
+          0.02156562593147271
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "26": [
+        [
+          -0.10666945898140057,
+          0.020607837017294628
+        ],
+        [
+          0.01,
+          0.01
+        ]
+      ],
+      "25": [
+        [
+          -5.587760654179874e-06,
+          3.2785963952619568e-06
+        ],
+        [
+          0.09856494159244107,
+          0.01930649903083662
+        ]
+      ]
+    },
+    "held": [
+      [
+        -0.00011332005755093633,
+        -0.0003179724088724356
+      ],
+      [
+        0.01,
+        0.02536440206164784
+      ]
+    ],
+    "closure": 0.032,
+    "width_mm": 2,
+    "consecutive": 3
+  },
+  "controls": [
+    {
+      "id": "case_01",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.018175487000502227
+    },
+    {
+      "id": "case_02",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.021042149965599413
+    },
+    {
+      "id": "case_03",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {
+        "grasp_offset": 7850
+      },
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.01737196856190784
+    },
+    {
+      "id": "case_04",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.020863609493093065
+    },
+    {
+      "id": "case_05",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.01724142145633244
+    },
+    {
+      "id": "case_06",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.02084607924718349
+    },
+    {
+      "id": "case_07",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {
+        "grasp_offset": 7900
+      },
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.01729641456738349
+    },
+    {
+      "id": "case_08",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.01843175563801328
+    },
+    {
+      "id": "case_09",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.018558070312943205
+    },
+    {
+      "id": "case_10",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {
+        "grasp_offset": 7900
+      },
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.018006343093975075
+    },
+    {
+      "id": "miss_x",
+      "failure": "collision",
+      "first_missing_event": "grasp",
+      "last_event": "settled",
+      "first_deviation_ms": 2200,
+      "first_violation_ms": 3337,
+      "termination_ms": 3337,
+      "hypothesis": "approach_xy",
+      "evidence_ms": {
+        "approach_xy": 2200
+      },
+      "candidates": [
+        {
+          "kind": "pregrasp",
+          "ms": 2300,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            1.46909346425673,
+            -0.035150046696074355
+          ]
+        }
+      ],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": null
+    },
+    {
+      "id": "bias_x",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {
+        "approach_xy": 2200
+      },
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.01876172528573222
+    },
+    {
+      "id": "fine_x",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {
+        "approach_xy": 2300
+      },
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.018875523977579686
+    },
+    {
+      "id": "bias_y",
+      "failure": "unstable_seat",
+      "first_missing_event": "staged",
+      "last_event": "retreat",
+      "first_deviation_ms": 2200,
+      "first_violation_ms": null,
+      "termination_ms": 14000,
+      "hypothesis": "approach_xy",
+      "evidence_ms": {
+        "approach_xy": 2200,
+        "grasp_offset": 6300
+      },
+      "candidates": [
+        {
+          "kind": "pregrasp",
+          "ms": 2300,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            -0.030961680692712434,
+            0.46516144437991613
+          ]
+        },
+        {
+          "kind": "held",
+          "ms": 8700,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            4.2213632696075365e-06,
+            0.4994072550310307
+          ]
+        }
+      ],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.5045077318501836
+    },
+    {
+      "id": "negative_y",
+      "failure": "alignment",
+      "first_missing_event": "strict",
+      "last_event": "staged",
+      "first_deviation_ms": 2200,
+      "first_violation_ms": null,
+      "termination_ms": 14000,
+      "hypothesis": "approach_xy",
+      "evidence_ms": {
+        "approach_xy": 2200,
+        "grasp_offset": 6300
+      },
+      "candidates": [
+        {
+          "kind": "pregrasp",
+          "ms": 2300,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            -0.031038266313885288,
+            -0.5350678679337335
+          ]
+        },
+        {
+          "kind": "held",
+          "ms": 8700,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            0.0001795161686004576,
+            -0.5005459971923898
+          ]
+        }
+      ],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.49622672984891225
+    },
+    {
+      "id": "fine_y",
+      "failure": "alignment",
+      "first_missing_event": "strict",
+      "last_event": "staged",
+      "first_deviation_ms": 2500,
+      "first_violation_ms": null,
+      "termination_ms": 14000,
+      "hypothesis": "approach_xy",
+      "evidence_ms": {
+        "approach_xy": 2500,
+        "grasp_offset": 6300
+      },
+      "candidates": [
+        {
+          "kind": "pregrasp",
+          "ms": 2500,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            0.07663394216262986,
+            0.08054055225673551
+          ]
+        },
+        {
+          "kind": "held",
+          "ms": 8700,
+          "deviation_present": true,
+          "role": "correction",
+          "tcp_minus_board_mm": [
+            7.411405317725439e-05,
+            0.09942605027514162
+          ]
+        },
+        {
+          "kind": "pregrasp",
+          "ms": 2300,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.03099223936828821,
+            0.06506975348716537
+          ]
+        }
+      ],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.10576601517847223
+    },
+    {
+      "id": "high_rail",
+      "failure": "collision",
+      "first_missing_event": "seat",
+      "last_event": "align",
+      "first_deviation_ms": null,
+      "first_violation_ms": 10631,
+      "termination_ms": 10631,
+      "hypothesis": "fixture_contact",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": null
+    },
+    {
+      "id": "open_hand",
+      "failure": "no_grasp",
+      "first_missing_event": "grasp",
+      "last_event": "settled",
+      "first_deviation_ms": 3350,
+      "first_violation_ms": null,
+      "termination_ms": 14000,
+      "hypothesis": "closure_missing",
+      "evidence_ms": {
+        "closure_missing": 3350
+      },
+      "candidates": [
+        {
+          "kind": "pregrasp",
+          "ms": 3500,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.01746999879037503,
+            0.0009713824036481356
+          ]
+        },
+        {
+          "kind": "pregrasp",
+          "ms": 3300,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.10666517852018842,
+            0.020518470497563612
+          ]
+        },
+        {
+          "kind": "pregrasp",
+          "ms": 2300,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.030999894773231063,
+            -0.034953176323526236
+          ]
+        }
+      ],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": null
+    },
+    {
+      "id": "higher_grip",
+      "failure": "alignment",
+      "first_missing_event": "strict",
+      "last_event": "staged",
+      "first_deviation_ms": 4000,
+      "first_violation_ms": null,
+      "termination_ms": 14000,
+      "hypothesis": "excess_closure",
+      "evidence_ms": {
+        "excess_closure": 4000,
+        "grasp_offset": 7800
+      },
+      "candidates": [
+        {
+          "kind": "pregrasp",
+          "ms": 3300,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.10666517852018842,
+            0.020518470497563612
+          ]
+        },
+        {
+          "kind": "pregrasp",
+          "ms": 3100,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.0726703867710512,
+            0.017015182410858642
+          ]
+        },
+        {
+          "kind": "pregrasp",
+          "ms": 2300,
+          "deviation_present": false,
+          "role": "prevention",
+          "tcp_minus_board_mm": [
+            -0.030999894773231063,
+            -0.034953176323526236
+          ]
+        }
+      ],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.1284683510941333
+    },
+    {
+      "id": "mass_40g",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.03305340659207934
+    },
+    {
+      "id": "mass_15g",
+      "failure": null,
+      "first_missing_event": null,
+      "last_event": "staged",
+      "first_deviation_ms": null,
+      "first_violation_ms": null,
+      "termination_ms": 13500,
+      "hypothesis": "success",
+      "evidence_ms": {},
+      "candidates": [],
+      "limited_fraction": 0.0,
+      "limit_by_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_verify_error_mm": 0.011038664718129417
+    }
+  ]
+}

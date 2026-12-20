@@ -1,0 +1,15 @@
+{
+  "rows": 2720,
+  "images_checked": 5440,
+  "episodes": 10,
+  "passed": true,
+  "files": {
+    "cp3.json": "8650d1c62db17158a1cef7c74a2fa52ff5bd38f613065553419a6c8190a548d1",
+    "data/chunk-000/file-000.parquet": "08bff77c540029210a1f145a55d9c15a0c4ebbcb02ce570c9007a51e2f4fbcf4",
+    "data/chunk-000/file-001.parquet": "cf35c238bafb39bcd47476c1f894ce0b857acd3fcdb43073872990cac93cb6e3",
+    "meta/episodes/chunk-000/file-000.parquet": "7ee8697d9fa443a932ac32e2a9cf275dcad7ca8df4eae9e13b53c0a0e981b262",
+    "meta/info.json": "4866e3339bb471c6e724214082010f7e4db52201d1c0fb504d17dfb4e61b4cac",
+    "meta/stats.json": "00abd3db9f7f5ac63f5b9460226b721c465821adf610071ec0fe560e3ad6eb9a",
+    "meta/tasks.parquet": "e1c53743f0d069e46073cc9f759a97b07341a7102431c41c8a35af1965ba13ef"
+  }
+}

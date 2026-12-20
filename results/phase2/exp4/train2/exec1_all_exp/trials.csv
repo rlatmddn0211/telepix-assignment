@@ -1,0 +1,3 @@
+placement_id,terminal,detail,elapsed_ms,queries,success,peak_lift_mm,max_verify_error_mm,limited_fraction,pad_contact_ms,touch_ms,grasp_ms,liftoff_ms,lift_ms,hold_ms,transfer_ms,align_ms,seat_ms,release_ms,retreat_ms,staged_ms,strict_ms,audit_sha256
+train_12_00,slip,8553 ms: lost bilateral load before seating,8553,166,0,63.75511023779303,,0.27325581395348836,4115,4115,4234,4261,5164,6163,6163,,,,,,,3f3ddd20891b6562b51fcae9a9ed00913d850aff4dab9a9f099eb0ff7a33ea0b
+train_00_00,no_grasp,4245 ms: lifted without 100 ms of bilateral contact,4245,79,0,0.10105405650465826,,0.17647058823529413,3830,3830,,,,,,,,,,,,6dc60d5336f8e8048970eda24cbf6e3fd08b7ca3682508ee71fc0206fed2e0d0

@@ -1,0 +1,6 @@
+part,status,one_side_mm,wrist_pixels,successes_of_10,learning,physical,reuse,relevance,presentation,total,reason
+solar_pcb,assessed,1.0605257769045409,6580,10,25.0,23.0,14.0,8.0,10.0,80.0,
+inhibit_pin,assessed,39.8605244532772,70,9,17.0,18.0,11.0,8.0,6.0,60.0,
+end_cap,screened_out,-10.239475288340984,5293,,,,,,,,Both principal planar widths exceed the open gap
+card_wedge,screened_out,6.160522866890432,310,,,,,,,,0.6 mm nominal end space vs 8 mm pad in end-grasp orientation
+card,screened_out,-7.339474671282076,7150,,,,,,,,Both principal planar widths exceed the open gap

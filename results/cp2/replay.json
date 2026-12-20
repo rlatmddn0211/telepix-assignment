@@ -1,0 +1,82 @@
+[
+  {
+    "trial": "case_01",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_02",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_03",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_04",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_05",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_06",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_07",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_08",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_09",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  },
+  {
+    "trial": "case_10",
+    "actions": 278,
+    "states": 279,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 278
+  }
+]

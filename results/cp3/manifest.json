@@ -1,0 +1,26 @@
+{
+  "seed": 20261218,
+  "counts": {
+    "test": 100,
+    "val": 50,
+    "dev": 50,
+    "train": 500
+  },
+  "excluded_lattice": 25,
+  "min_distance_mm": 3.100451902545821,
+  "max_draws_for_one_point": 343,
+  "proposed_list_sha256": "97c9c4393de8426f46f310cb325d07d9c56297749d8f7a6b1407cfda48f8870d",
+  "numpy": "2.3.5",
+  "mujoco": "3.3.0",
+  "files": {
+    "test.json": "4b7c82384aecc146b1cc8cd6788a1910461d503070f624815780f25bb3212c2e",
+    "val.json": "5135dafe709d46648fae41e9e7fa6c9ddb1508b41378e7b2c67fa0137a98a841",
+    "dev.json": "be81072b315c2f336de02fcf28e6186ddf77f226d811f3a147331d450fa7dcd6",
+    "train.json": "81c5c2df645d74b3f6abf0d304391a6148dc0454773a88b458c2608141741561"
+  },
+  "settled_count": 725,
+  "settle_ms": 300,
+  "required_min_distance_mm": 3.0,
+  "settled_min_distance_mm": 3.1003870450059394,
+  "passed": true
+}

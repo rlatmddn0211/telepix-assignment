@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "episodes": 1,
+  "rows": 272,
+  "seed": 20261218,
+  "device": "cuda",
+  "torch": "2.12.1+cu130",
+  "torchvision": "0.27.1",
+  "lerobot": "0.7.1",
+  "policy": "ACTPolicy",
+  "backbone": "resnet18",
+  "pretrained": false,
+  "use_vae": true,
+  "parameters": 51558279,
+  "optimizer_steps": 0,
+  "indices": [
+    0,
+    78,
+    200,
+    252,
+    253,
+    271
+  ],
+  "shapes": {
+    "observation.images.external": [
+      6,
+      3,
+      240,
+      320
+    ],
+    "observation.images.wrist": [
+      6,
+      3,
+      240,
+      320
+    ],
+    "action_is_pad": [
+      6,
+      20
+    ],
+    "observation.state": [
+      6,
+      7
+    ],
+    "action": [
+      6,
+      20,
+      7
+    ]
+  },
+  "pad_counts": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    19
+  ],
+  "loss": 83.39400482177734,
+  "l1_loss": 1.0322675704956055,
+  "kld_loss": 8.236173629760742,
+  "parameter_gradient_norm": 1122.6961669921875,
+  "input_gradient_norms": {
+    "observation.images.external": 0.008664418943226337,
+    "observation.images.wrist": 0.008641503751277924,
+    "observation.state": 1.0713571310043335,
+    "action": 1.1086691617965698
+  },
+  "nonzero_padded_gradients": 0,
+  "inference_keys": [
+    "observation.images.external",
+    "observation.images.wrist",
+    "observation.state"
+  ],
+  "chunk_shape": [
+    1,
+    20,
+    7
+  ],
+  "actions_after_reset": 4
+}

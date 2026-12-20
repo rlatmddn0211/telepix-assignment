@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "episodes": 264,
+  "parent_sha256": "5eac977ed968fb1be7f531a9d29acf8d2a0e4de1bebe34ec71cde77829a2a850",
+  "physical_sha256": "3d9530331d12391896a4fce8d27bf6ff9de646da0e558e3de6c7b18f3c9fffbb",
+  "matched_sha256": "90d2130cdc7a5122df914719a33b460ee0b5b9604bf07a91d161b5410c9e95e6",
+  "rows_sha256": "5f56176c65e6049dbbd4bf8dff91b76788b0457b497a0db41f9115ee483f3fa4",
+  "script_sha256": "2bdd40d1753a568e483dab6c426975e3f85e2b35dcf18905766724111c1d7e47",
+  "min_strict_ms": 1042,
+  "max_error_mm": 0.018271177091746325
+}

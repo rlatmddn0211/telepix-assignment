@@ -1,0 +1,303 @@
+{
+  "xy_m": [
+    0.6,
+    -0.09
+  ],
+  "xy_mm": [
+    600.0,
+    -90.0
+  ],
+  "closure": 0.52,
+  "stages": [
+    {
+      "stage": "settle",
+      "start_s": 0.0,
+      "end_s": 0.3,
+      "tcp_error_mm": 1e-05,
+      "angle_error_deg": 0.0,
+      "tip_mm": [
+        600.0,
+        -90.0,
+        -0.0164
+      ],
+      "gap_mm": 85.1343,
+      "depth_mm": 28.0164,
+      "radial_mm": 230.0,
+      "tilt_deg": 0.0015,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "approach",
+      "start_s": 0.3,
+      "end_s": 2.3,
+      "tcp_error_mm": 0.05796,
+      "angle_error_deg": 0.00571,
+      "tip_mm": [
+        600.0,
+        -90.0001,
+        -0.0176
+      ],
+      "gap_mm": 85.1208,
+      "depth_mm": 28.0176,
+      "radial_mm": 230.0001,
+      "tilt_deg": 0.00941,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "descend",
+      "start_s": 2.3,
+      "end_s": 3.5,
+      "tcp_error_mm": 0.15184,
+      "angle_error_deg": 0.0145,
+      "tip_mm": [
+        600.0001,
+        -90.0001,
+        -0.0115
+      ],
+      "gap_mm": 85.1204,
+      "depth_mm": 28.0115,
+      "radial_mm": 230.0001,
+      "tilt_deg": 0.0035,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "close",
+      "start_s": 3.5,
+      "end_s": 4.2,
+      "tcp_error_mm": 0.00065,
+      "angle_error_deg": 6e-05,
+      "tip_mm": [
+        600.0,
+        -90.0001,
+        -0.0179
+      ],
+      "gap_mm": 46.1754,
+      "depth_mm": 28.0179,
+      "radial_mm": 230.0001,
+      "tilt_deg": 0.00547,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "grasp",
+      "start_s": 4.2,
+      "end_s": 4.7,
+      "tcp_error_mm": 0.16617,
+      "angle_error_deg": 0.00566,
+      "tip_mm": [
+        600.0363,
+        -90.0091,
+        -0.028
+      ],
+      "gap_mm": 45.629,
+      "depth_mm": 28.028,
+      "radial_mm": 230.0091,
+      "tilt_deg": 0.00239,
+      "left_N": 22.947,
+      "right_N": 22.394,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "lift",
+      "start_s": 4.7,
+      "end_s": 5.9,
+      "tcp_error_mm": 0.03874,
+      "angle_error_deg": 0.00413,
+      "tip_mm": [
+        600.0013,
+        -90.0052,
+        101.8053
+      ],
+      "gap_mm": 45.6288,
+      "depth_mm": -73.8053,
+      "radial_mm": 230.0052,
+      "tilt_deg": 0.00662,
+      "left_N": 23.046,
+      "right_N": 23.045,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "hold",
+      "start_s": 5.9,
+      "end_s": 6.9,
+      "tcp_error_mm": 0.11445,
+      "angle_error_deg": 0.01085,
+      "tip_mm": [
+        599.9325,
+        -89.9946,
+        101.64
+      ],
+      "gap_mm": 45.6287,
+      "depth_mm": -73.64,
+      "radial_mm": 229.9946,
+      "tilt_deg": 0.01016,
+      "left_N": 23.047,
+      "right_N": 23.047,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "transfer",
+      "start_s": 6.9,
+      "end_s": 9.3,
+      "tcp_error_mm": 0.11985,
+      "angle_error_deg": 0.01108,
+      "tip_mm": [
+        599.9273,
+        140.0093,
+        101.5655
+      ],
+      "gap_mm": 45.6287,
+      "depth_mm": -73.5655,
+      "radial_mm": 0.0733,
+      "tilt_deg": 0.01028,
+      "left_N": 23.047,
+      "right_N": 23.047,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "align",
+      "start_s": 9.3,
+      "end_s": 10.3,
+      "tcp_error_mm": 0.26998,
+      "angle_error_deg": 0.02552,
+      "tip_mm": [
+        599.8432,
+        139.9592,
+        37.3983
+      ],
+      "gap_mm": 45.6286,
+      "depth_mm": -9.3983,
+      "radial_mm": 0.1621,
+      "tilt_deg": 0.02907,
+      "left_N": 23.047,
+      "right_N": 23.049,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "insert",
+      "start_s": 10.3,
+      "end_s": 11.75,
+      "tcp_error_mm": 0.16371,
+      "angle_error_deg": 0.01519,
+      "tip_mm": [
+        599.894,
+        139.9725,
+        4.9368
+      ],
+      "gap_mm": 45.6287,
+      "depth_mm": 23.0632,
+      "radial_mm": 0.1095,
+      "tilt_deg": 0.0162,
+      "left_N": 23.046,
+      "right_N": 23.05,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "release",
+      "start_s": 11.75,
+      "end_s": 12.3,
+      "tcp_error_mm": 0.00123,
+      "angle_error_deg": 0.00011,
+      "tip_mm": [
+        599.9277,
+        139.9872,
+        3.9996
+      ],
+      "gap_mm": 79.9919,
+      "depth_mm": 24.0004,
+      "radial_mm": 0.0734,
+      "tilt_deg": 6e-05,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.981
+    },
+    {
+      "stage": "retreat",
+      "start_s": 12.3,
+      "end_s": 13.4,
+      "tcp_error_mm": 0.17617,
+      "angle_error_deg": 0.01719,
+      "tip_mm": [
+        599.9277,
+        139.9872,
+        3.9996
+      ],
+      "gap_mm": 85.1217,
+      "depth_mm": 24.0004,
+      "radial_mm": 0.0734,
+      "tilt_deg": 6e-05,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.981
+    },
+    {
+      "stage": "verify",
+      "start_s": 13.4,
+      "end_s": 13.9,
+      "tcp_error_mm": 0.0,
+      "angle_error_deg": 0.0,
+      "tip_mm": [
+        599.9277,
+        139.9872,
+        3.9996
+      ],
+      "gap_mm": 85.1211,
+      "depth_mm": 24.0004,
+      "radial_mm": 0.0734,
+      "tilt_deg": 6e-05,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.981
+    }
+  ],
+  "success": true,
+  "failure": null,
+  "detail": null,
+  "duration_s": 13.9,
+  "last_stage": "verify",
+  "max_speed_rad_s": [
+    0.3001,
+    0.20165,
+    0.19012,
+    0.00881,
+    0.30652,
+    0.29973
+  ],
+  "max_torque_Nm": [
+    5.77684,
+    69.74675,
+    30.34196,
+    2.92908,
+    1.19142,
+    0.11354
+  ],
+  "metrics": {
+    "peak_lift_mm": 101.85565958336178,
+    "held_ms": 1000,
+    "grip_left_N": 22.947447871672125,
+    "grip_right_N": 22.393964710201477,
+    "grip_gap_mm": 45.629027816498024,
+    "max_slip_mm": 0.22789040047397893,
+    "deepest_held_mm": 23.063179451678632,
+    "release_depth_mm": 23.063179451678632,
+    "retreat_mm": 96.51883897255844,
+    "stable_ms": 500,
+    "support_ms": 500,
+    "depth_mm": 24.000356195449438,
+    "radial_mm": 0.07343316587529469,
+    "tilt_deg": 5.8344669681881546e-05,
+    "gap_mm": 85.1210509918332,
+    "left_N": 0.0,
+    "right_N": 0.0,
+    "socket_force_N": 0.9810000141751842,
+    "max_socket_force_N": 6.841776863057909,
+    "max_penetration_mm": 0.19113893638908147
+  }
+}

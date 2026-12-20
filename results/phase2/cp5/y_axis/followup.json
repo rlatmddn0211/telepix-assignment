@@ -1,0 +1,182 @@
+{
+  "analysis_only": true,
+  "optimizer_steps": 0,
+  "source_sha256": "236755c4d798bba2ec5ca6d7995ec4f6737f61774443f40153ce6ccc8e5b767d",
+  "complete_pairs": 37,
+  "improvement": {
+    "both": 21,
+    "before_only": 2,
+    "after_only": 12,
+    "neither": 2
+  },
+  "series": [
+    {
+      "ms": 200,
+      "observed": 40,
+      "failures_through_ms": 0,
+      "act": {
+        "reduced": 36,
+        "within_02": 3,
+        "median_abs_y_mm": 3.1558728263189124,
+        "median_h_mm": 58.51538495435818
+      },
+      "teacher": {
+        "reduced": 38,
+        "within_02": 1,
+        "median_abs_y_mm": 4.746187327228064,
+        "median_h_mm": 68.96909230873356
+      }
+    },
+    {
+      "ms": 400,
+      "observed": 40,
+      "failures_through_ms": 0,
+      "act": {
+        "reduced": 28,
+        "within_02": 1,
+        "median_abs_y_mm": 2.865862476880544,
+        "median_h_mm": 39.65232323480166
+      },
+      "teacher": {
+        "reduced": 40,
+        "within_02": 8,
+        "median_abs_y_mm": 0.7988202645877323,
+        "median_h_mm": 68.95537240568865
+      }
+    },
+    {
+      "ms": 600,
+      "observed": 40,
+      "failures_through_ms": 0,
+      "act": {
+        "reduced": 27,
+        "within_02": 2,
+        "median_abs_y_mm": 2.8167865328940636,
+        "median_h_mm": 33.59040317613668
+      },
+      "teacher": {
+        "reduced": 40,
+        "within_02": 39,
+        "median_abs_y_mm": 0.023713638193150643,
+        "median_h_mm": 68.90682961478069
+      }
+    },
+    {
+      "ms": 800,
+      "observed": 40,
+      "failures_through_ms": 0,
+      "act": {
+        "reduced": 27,
+        "within_02": 2,
+        "median_abs_y_mm": 2.8423591544105165,
+        "median_h_mm": 19.371619198707712
+      },
+      "teacher": {
+        "reduced": 40,
+        "within_02": 40,
+        "median_abs_y_mm": 0.0205582666957298,
+        "median_h_mm": 64.5065156649703
+      }
+    },
+    {
+      "ms": 1000,
+      "observed": 25,
+      "failures_through_ms": 16,
+      "act": {
+        "reduced": 14,
+        "within_02": 2,
+        "median_abs_y_mm": 4.6882352686671,
+        "median_h_mm": 22.543033838953356
+      },
+      "teacher": {
+        "reduced": 25,
+        "within_02": 25,
+        "median_abs_y_mm": 0.013425644233066691,
+        "median_h_mm": 49.73862180970023
+      }
+    }
+  ],
+  "matched_pairs": {
+    "1": {
+      "n": 23,
+      "positions": [
+        "train_00_00",
+        "train_01_00",
+        "train_02_01",
+        "train_03_01",
+        "train_05_00",
+        "train_06_00",
+        "train_08_01",
+        "train_09_01",
+        "train_11_00",
+        "train_12_01",
+        "train_13_00",
+        "train_13_01",
+        "train_15_00",
+        "train_15_01",
+        "train_16_00",
+        "train_17_00",
+        "train_18_00",
+        "train_18_01",
+        "train_19_00",
+        "train_19_01",
+        "train_21_00",
+        "train_21_01",
+        "train_24_00"
+      ],
+      "handover": {
+        "probe_both": 2,
+        "both_reduce_error": {
+          "requested_mm": 3,
+          "applied_mm": 1,
+          "measured_mm": 0
+        }
+      },
+      "after_expert": {
+        "probe_both": 9,
+        "both_reduce_error": {
+          "requested_mm": 15,
+          "applied_mm": 9,
+          "measured_mm": 9
+        }
+      }
+    },
+    "4": {
+      "n": 16,
+      "positions": [
+        "train_00_00",
+        "train_01_00",
+        "train_02_01",
+        "train_03_01",
+        "train_06_00",
+        "train_09_01",
+        "train_11_00",
+        "train_13_00",
+        "train_13_01",
+        "train_15_00",
+        "train_15_01",
+        "train_16_00",
+        "train_17_00",
+        "train_18_01",
+        "train_19_00",
+        "train_24_00"
+      ],
+      "handover": {
+        "probe_both": 7,
+        "both_reduce_error": {
+          "requested_mm": 4,
+          "applied_mm": 5,
+          "measured_mm": 5
+        }
+      },
+      "after_expert": {
+        "probe_both": 15,
+        "both_reduce_error": {
+          "requested_mm": 15,
+          "applied_mm": 15,
+          "measured_mm": 15
+        }
+      }
+    }
+  }
+}

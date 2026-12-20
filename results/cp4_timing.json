@@ -1,0 +1,37 @@
+{
+  "device": "NVIDIA GB10",
+  "torch": "2.12.1+cu130",
+  "lerobot": "0.7.1",
+  "seed": 20261218,
+  "dtype": "float32",
+  "tf32": false,
+  "dataset": "train100",
+  "batch_size": 16,
+  "workers": 0,
+  "optimizer_steps": 0,
+  "peak_allocated_gib": 1.5465850830078125,
+  "load_and_copy_ms": {
+    "n": 16,
+    "mean": 33.61817222321406,
+    "median": 33.577799797058105,
+    "p95": 34.312566509470344
+  },
+  "forward_backward_ms": {
+    "n": 16,
+    "mean": 187.48942262027413,
+    "median": 188.05820541456342,
+    "p95": 191.55486905947328
+  },
+  "total_batch_ms": {
+    "n": 16,
+    "mean": 221.1075948434882,
+    "median": 221.4372637681663,
+    "p95": 224.44261517375708
+  },
+  "gpu_obs_to_cpu_chunk_ms": {
+    "n": 30,
+    "mean": 15.020434310038885,
+    "median": 14.322681818157434,
+    "p95": 19.48892436921596
+  }
+}

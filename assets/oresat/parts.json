@@ -1,0 +1,471 @@
+{
+  "solar_pcb": {
+    "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/Solar/build/SolarModulePCB.DXF",
+    "source": "assets/vendor/oresat/original/Solar/build/SolarModulePCB.DXF",
+    "sha256": "8c9bf6e70c7ad7f1996b39ffd7c62e5992e1a8ae7d0a162f65381ae8ae699663",
+    "git_blob": "bd3e271124ff77f5e531dccdd494af22cd9f0138",
+    "size_mm": [
+      83,
+      100,
+      1.6
+    ],
+    "mesh_size_mm": [
+      83.0,
+      100.0,
+      1.6
+    ],
+    "obj": "assets/vendor/oresat/solar_pcb.obj",
+    "obj_sha256": "ccc13c86a1759e2c1d4d3fa2cf7b650cd627e91673f4278dd2b55fab4e4a43e5",
+    "obj_unit": "m",
+    "faces": 2852,
+    "source_kind": "DXF outline extruded for comparison",
+    "source_center_mm": [
+      0.0,
+      0.0,
+      0.8
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "volume_mm3": 12729.267591,
+    "uniform_centroid_mm": [
+      -0.0,
+      0.0,
+      0.0
+    ],
+    "visual_holes_xy_mm": [
+      [
+        -39.5,
+        -45.0
+      ],
+      [
+        -39.5,
+        -15.0
+      ],
+      [
+        -39.5,
+        15.0
+      ],
+      [
+        -39.5,
+        45.0
+      ],
+      [
+        39.5,
+        -45.0
+      ],
+      [
+        39.5,
+        -15.0
+      ],
+      [
+        39.5,
+        15.0
+      ],
+      [
+        39.5,
+        45.0
+      ]
+    ],
+    "visual_hole_diameter_mm": 2.1,
+    "notes": "Bare PCB only. R1.05 edge circles used. Components, cells and inner construction marks omitted."
+  },
+  "inhibit_pin": {
+    "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/BatteryCard/InhibitSwitch/build/OreSat_InhibitPin.STEP",
+    "source": "assets/vendor/oresat/original/BatteryCard/InhibitSwitch/build/OreSat_InhibitPin.STEP",
+    "sha256": "5cdaa3047a57e0136566b80a5fc499604ff975b251c06bda1fd2e66810a899f9",
+    "git_blob": "3c32792f20a3c3915b801254c67b8cca05595989",
+    "size_mm": [
+      5.4,
+      5.4,
+      20.6
+    ],
+    "mesh_size_mm": [
+      5.4,
+      5.4,
+      20.6
+    ],
+    "obj": "assets/vendor/oresat/inhibit_pin.obj",
+    "obj_sha256": "4795145da71dcd9ee46cae01f1ab4939729da7f20d85bf834863d814ad41612c",
+    "obj_unit": "m",
+    "faces": 4476,
+    "source_kind": "STEP solid",
+    "source_center_mm": [
+      -0.0,
+      10.3,
+      0.0
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "volume_mm3": 306.405208,
+    "uniform_centroid_mm": [
+      0.0,
+      0.0,
+      -0.179234
+    ],
+    "axial_r08_xy_mm": [],
+    "uniform_inertia_over_mass_mm2": [
+      [
+        38.357590368,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        38.357590368,
+        -0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        2.915961295
+      ]
+    ]
+  },
+  "end_cap": {
+    "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/Endcap/build/1U%2BZEndCapPCB.DXF",
+    "source": "assets/vendor/oresat/original/Endcap/build/1U+ZEndCapPCB.DXF",
+    "sha256": "4aa46edafe58cafa9e1594293b6c5822289e5956c7ee09c38b9a8bec624f23fb",
+    "git_blob": "4eef9e25c8cea250fde5863b75f5e79ecf4fc3b4",
+    "size_mm": [
+      105.6,
+      105.6,
+      1.6
+    ],
+    "mesh_size_mm": [
+      105.6,
+      105.6,
+      1.6
+    ],
+    "obj": "assets/vendor/oresat/end_cap.obj",
+    "obj_sha256": "32dc9f29bfa34e37d05f8a26f296582ff71dd41d8fc6571e0072183fb3425aa4",
+    "obj_unit": "m",
+    "faces": 4484,
+    "source_kind": "DXF outline extruded for comparison",
+    "source_center_mm": [
+      0.0,
+      0.0,
+      0.8
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "volume_mm3": 10617.716571,
+    "uniform_centroid_mm": [
+      0.189677,
+      0.278937,
+      0.0
+    ],
+    "visual_holes_xy_mm": [
+      [
+        -49.5,
+        -27.5
+      ],
+      [
+        -49.5,
+        27.5
+      ],
+      [
+        -27.5,
+        -49.5
+      ],
+      [
+        -27.5,
+        49.5
+      ],
+      [
+        27.5,
+        -49.5
+      ],
+      [
+        27.5,
+        49.5
+      ],
+      [
+        49.5,
+        -27.5
+      ],
+      [
+        49.5,
+        27.5
+      ]
+    ],
+    "visual_hole_diameter_mm": 2.1,
+    "notes": "PCB with central and corner cutouts. Thickness assumed. Electronics omitted."
+  },
+  "card_wedge": {
+    "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/Frames/build/CardWedge.STEP",
+    "source": "assets/vendor/oresat/original/Frames/build/CardWedge.STEP",
+    "sha256": "7d9162a879d1b1b7c2c2a0bf6e7752ba0c4d5d41d74231a97f3ba46581d65b19",
+    "git_blob": "906c9268840c9be33a25ae4bdeab1337c0f4a053",
+    "size_mm": [
+      72.8,
+      6.4,
+      2
+    ],
+    "mesh_size_mm": [
+      72.8,
+      6.4,
+      2.0
+    ],
+    "obj": "assets/vendor/oresat/card_wedge.obj",
+    "obj_sha256": "7e611a40415ae31b21e1f66321f86d509f7e0b42773e177d2ebca62d66917ba7",
+    "obj_unit": "m",
+    "faces": 1144,
+    "source_kind": "STEP solid",
+    "source_center_mm": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "volume_mm3": 768.811238,
+    "uniform_centroid_mm": [
+      -0.0,
+      0.464475,
+      -0.063128
+    ],
+    "axial_r08_xy_mm": [
+      [
+        -22.0,
+        -0.2
+      ],
+      [
+        0.0,
+        -0.2
+      ],
+      [
+        22.0,
+        -0.2
+      ]
+    ],
+    "uniform_inertia_over_mass_mm2": [
+      [
+        2.939880504,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        437.963181794,
+        -0.168202368
+      ],
+      [
+        0.0,
+        -0.168202368,
+        440.24436586
+      ]
+    ]
+  },
+  "card": {
+    "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/Cards/build/GenericCardPCBDefinition.DXF",
+    "source": "assets/vendor/oresat/original/Cards/build/GenericCardPCBDefinition.DXF",
+    "sha256": "dbd12ce0420bf6b377a250776ca1433c1f2b22975437292372f34cd8386fc1c0",
+    "git_blob": "99b966a542f057bb16f985d7b5a465c7ed65a025",
+    "size_mm": [
+      99.8,
+      94.6,
+      1.6
+    ],
+    "mesh_size_mm": [
+      99.8,
+      94.6,
+      1.6
+    ],
+    "obj": "assets/vendor/oresat/card.obj",
+    "obj_sha256": "014a30be762b6fc9cb2b88a987b829421a680d34b3610244ff64976968f18ce9",
+    "obj_unit": "m",
+    "faces": 1012,
+    "source_kind": "DXF outline extruded for comparison",
+    "source_center_mm": [
+      0.0,
+      2.5,
+      0.8
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "volume_mm3": 14651.818723,
+    "uniform_centroid_mm": [
+      0.363545,
+      0.194512,
+      0.0
+    ],
+    "visual_holes_xy_mm": [],
+    "visual_hole_diameter_mm": null,
+    "notes": "Closed router contour only. Thickness assumed. No populated components or connector."
+  },
+  "frame_y": {
+    "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/Frames/build/1U/1U_Y.STEP",
+    "source": "assets/vendor/oresat/original/Frames/build/1U/1U_Y.STEP",
+    "sha256": "90ff5d52b0dbdc332723ac673f617f77852556e6aea9e61e16c2c78c85b0925f",
+    "git_blob": "84b71a6eab7f79e1d1ee730fbcb82a46711fedf7",
+    "size_mm": [
+      83,
+      99.5,
+      11.5
+    ],
+    "mesh_size_mm": [
+      83.0,
+      99.5,
+      11.5
+    ],
+    "obj": "assets/vendor/oresat/frame_y.obj",
+    "obj_sha256": "31114225c5f0a71a822d0696c5a93bb7c42c51c6d13294274d405850e6d26e7e",
+    "obj_unit": "m",
+    "faces": 21986,
+    "source_kind": "STEP solid",
+    "source_center_mm": [
+      -0.0,
+      -0.0,
+      2.75
+    ],
+    "rotation": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "volume_mm3": 20064.931766,
+    "uniform_centroid_mm": [
+      2e-06,
+      -0.234665,
+      2.84321
+    ],
+    "axial_r08_xy_mm": [
+      [
+        -39.5,
+        -45.25
+      ],
+      [
+        -39.5,
+        -15.25
+      ],
+      [
+        -39.5,
+        14.75
+      ],
+      [
+        -39.5,
+        44.75
+      ],
+      [
+        39.5,
+        -45.25
+      ],
+      [
+        39.5,
+        -15.25
+      ],
+      [
+        39.5,
+        14.75
+      ],
+      [
+        39.5,
+        44.75
+      ]
+    ],
+    "uniform_inertia_over_mass_mm2": [
+      [
+        973.861369617,
+        0.000134117,
+        2.031e-06
+      ],
+      [
+        0.000134117,
+        718.175207726,
+        -0.138912515
+      ],
+      [
+        2.031e-06,
+        -0.138912515,
+        1686.495843377
+      ]
+    ]
+  }
+}

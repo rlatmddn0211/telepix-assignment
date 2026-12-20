@@ -1,0 +1,974 @@
+{
+  "integration_passed": true,
+  "verification_only": true,
+  "checkpoint_sha256": "a54d78f671727d8456ff68e0b22b2e9dd5e1d474683ad37060c6a8ac261a7d81",
+  "one_epoch": {
+    "epoch": 1,
+    "updates": 170,
+    "first_update": {
+      "indices": [
+        401,
+        786,
+        1574,
+        1840,
+        1499,
+        1686,
+        1889,
+        2102,
+        2113,
+        383,
+        2194,
+        2408,
+        1214,
+        1978,
+        1801,
+        1268
+      ],
+      "loss": 75.38622283935547,
+      "l1_loss": 0.9667268991470337,
+      "kld_loss": 7.441949367523193,
+      "gradient_norm": 985.7701416015625
+    },
+    "intervals": [
+      {
+        "loss": 13.014355964660645,
+        "l1_loss": 0.7976930570602417,
+        "kld_loss": 1.2216663002967834,
+        "gradient_norm": 214.06092987060546,
+        "epoch": 1,
+        "step": 50,
+        "batches": 50,
+        "seconds": 14.376466284506023,
+        "rows_per_second": 55.64649783668923,
+        "lr": [
+          1e-05,
+          1e-05
+        ],
+        "peak_cuda_bytes": 2072534016
+      },
+      {
+        "loss": 4.346400847434998,
+        "l1_loss": 0.3630030131340027,
+        "kld_loss": 0.3983397823572159,
+        "gradient_norm": 97.72357788085938,
+        "epoch": 1,
+        "step": 100,
+        "batches": 50,
+        "seconds": 13.665645374916494,
+        "rows_per_second": 58.540960053625604,
+        "lr": [
+          1e-05,
+          1e-05
+        ],
+        "peak_cuda_bytes": 2072534016
+      },
+      {
+        "loss": 3.4978600311279298,
+        "l1_loss": 0.2945681995153427,
+        "kld_loss": 0.32032918214797973,
+        "gradient_norm": 80.80002128601075,
+        "epoch": 1,
+        "step": 150,
+        "batches": 50,
+        "seconds": 13.537080797366798,
+        "rows_per_second": 59.09693618402678,
+        "lr": [
+          1e-05,
+          1e-05
+        ],
+        "peak_cuda_bytes": 2072534016
+      },
+      {
+        "loss": 3.1508550882339477,
+        "l1_loss": 0.2821079187095165,
+        "kld_loss": 0.28687471747398374,
+        "gradient_norm": 77.55007495880128,
+        "epoch": 1,
+        "step": 170,
+        "batches": 20,
+        "seconds": 5.6052780617028475,
+        "rows_per_second": 57.08905008412483,
+        "lr": [
+          1e-05,
+          1e-05
+        ],
+        "peak_cuda_bytes": 2072534016
+      }
+    ],
+    "diagnostics": {
+      "grasp": {
+        "1": {
+          "joint_mae_rad": [
+            0.02489146590232849,
+            0.042834483087062836,
+            0.022543299943208694,
+            4.6062468754826114e-05,
+            0.06348911672830582,
+            0.011411124840378761
+          ],
+          "closure_mae": 0.059564463794231415,
+          "tcp_xy_mm": 16.111629274298146,
+          "tcp_z_mm": 34.67861099417077
+        },
+        "4": {
+          "joint_mae_rad": [
+            0.02981634996831417,
+            0.025067782029509544,
+            0.00909125804901123,
+            2.486705852788873e-05,
+            0.029631858691573143,
+            0.018322020769119263
+          ],
+          "closure_mae": 0.01861252263188362,
+          "tcp_xy_mm": 18.873632990035816,
+          "tcp_z_mm": 18.449334158417685
+        },
+        "20": {
+          "joint_mae_rad": [
+            0.008729738183319569,
+            0.015838298946619034,
+            0.008977437391877174,
+            8.440018063993193e-06,
+            0.00923867803066969,
+            0.00795900821685791
+          ],
+          "closure_mae": 0.29159101843833923,
+          "tcp_xy_mm": 6.601473624822967,
+          "tcp_z_mm": 7.156535149763087
+        }
+      },
+      "hold": {
+        "1": {
+          "joint_mae_rad": [
+            0.011642727069556713,
+            0.011059758253395557,
+            0.01053076982498169,
+            5.412101927504409e-06,
+            0.00608869781717658,
+            0.023029619827866554
+          ],
+          "closure_mae": 0.042003083974123,
+          "tcp_xy_mm": 10.015887258006565,
+          "tcp_z_mm": 3.3216945500247084
+        },
+        "4": {
+          "joint_mae_rad": [
+            0.02003560960292816,
+            0.0037576674949377775,
+            0.019177604466676712,
+            1.189708746096585e-05,
+            0.017635315656661987,
+            0.03872010484337807
+          ],
+          "closure_mae": 0.03950192779302597,
+          "tcp_xy_mm": 14.623937645322266,
+          "tcp_z_mm": 9.647253764399952
+        },
+        "20": {
+          "joint_mae_rad": [
+            0.02779199182987213,
+            0.057603128254413605,
+            0.03686070442199707,
+            6.411075446521863e-05,
+            0.09094170480966568,
+            0.010575184598565102
+          ],
+          "closure_mae": 0.048041440546512604,
+          "tcp_xy_mm": 17.58419740627376,
+          "tcp_z_mm": 50.279572016646256
+        }
+      },
+      "insert": {
+        "1": {
+          "joint_mae_rad": [
+            0.027082476764917374,
+            0.019152771681547165,
+            0.016141999512910843,
+            2.5272369384765625e-05,
+            0.029423773288726807,
+            0.05823838710784912
+          ],
+          "closure_mae": 0.017915839329361916,
+          "tcp_xy_mm": 17.44358333432485,
+          "tcp_z_mm": 17.840290619530172
+        },
+        "4": {
+          "joint_mae_rad": [
+            0.023763397708535194,
+            0.0018515258561819792,
+            0.008289432153105736,
+            6.67572021484375e-06,
+            0.000764822936616838,
+            0.057199012488126755
+          ],
+          "closure_mae": 0.028323033824563026,
+          "tcp_xy_mm": 15.786631634953679,
+          "tcp_z_mm": 4.289416580712088
+        },
+        "20": {
+          "joint_mae_rad": [
+            0.033333562314510345,
+            0.049197886139154434,
+            0.020269716158509254,
+            5.1140785217285156e-05,
+            0.07977305352687836,
+            0.061606377363204956
+          ],
+          "closure_mae": 0.02316085621714592,
+          "tcp_xy_mm": 21.43207700627729,
+          "tcp_z_mm": 38.23153240383231
+        }
+      },
+      "release": {
+        "1": {
+          "joint_mae_rad": [
+            0.006550109479576349,
+            0.0011824220418930054,
+            0.012038921937346458,
+            5.9604644775390625e-06,
+            0.00745347747579217,
+            0.03558344766497612
+          ],
+          "closure_mae": 0.08698903024196625,
+          "tcp_xy_mm": 7.354633541003317,
+          "tcp_z_mm": 5.052719630155488
+        },
+        "4": {
+          "joint_mae_rad": [
+            0.0066149113699793816,
+            0.0007845222717151046,
+            0.011552035808563232,
+            5.14984139954322e-06,
+            0.005732339806854725,
+            0.03698878362774849
+          ],
+          "closure_mae": 0.08304373919963837,
+          "tcp_xy_mm": 7.465254772091413,
+          "tcp_z_mm": 4.634172385651744
+        },
+        "20": {
+          "joint_mae_rad": [
+            0.020016411319375038,
+            0.006825330667197704,
+            0.006343257613480091,
+            4.0531158447265625e-06,
+            0.003627866506576538,
+            0.05221328139305115
+          ],
+          "closure_mae": 0.01269926130771637,
+          "tcp_xy_mm": 13.209250520570375,
+          "tcp_z_mm": 1.8881601983549463
+        }
+      }
+    }
+  },
+  "first_observation": {
+    "inputs": [
+      "observation.state",
+      "observation.images.external",
+      "observation.images.wrist"
+    ],
+    "identical_preprocessing": true,
+    "rerender": {
+      "external": {
+        "max_uint8_delta": 1,
+        "changed_channels": 6
+      },
+      "wrist": {
+        "max_uint8_delta": 0,
+        "changed_channels": 0
+      }
+    },
+    "state_dim": 7,
+    "official_actions_matched": 4,
+    "updates": 170
+  },
+  "recorded_rgb_exact_replays": 10,
+  "fresh_render": {
+    "id": "train_00_00",
+    "elapsed_ms": 4272,
+    "stop_reason": "collision",
+    "events_equal": true,
+    "original_elapsed_ms": 4289,
+    "compared_steps": 80,
+    "first_rgb_uint8_max_delta": 0,
+    "max_applied_rad_delta": 0.023911757236749764,
+    "max_applied_closure_delta": 0.00738292932510376
+  },
+  "history_first_observation": {
+    "inputs": [
+      "observation.state",
+      "observation.images.external",
+      "observation.images.wrist"
+    ],
+    "identical_preprocessing": true,
+    "rerender": {
+      "external": {
+        "max_uint8_delta": 1,
+        "changed_channels": 6
+      },
+      "wrist": {
+        "max_uint8_delta": 0,
+        "changed_channels": 0
+      }
+    },
+    "state_dim": 14,
+    "official_actions_matched": 1,
+    "updates": 1
+  },
+  "history_single_action_trial": {
+    "success": false,
+    "failure": "timeout",
+    "detail": "15000 ms: no completion within 15 s",
+    "events_ms": {
+      "settled": 300
+    },
+    "elapsed_ms": 15000,
+    "peak_lift_mm": 0.002545476410488281,
+    "max_slip_mm": 0.0,
+    "stable_ms": 0,
+    "support_ms": 0,
+    "stop_reason": "timeout",
+    "invalid_request": null,
+    "limiter": {
+      "commands": 294,
+      "limited": 240,
+      "fraction": 0.8163265306122449,
+      "max_consecutive": 75,
+      "axis_limited": [
+        16,
+        37,
+        58,
+        0,
+        72,
+        207,
+        5
+      ],
+      "max_abs_correction": [
+        0.0415670410990715,
+        0.12661424125587378,
+        0.19013564543509887,
+        0.0,
+        0.3156558542417949,
+        0.12304692578315735,
+        0.33019749641418455
+      ],
+      "peak_speed_rad_s": 0.6000000000000005,
+      "peak_accel_rad_s2": 1.2000000000000455,
+      "max_delta_closure": 0.08000000000000002
+    },
+    "last_event": "settled",
+    "first_missing_event": "grasp",
+    "longest_high_ms": 0,
+    "transport_ms": null,
+    "first_contact_loss_ms": null,
+    "max_centered_held_depth_mm": null,
+    "commands": 294,
+    "queries": 294,
+    "opening_after_hold_ms": null,
+    "wall_s": 7.0189626989886165,
+    "mean_inference_ms": 15.370653939059599
+  },
+  "summary": {
+    "split": "train10",
+    "swap_first": false,
+    "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+    "attempts": 10,
+    "successes": 0,
+    "outcomes": {
+      "collision": 6,
+      "grasp_failed": 3,
+      "timeout": 1
+    },
+    "reached": {
+      "settled": 10,
+      "grasp": 0,
+      "liftoff": 0,
+      "lift": 0,
+      "hold": 0,
+      "insert": 0,
+      "depth23": 0,
+      "release": 0,
+      "retreat": 0,
+      "seated": 0
+    },
+    "missing": {
+      "grasp": 10
+    }
+  },
+  "commands": 773,
+  "limited": 773,
+  "queries": 195,
+  "trials": [
+    {
+      "success": false,
+      "failure": "collision",
+      "detail": "4289 ms: ['right_pad1', 'socket_08'], penetration 0.0086 mm",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 4289,
+      "peak_lift_mm": 0.0024563521223270866,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "collision",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 80,
+        "limited": 80,
+        "fraction": 1.0,
+        "max_consecutive": 80,
+        "axis_limited": [
+          80,
+          63,
+          74,
+          0,
+          75,
+          77,
+          12
+        ],
+        "max_abs_correction": [
+          0.1477418155670166,
+          0.10190315246582204,
+          0.10268311457419799,
+          0.0,
+          0.137275007264561,
+          0.1524177930355074,
+          0.08618847846984867
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 80,
+      "queries": 20,
+      "opening_after_hold_ms": null,
+      "wall_s": 1.3026508577167988,
+      "mean_inference_ms": 35.44071731157601,
+      "id": "train_00_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "b53f40018710d3a07ce2753a7e547c46e50164fd7d4cdbfbd4aa7657a1564bfe",
+      "first_image_source": "train_00_00"
+    },
+    {
+      "success": false,
+      "failure": "collision",
+      "detail": "5544 ms: ['right_pad1', 'socket_00'], penetration 0.0085 mm",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 5544,
+      "peak_lift_mm": 0.00629796933875386,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "collision",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 105,
+        "limited": 105,
+        "fraction": 1.0,
+        "max_consecutive": 105,
+        "axis_limited": [
+          103,
+          86,
+          97,
+          0,
+          98,
+          99,
+          15
+        ],
+        "max_abs_correction": [
+          0.1479784460067749,
+          0.09736586928367552,
+          0.10210316138053344,
+          0.0,
+          0.13690355111832075,
+          0.14871342396736165,
+          0.08392976045608525
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 105,
+      "queries": 27,
+      "opening_after_hold_ms": null,
+      "wall_s": 1.1738842707127333,
+      "mean_inference_ms": 15.295239579346445,
+      "id": "train_04_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "b921b09713b3587d00bf98ff55f74cb15217f020e55a00bb6f40631113a9f025",
+      "first_image_source": "train_04_00"
+    },
+    {
+      "success": false,
+      "failure": "grasp_failed",
+      "detail": "2485 ms: no sustained bilateral grasp before liftoff",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2485,
+      "peak_lift_mm": 9.81037240886066,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "grasp_failed",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 44,
+        "limited": 44,
+        "fraction": 1.0,
+        "max_consecutive": 44,
+        "axis_limited": [
+          44,
+          27,
+          40,
+          0,
+          43,
+          43,
+          7
+        ],
+        "max_abs_correction": [
+          0.14791699361801147,
+          0.07579871678352357,
+          0.10238163428092406,
+          0.0,
+          0.13731625367874556,
+          0.17025210827589032,
+          0.07721434354782103
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 44,
+      "queries": 11,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.507370469160378,
+      "mean_inference_ms": 15.116428702392362,
+      "id": "train_06_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "dc3448410a229cd53454c2ac53cc994f9059a525716f9dc93a5e72e08aa8d845",
+      "first_image_source": "train_06_00"
+    },
+    {
+      "success": false,
+      "failure": "timeout",
+      "detail": "15000 ms: no completion within 15 s",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 15000,
+      "peak_lift_mm": 3.525822440607277,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "timeout",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 294,
+        "limited": 294,
+        "fraction": 1.0,
+        "max_consecutive": 294,
+        "axis_limited": [
+          275,
+          256,
+          273,
+          0,
+          285,
+          268,
+          76
+        ],
+        "max_abs_correction": [
+          0.14777674388885498,
+          0.1333615543842317,
+          0.10237865404868529,
+          0.0,
+          0.13899892872933484,
+          0.1764742943048454,
+          0.1328202784061432
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 294,
+      "queries": 74,
+      "opening_after_hold_ms": null,
+      "wall_s": 3.1283069690689445,
+      "mean_inference_ms": 14.680878120801738,
+      "id": "train_07_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "1ac72aabefda5575804eefafab888e67a5082613b369f713db0e644eeb82eb11",
+      "first_image_source": "train_07_00"
+    },
+    {
+      "success": false,
+      "failure": "collision",
+      "detail": "2270 ms: ['handle', 'geom 45'], penetration 0.0894 mm",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2270,
+      "peak_lift_mm": 0.752148542496536,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "collision",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 40,
+        "limited": 40,
+        "fraction": 1.0,
+        "max_consecutive": 40,
+        "axis_limited": [
+          40,
+          24,
+          36,
+          0,
+          39,
+          39,
+          7
+        ],
+        "max_abs_correction": [
+          0.14782085132598877,
+          0.0754573907852173,
+          0.10232536749625609,
+          0.0,
+          0.13741174031967573,
+          0.14890804886817766,
+          0.07903405845165251
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 40,
+      "queries": 10,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.4418328031897545,
+      "mean_inference_ms": 13.518650643527508,
+      "id": "train_12_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "ed2bb648bca04e0758dc2e761974e9802a285ccd331baf7a08bd46a2813ba986",
+      "first_image_source": "train_12_00"
+    },
+    {
+      "success": false,
+      "failure": "collision",
+      "detail": "2278 ms: ['handle', 'geom 45'], penetration 0.1359 mm",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2278,
+      "peak_lift_mm": 0.49324225485352885,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "collision",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 40,
+        "limited": 40,
+        "fraction": 1.0,
+        "max_consecutive": 40,
+        "axis_limited": [
+          40,
+          24,
+          36,
+          0,
+          39,
+          40,
+          7
+        ],
+        "max_abs_correction": [
+          0.1479978026151657,
+          0.075402405500412,
+          0.10242228464866088,
+          0.0,
+          0.13728835870499068,
+          0.1531294128894808,
+          0.07830205380916594
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 40,
+      "queries": 10,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.4531608149409294,
+      "mean_inference_ms": 14.394258335232735,
+      "id": "train_13_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "f4fde34bdba2c216fc0feb3a119224d69c7f0cf05fa49672bd414d11cc11d1cf",
+      "first_image_source": "train_13_00"
+    },
+    {
+      "success": false,
+      "failure": "grasp_failed",
+      "detail": "2500 ms: no sustained bilateral grasp before liftoff",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2500,
+      "peak_lift_mm": 9.70714035252574,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "grasp_failed",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 44,
+        "limited": 44,
+        "fraction": 1.0,
+        "max_consecutive": 44,
+        "axis_limited": [
+          44,
+          28,
+          40,
+          0,
+          43,
+          43,
+          7
+        ],
+        "max_abs_correction": [
+          0.14752400529384613,
+          0.07476728820800782,
+          0.10253326849723265,
+          0.0,
+          0.13716116239304,
+          0.18498250216245649,
+          0.07811124444007872
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 44,
+      "queries": 11,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.5126733398064971,
+      "mean_inference_ms": 15.416664325378157,
+      "id": "train_16_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "eb7f3db1dbbbb08a32cabc306132d83566d79ed9552f8e6fa8bc2d9839afc302",
+      "first_image_source": "train_16_00"
+    },
+    {
+      "success": false,
+      "failure": "collision",
+      "detail": "2297 ms: ['handle', 'geom 45'], penetration 0.1440 mm",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2297,
+      "peak_lift_mm": 0.006404456087116057,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "collision",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 40,
+        "limited": 40,
+        "fraction": 1.0,
+        "max_consecutive": 40,
+        "axis_limited": [
+          40,
+          24,
+          36,
+          0,
+          39,
+          39,
+          7
+        ],
+        "max_abs_correction": [
+          0.14792317330837249,
+          0.0757800009250641,
+          0.10235588507438109,
+          0.0,
+          0.1374309330152934,
+          0.15323536014556904,
+          0.07883709490299223
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 40,
+      "queries": 10,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.4589942926540971,
+      "mean_inference_ms": 14.666407089680433,
+      "id": "train_18_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "1c2e8d097b5fe3e8002156ef0af8e8fe3b009d252eb277b02ca791a1cd8036f9",
+      "first_image_source": "train_18_00"
+    },
+    {
+      "success": false,
+      "failure": "grasp_failed",
+      "detail": "2445 ms: no sustained bilateral grasp before liftoff",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2445,
+      "peak_lift_mm": 8.748738315928858,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "grasp_failed",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 43,
+        "limited": 43,
+        "fraction": 1.0,
+        "max_consecutive": 43,
+        "axis_limited": [
+          43,
+          28,
+          39,
+          0,
+          41,
+          41,
+          7
+        ],
+        "max_abs_correction": [
+          0.14745532155036925,
+          0.09770512318611124,
+          0.10239868120932982,
+          0.0,
+          0.13707378198379927,
+          0.15173442578315754,
+          0.07816906094551085
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 43,
+      "queries": 11,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.5015771044418216,
+      "mean_inference_ms": 15.163630331781777,
+      "id": "train_20_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "1e68e4f484e13dcaa73a1f472b4be4610a84c40cb89f58317921ea821cb25536",
+      "first_image_source": "train_20_00"
+    },
+    {
+      "success": false,
+      "failure": "collision",
+      "detail": "2431 ms: ['handle', 'geom 45'], penetration 0.1372 mm",
+      "events_ms": {
+        "settled": 300
+      },
+      "elapsed_ms": 2431,
+      "peak_lift_mm": 0.006788975173445519,
+      "max_slip_mm": 0.0,
+      "stable_ms": 0,
+      "support_ms": 0,
+      "stop_reason": "collision",
+      "invalid_request": null,
+      "limiter": {
+        "commands": 43,
+        "limited": 43,
+        "fraction": 1.0,
+        "max_consecutive": 43,
+        "axis_limited": [
+          43,
+          27,
+          39,
+          0,
+          42,
+          41,
+          8
+        ],
+        "max_abs_correction": [
+          0.14769285035133362,
+          0.1006332311630247,
+          0.10247175650382445,
+          0.0,
+          0.13735869218582564,
+          0.14879161119460893,
+          0.08088902950286864
+        ],
+        "peak_speed_rad_s": 0.6000000000000005,
+        "peak_accel_rad_s2": 1.2000000000000455,
+        "max_delta_closure": 0.08000000000000002
+      },
+      "last_event": "settled",
+      "first_missing_event": "grasp",
+      "longest_high_ms": 0,
+      "transport_ms": null,
+      "first_contact_loss_ms": null,
+      "max_centered_held_depth_mm": null,
+      "commands": 43,
+      "queries": 11,
+      "opening_after_hold_ms": null,
+      "wall_s": 0.49623065162450075,
+      "mean_inference_ms": 15.030951408500021,
+      "id": "train_24_00",
+      "config_sha256": "7890e41305af93a9ab286ac738c1ac81bdeecb1264d3d84b89fa9899200e24e7",
+      "trace_sha256": "aa3bf1609b1cdcae0f5455702f332c3de5929877b6b54cefc95674748d01b01f",
+      "first_image_source": "train_24_00"
+    }
+  ]
+}

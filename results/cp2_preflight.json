@@ -1,0 +1,128 @@
+{
+  "mujoco": "3.3.0",
+  "cp1_peak_tcp_error_mm": {
+    "native": 2.2597,
+    "hold": 51.9923,
+    "linear": 1.8582
+  },
+  "interior_collision": {
+    "first_contact_percent": 71,
+    "last_contact_percent": 97
+  },
+  "open_hand_kinematics": {
+    "placements": 25,
+    "ik_targets": 5275,
+    "target_contacts": 0,
+    "unloaded_replays": [
+      {
+        "x_mm": 540,
+        "y_mm": -190,
+        "steps": 10550,
+        "peak_TCP_mm": 0.4772,
+        "peak_rad_s": 0.4607
+      },
+      {
+        "x_mm": 540,
+        "y_mm": -90,
+        "steps": 10550,
+        "peak_TCP_mm": 0.4772,
+        "peak_rad_s": 0.3262
+      },
+      {
+        "x_mm": 600,
+        "y_mm": -140,
+        "steps": 10550,
+        "peak_TCP_mm": 0.4772,
+        "peak_rad_s": 0.3651
+      },
+      {
+        "x_mm": 660,
+        "y_mm": -190,
+        "steps": 10550,
+        "peak_TCP_mm": 0.4772,
+        "peak_rad_s": 0.4035
+      },
+      {
+        "x_mm": 660,
+        "y_mm": -90,
+        "steps": 10550,
+        "peak_TCP_mm": 0.4772,
+        "peak_rad_s": 0.308
+      }
+    ],
+    "max_joint_speed_rad_s": [
+      0.4598,
+      0.2183,
+      0.305,
+      0.003,
+      0.3247,
+      0.4598
+    ],
+    "max_joint_accel_rad_s2": [
+      0.6163,
+      0.5978,
+      0.5222,
+      0.0592,
+      0.859,
+      0.6165
+    ]
+  },
+  "stationary_pin": [
+    {
+      "command": 0.4745,
+      "measured_gap_mm": 46.015,
+      "pad_center_z_mm": 46.001,
+      "min_normal_per_side_N": [
+        0.0,
+        0.0
+      ],
+      "mean_normal_per_side_N": [
+        0.0,
+        0.0
+      ],
+      "tip_z_mm": -0.018
+    },
+    {
+      "command": 0.5,
+      "measured_gap_mm": 45.746,
+      "pad_center_z_mm": 45.946,
+      "min_normal_per_side_N": [
+        12.267,
+        11.941
+      ],
+      "mean_normal_per_side_N": [
+        12.29,
+        11.995
+      ],
+      "tip_z_mm": -0.019
+    },
+    {
+      "command": 0.52,
+      "measured_gap_mm": 45.629,
+      "pad_center_z_mm": 45.93,
+      "min_normal_per_side_N": [
+        22.903,
+        22.371
+      ],
+      "mean_normal_per_side_N": [
+        22.931,
+        22.413
+      ],
+      "tip_z_mm": -0.028
+    },
+    {
+      "command": 0.54,
+      "measured_gap_mm": 45.566,
+      "pad_center_z_mm": 45.912,
+      "min_normal_per_side_N": [
+        34.355,
+        33.687
+      ],
+      "mean_normal_per_side_N": [
+        34.391,
+        33.739
+      ],
+      "tip_z_mm": -0.033
+    }
+  ]
+}

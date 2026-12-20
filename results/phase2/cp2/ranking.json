@@ -1,0 +1,177 @@
+{
+  "recommended": "solar_pcb",
+  "rubric": [
+    [
+      "learning",
+      "precision",
+      10,
+      2,
+      2
+    ],
+    [
+      "learning",
+      "curriculum",
+      10,
+      4,
+      3
+    ],
+    [
+      "learning",
+      "visibility",
+      5,
+      5,
+      1
+    ],
+    [
+      "learning",
+      "motion",
+      10,
+      4,
+      3
+    ],
+    [
+      "physical",
+      "grasp",
+      10,
+      2,
+      3
+    ],
+    [
+      "physical",
+      "transport",
+      5,
+      4,
+      2
+    ],
+    [
+      "physical",
+      "release",
+      10,
+      5,
+      3
+    ],
+    [
+      "physical",
+      "trials",
+      5,
+      null,
+      null
+    ],
+    [
+      "reuse",
+      "control",
+      10,
+      5,
+      4
+    ],
+    [
+      "reuse",
+      "cost",
+      5,
+      4,
+      3
+    ],
+    [
+      "relevance",
+      "assembly",
+      10,
+      4,
+      4
+    ],
+    [
+      "presentation",
+      "clarity",
+      10,
+      5,
+      3
+    ]
+  ],
+  "parts": {
+    "solar_pcb": {
+      "status": "assessed",
+      "marks": {
+        "precision": 2,
+        "curriculum": 4,
+        "visibility": 5,
+        "motion": 4,
+        "grasp": 2,
+        "transport": 4,
+        "release": 5,
+        "trials": 5,
+        "control": 5,
+        "cost": 4,
+        "assembly": 4,
+        "clarity": 5
+      },
+      "points": {
+        "learning": 25.0,
+        "physical": 23.0,
+        "reuse": 14.0,
+        "relevance": 8.0,
+        "presentation": 10.0
+      },
+      "total": 80.0,
+      "eligible": true,
+      "one_side_mm": 1.0605257769045409,
+      "wrist_pixels": 6580,
+      "successes_of_10": 10
+    },
+    "inhibit_pin": {
+      "status": "assessed",
+      "marks": {
+        "precision": 2,
+        "curriculum": 3,
+        "visibility": 1,
+        "motion": 3,
+        "grasp": 3,
+        "transport": 2,
+        "release": 3,
+        "trials": 4,
+        "control": 4,
+        "cost": 3,
+        "assembly": 4,
+        "clarity": 3
+      },
+      "points": {
+        "learning": 17.0,
+        "physical": 18.0,
+        "reuse": 11.0,
+        "relevance": 8.0,
+        "presentation": 6.0
+      },
+      "total": 60.0,
+      "eligible": false,
+      "one_side_mm": 39.8605244532772,
+      "wrist_pixels": 70,
+      "successes_of_10": 9
+    },
+    "end_cap": {
+      "status": "screened_out",
+      "reason": "Both principal planar widths exceed the open gap",
+      "points": {},
+      "total": null,
+      "one_side_mm": -10.239475288340984,
+      "wrist_pixels": 5293,
+      "successes_of_10": null
+    },
+    "card_wedge": {
+      "status": "screened_out",
+      "reason": "0.6 mm nominal end space vs 8 mm pad in end-grasp orientation",
+      "points": {},
+      "total": null,
+      "one_side_mm": 6.160522866890432,
+      "wrist_pixels": 310,
+      "successes_of_10": null
+    },
+    "card": {
+      "status": "screened_out",
+      "reason": "Both principal planar widths exceed the open gap",
+      "points": {},
+      "total": null,
+      "one_side_mm": -7.339474671282076,
+      "wrist_pixels": 7150,
+      "successes_of_10": null
+    }
+  },
+  "scope": "Manual technical marks 0 to 5, chance of ACT success not estimated."
+}

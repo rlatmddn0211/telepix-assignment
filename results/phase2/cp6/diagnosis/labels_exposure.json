@@ -1,0 +1,177 @@
+{
+  "schedules": {
+    "base": "c0d4e8db74e12fe25b4fa77687b4da0f4f5bacb86d7b4e3c59eaf03a17d15c32",
+    "recovery": "d656363eb5553ed0e6680408427619d035cd17bfb6f39e828333f20e89909ca1"
+  },
+  "counts": {
+    "base": {
+      "count": 1600000,
+      "starts": {
+        "align": 127271,
+        "approach": 242449,
+        "close": 90916,
+        "descend": 139382,
+        "grasp": 42427,
+        "hold": 121206,
+        "lift": 133313,
+        "release": 90906,
+        "retreat": 127278,
+        "seat": 151516,
+        "transfer": 272726,
+        "verify": 60610
+      },
+      "valid_tokens": {
+        "align": 2545487,
+        "approach": 3697416,
+        "close": 1818157,
+        "descend": 2787796,
+        "grasp": 848538,
+        "hold": 2423981,
+        "lift": 2666520,
+        "release": 1818043,
+        "retreat": 2545577,
+        "seat": 3030284,
+        "transfer": 5454440,
+        "verify": 1212175
+      },
+      "all_open_first4": 557604,
+      "all_open_full_valid_horizon": 460640,
+      "high_open_pregrasp": 24235,
+      "high_static_z_200ms": 0,
+      "high_descend_over_1mm_200ms": 12118
+    },
+    "recovery": {
+      "count": 1600000,
+      "starts": {
+        "align": 120312,
+        "approach": 229381,
+        "brake": 2050,
+        "clear": 7500,
+        "close": 94129,
+        "coarse": 23534,
+        "descend": 143819,
+        "fine": 25516,
+        "grasp": 40172,
+        "hold": 114766,
+        "lift": 126158,
+        "release": 85954,
+        "reopen": 1400,
+        "retreat": 123372,
+        "seat": 143308,
+        "transfer": 258019,
+        "verify": 60610
+      },
+      "valid_tokens": {
+        "align": 2406771,
+        "approach": 3498915,
+        "brake": 5200,
+        "clear": 125650,
+        "close": 1871218,
+        "coarse": 248808,
+        "descend": 3240879,
+        "fine": 356980,
+        "grasp": 861716,
+        "hold": 2294995,
+        "lift": 2566023,
+        "release": 1719115,
+        "reopen": 8150,
+        "retreat": 2423280,
+        "seat": 2865624,
+        "transfer": 5161021,
+        "verify": 1194069
+      },
+      "all_open_first4": 600985,
+      "all_open_full_valid_horizon": 501236,
+      "high_open_pregrasp": 75116,
+      "high_static_z_200ms": 50150,
+      "high_descend_over_1mm_200ms": 13442
+    },
+    "removed": {
+      "count": 80000,
+      "starts": {
+        "align": 6959,
+        "approach": 13068,
+        "close": 4787,
+        "descend": 7563,
+        "grasp": 2255,
+        "hold": 6440,
+        "lift": 7155,
+        "release": 4952,
+        "retreat": 3906,
+        "seat": 8208,
+        "transfer": 14707
+      },
+      "valid_tokens": {
+        "align": 138716,
+        "approach": 198501,
+        "close": 96939,
+        "descend": 152129,
+        "grasp": 44822,
+        "hold": 128986,
+        "lift": 142497,
+        "release": 98928,
+        "retreat": 122297,
+        "seat": 164660,
+        "transfer": 293419,
+        "verify": 18106
+      },
+      "all_open_first4": 23869,
+      "all_open_full_valid_horizon": 18654,
+      "high_open_pregrasp": 1319,
+      "high_static_z_200ms": 0,
+      "high_descend_over_1mm_200ms": 676
+    },
+    "added": {
+      "count": 80000,
+      "starts": {
+        "brake": 2050,
+        "clear": 7500,
+        "close": 8000,
+        "coarse": 23534,
+        "descend": 12000,
+        "fine": 25516,
+        "reopen": 1400
+      },
+      "valid_tokens": {
+        "brake": 5200,
+        "clear": 125650,
+        "close": 150000,
+        "coarse": 248808,
+        "descend": 605212,
+        "fine": 356980,
+        "grasp": 58000,
+        "lift": 42000,
+        "reopen": 8150
+      },
+      "all_open_first4": 67250,
+      "all_open_full_valid_horizon": 59250,
+      "high_open_pregrasp": 52200,
+      "high_static_z_200ms": 50150,
+      "high_descend_over_1mm_200ms": 2000
+    },
+    "synthetic": {
+      "count": 40000,
+      "starts": {
+        "coarse": 18484,
+        "fine": 21516
+      },
+      "valid_tokens": {
+        "coarse": 147808,
+        "descend": 375212,
+        "fine": 276980
+      },
+      "all_open_first4": 40000,
+      "all_open_full_valid_horizon": 40000,
+      "high_open_pregrasp": 40000,
+      "high_static_z_200ms": 40000,
+      "high_descend_over_1mm_200ms": 0
+    }
+  },
+  "definitions": {
+    "high_open_pregrasp": "pre-grasp phase, abs(TCP z - staged alignment plane) <= 0.3 mm, measured gap >= 85 mm",
+    "all_open": "closure <= 1e-8 over indicated positions",
+    "starts": "sampled time windows including repeated exposures",
+    "valid_tokens": "individual supervised actions over all unpadded targets",
+    "high_static_z_200ms": "absolute TCP height change under 0.3 mm across the first four physical steps"
+  }
+}

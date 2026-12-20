@@ -1,0 +1,2926 @@
+{
+  "probe_sha256": "ec30361a54b46a6ea54ea4a872c073f9950214f0b5c9190e0ae4f919416078e0",
+  "reserve_sha256": "77a00c87a1dbb60ca527fb2f2f09104566ca191547f1c102d93a1fb36e2c0a25",
+  "checkpoint": "5eac977ed968fb1be7f531a9d29acf8d2a0e4de1bebe34ec71cde77829a2a850",
+  "units": "Signed Y change in mm from measured TCP at query. Positive goes toward world +Y.",
+  "direction": "Initial PCB Y minus TCP Y. Probe labels use \u00b10.2 mm nominal. Sign tests exclude nominal.",
+  "censoring": "Only complete 200 ms windows enter motion counts. Remaining chunk targets after a collision are predictions only.",
+  "controls": "FK of commanded arm targets at 50 ms intervals. Applied goals may differ from measured position.",
+  "teacher": "Same prefix. First four teacher actions brake, reopen or clear. Centering comes later.",
+  "cohorts": {
+    "cp5": {
+      "all": {
+        "all": {
+          "n": 40,
+          "full_200ms": 37,
+          "directional_full": 37,
+          "probe_misses_full": 6,
+          "request4_same_sign": 29,
+          "applied4_same_sign": 29,
+          "measured_same_sign": 28,
+          "request4_error_reduced": 24,
+          "applied4_error_reduced": 24,
+          "measured_same_sign_but_overshot_and_worse": 5,
+          "measured_y_error_reduced": 23,
+          "measured_x_error_reduced": 11,
+          "abs_y_need_median_mm": 6.3589692858802636,
+          "abs_y_end_median_mm": 3.9759008773499716,
+          "arm_limited_steps": 137,
+          "large_request_applied_difference": 16
+        },
+        "probe_correct": {
+          "n": 34,
+          "full_200ms": 31,
+          "directional_full": 31,
+          "probe_misses_full": 0,
+          "request4_same_sign": 25,
+          "applied4_same_sign": 25,
+          "measured_same_sign": 24,
+          "request4_error_reduced": 22,
+          "applied4_error_reduced": 22,
+          "measured_same_sign_but_overshot_and_worse": 3,
+          "measured_y_error_reduced": 21,
+          "measured_x_error_reduced": 10,
+          "abs_y_need_median_mm": 6.9483499473125505,
+          "abs_y_end_median_mm": 3.997277355109233,
+          "arm_limited_steps": 119,
+          "large_request_applied_difference": 15
+        },
+        "probe_wrong": {
+          "n": 6,
+          "full_200ms": 6,
+          "directional_full": 6,
+          "probe_misses_full": 6,
+          "request4_same_sign": 4,
+          "applied4_same_sign": 4,
+          "measured_same_sign": 4,
+          "request4_error_reduced": 2,
+          "applied4_error_reduced": 2,
+          "measured_same_sign_but_overshot_and_worse": 2,
+          "measured_y_error_reduced": 2,
+          "measured_x_error_reduced": 1,
+          "abs_y_need_median_mm": 1.3740981190299593,
+          "abs_y_end_median_mm": 2.4268500646172555,
+          "arm_limited_steps": 18,
+          "large_request_applied_difference": 1
+        }
+      },
+      "minus": {
+        "all": {
+          "n": 31,
+          "full_200ms": 28,
+          "directional_full": 28,
+          "probe_misses_full": 3,
+          "request4_same_sign": 23,
+          "applied4_same_sign": 23,
+          "measured_same_sign": 22,
+          "request4_error_reduced": 21,
+          "applied4_error_reduced": 21,
+          "measured_same_sign_but_overshot_and_worse": 2,
+          "measured_y_error_reduced": 20,
+          "measured_x_error_reduced": 8,
+          "abs_y_need_median_mm": 7.291982926423934,
+          "abs_y_end_median_mm": 3.5630676008550424,
+          "arm_limited_steps": 105,
+          "large_request_applied_difference": 13
+        },
+        "probe_correct": {
+          "n": 28,
+          "full_200ms": 25,
+          "directional_full": 25,
+          "probe_misses_full": 0,
+          "request4_same_sign": 22,
+          "applied4_same_sign": 22,
+          "measured_same_sign": 21,
+          "request4_error_reduced": 20,
+          "applied4_error_reduced": 20,
+          "measured_same_sign_but_overshot_and_worse": 2,
+          "measured_y_error_reduced": 19,
+          "measured_x_error_reduced": 7,
+          "abs_y_need_median_mm": 7.757907977795284,
+          "abs_y_end_median_mm": 3.9759008773499716,
+          "arm_limited_steps": 97,
+          "large_request_applied_difference": 13
+        },
+        "probe_wrong": {
+          "n": 3,
+          "full_200ms": 3,
+          "directional_full": 3,
+          "probe_misses_full": 3,
+          "request4_same_sign": 1,
+          "applied4_same_sign": 1,
+          "measured_same_sign": 1,
+          "request4_error_reduced": 1,
+          "applied4_error_reduced": 1,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 1,
+          "measured_x_error_reduced": 1,
+          "abs_y_need_median_mm": 1.467555699988253,
+          "abs_y_end_median_mm": 2.0792610174920014,
+          "arm_limited_steps": 8,
+          "large_request_applied_difference": 0
+        }
+      },
+      "plus": {
+        "all": {
+          "n": 9,
+          "full_200ms": 9,
+          "directional_full": 9,
+          "probe_misses_full": 3,
+          "request4_same_sign": 6,
+          "applied4_same_sign": 6,
+          "measured_same_sign": 6,
+          "request4_error_reduced": 3,
+          "applied4_error_reduced": 3,
+          "measured_same_sign_but_overshot_and_worse": 3,
+          "measured_y_error_reduced": 3,
+          "measured_x_error_reduced": 3,
+          "abs_y_need_median_mm": 4.227242103155021,
+          "abs_y_end_median_mm": 4.173371066023265,
+          "arm_limited_steps": 32,
+          "large_request_applied_difference": 3
+        },
+        "probe_correct": {
+          "n": 6,
+          "full_200ms": 6,
+          "directional_full": 6,
+          "probe_misses_full": 0,
+          "request4_same_sign": 3,
+          "applied4_same_sign": 3,
+          "measured_same_sign": 3,
+          "request4_error_reduced": 2,
+          "applied4_error_reduced": 2,
+          "measured_same_sign_but_overshot_and_worse": 1,
+          "measured_y_error_reduced": 2,
+          "measured_x_error_reduced": 3,
+          "abs_y_need_median_mm": 5.403986697422042,
+          "abs_y_end_median_mm": 5.911441306518938,
+          "arm_limited_steps": 22,
+          "large_request_applied_difference": 2
+        },
+        "probe_wrong": {
+          "n": 3,
+          "full_200ms": 3,
+          "directional_full": 3,
+          "probe_misses_full": 3,
+          "request4_same_sign": 3,
+          "applied4_same_sign": 3,
+          "measured_same_sign": 3,
+          "request4_error_reduced": 1,
+          "applied4_error_reduced": 1,
+          "measured_same_sign_but_overshot_and_worse": 2,
+          "measured_y_error_reduced": 1,
+          "measured_x_error_reduced": 0,
+          "abs_y_need_median_mm": 1.2806405380716654,
+          "abs_y_end_median_mm": 2.7744391117425096,
+          "arm_limited_steps": 10,
+          "large_request_applied_difference": 1
+        }
+      }
+    },
+    "reserve": {
+      "all": {
+        "all": {
+          "n": 19,
+          "full_200ms": 19,
+          "directional_full": 18,
+          "probe_misses_full": 2,
+          "request4_same_sign": 13,
+          "applied4_same_sign": 14,
+          "measured_same_sign": 14,
+          "request4_error_reduced": 10,
+          "applied4_error_reduced": 11,
+          "measured_same_sign_but_overshot_and_worse": 3,
+          "measured_y_error_reduced": 11,
+          "measured_x_error_reduced": 14,
+          "abs_y_need_median_mm": 5.041956700061277,
+          "abs_y_end_median_mm": 5.171307730341937,
+          "arm_limited_steps": 73,
+          "large_request_applied_difference": 10
+        },
+        "probe_correct": {
+          "n": 17,
+          "full_200ms": 17,
+          "directional_full": 17,
+          "probe_misses_full": 0,
+          "request4_same_sign": 12,
+          "applied4_same_sign": 13,
+          "measured_same_sign": 13,
+          "request4_error_reduced": 9,
+          "applied4_error_reduced": 10,
+          "measured_same_sign_but_overshot_and_worse": 3,
+          "measured_y_error_reduced": 10,
+          "measured_x_error_reduced": 12,
+          "abs_y_need_median_mm": 5.041956700061277,
+          "abs_y_end_median_mm": 4.321047157878596,
+          "arm_limited_steps": 65,
+          "large_request_applied_difference": 8
+        },
+        "probe_wrong": {
+          "n": 2,
+          "full_200ms": 2,
+          "directional_full": 1,
+          "probe_misses_full": 2,
+          "request4_same_sign": 1,
+          "applied4_same_sign": 1,
+          "measured_same_sign": 1,
+          "request4_error_reduced": 1,
+          "applied4_error_reduced": 1,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 1,
+          "measured_x_error_reduced": 2,
+          "abs_y_need_median_mm": 2.8083029402994413,
+          "abs_y_end_median_mm": 6.991519665244226,
+          "arm_limited_steps": 8,
+          "large_request_applied_difference": 2
+        }
+      },
+      "minus": {
+        "all": {
+          "n": 14,
+          "full_200ms": 14,
+          "directional_full": 14,
+          "probe_misses_full": 0,
+          "request4_same_sign": 11,
+          "applied4_same_sign": 12,
+          "measured_same_sign": 12,
+          "request4_error_reduced": 9,
+          "applied4_error_reduced": 10,
+          "measured_same_sign_but_overshot_and_worse": 2,
+          "measured_y_error_reduced": 10,
+          "measured_x_error_reduced": 10,
+          "abs_y_need_median_mm": 5.079972186969677,
+          "abs_y_end_median_mm": 3.293421803442399,
+          "arm_limited_steps": 56,
+          "large_request_applied_difference": 6
+        },
+        "probe_correct": {
+          "n": 14,
+          "full_200ms": 14,
+          "directional_full": 14,
+          "probe_misses_full": 0,
+          "request4_same_sign": 11,
+          "applied4_same_sign": 12,
+          "measured_same_sign": 12,
+          "request4_error_reduced": 9,
+          "applied4_error_reduced": 10,
+          "measured_same_sign_but_overshot_and_worse": 2,
+          "measured_y_error_reduced": 10,
+          "measured_x_error_reduced": 10,
+          "abs_y_need_median_mm": 5.079972186969677,
+          "abs_y_end_median_mm": 3.293421803442399,
+          "arm_limited_steps": 56,
+          "large_request_applied_difference": 6
+        },
+        "probe_wrong": {
+          "n": 0,
+          "full_200ms": 0,
+          "directional_full": 0,
+          "probe_misses_full": 0,
+          "request4_same_sign": 0,
+          "applied4_same_sign": 0,
+          "measured_same_sign": 0,
+          "request4_error_reduced": 0,
+          "applied4_error_reduced": 0,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 0,
+          "measured_x_error_reduced": 0,
+          "abs_y_need_median_mm": null,
+          "abs_y_end_median_mm": null,
+          "arm_limited_steps": 0,
+          "large_request_applied_difference": 0
+        }
+      },
+      "plus": {
+        "all": {
+          "n": 4,
+          "full_200ms": 4,
+          "directional_full": 4,
+          "probe_misses_full": 1,
+          "request4_same_sign": 2,
+          "applied4_same_sign": 2,
+          "measured_same_sign": 2,
+          "request4_error_reduced": 1,
+          "applied4_error_reduced": 1,
+          "measured_same_sign_but_overshot_and_worse": 1,
+          "measured_y_error_reduced": 1,
+          "measured_x_error_reduced": 3,
+          "abs_y_need_median_mm": 4.6224208370236965,
+          "abs_y_end_median_mm": 9.41238230438362,
+          "arm_limited_steps": 13,
+          "large_request_applied_difference": 3
+        },
+        "probe_correct": {
+          "n": 3,
+          "full_200ms": 3,
+          "directional_full": 3,
+          "probe_misses_full": 0,
+          "request4_same_sign": 1,
+          "applied4_same_sign": 1,
+          "measured_same_sign": 1,
+          "request4_error_reduced": 0,
+          "applied4_error_reduced": 0,
+          "measured_same_sign_but_overshot_and_worse": 1,
+          "measured_y_error_reduced": 0,
+          "measured_x_error_reduced": 2,
+          "abs_y_need_median_mm": 3.6609847505668824,
+          "abs_y_end_median_mm": 11.023172250460902,
+          "arm_limited_steps": 9,
+          "large_request_applied_difference": 2
+        },
+        "probe_wrong": {
+          "n": 1,
+          "full_200ms": 1,
+          "directional_full": 1,
+          "probe_misses_full": 1,
+          "request4_same_sign": 1,
+          "applied4_same_sign": 1,
+          "measured_same_sign": 1,
+          "request4_error_reduced": 1,
+          "applied4_error_reduced": 1,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 1,
+          "measured_x_error_reduced": 1,
+          "abs_y_need_median_mm": 5.583856923480511,
+          "abs_y_end_median_mm": 5.171307730341937,
+          "arm_limited_steps": 4,
+          "large_request_applied_difference": 1
+        }
+      },
+      "nominal": {
+        "all": {
+          "n": 1,
+          "full_200ms": 1,
+          "directional_full": 0,
+          "probe_misses_full": 1,
+          "request4_same_sign": 0,
+          "applied4_same_sign": 0,
+          "measured_same_sign": 0,
+          "request4_error_reduced": 0,
+          "applied4_error_reduced": 0,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 0,
+          "measured_x_error_reduced": 1,
+          "abs_y_need_median_mm": 0.03274895711837189,
+          "abs_y_end_median_mm": 8.811731600146516,
+          "arm_limited_steps": 4,
+          "large_request_applied_difference": 1
+        },
+        "probe_correct": {
+          "n": 0,
+          "full_200ms": 0,
+          "directional_full": 0,
+          "probe_misses_full": 0,
+          "request4_same_sign": 0,
+          "applied4_same_sign": 0,
+          "measured_same_sign": 0,
+          "request4_error_reduced": 0,
+          "applied4_error_reduced": 0,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 0,
+          "measured_x_error_reduced": 0,
+          "abs_y_need_median_mm": null,
+          "abs_y_end_median_mm": null,
+          "arm_limited_steps": 0,
+          "large_request_applied_difference": 0
+        },
+        "probe_wrong": {
+          "n": 1,
+          "full_200ms": 1,
+          "directional_full": 0,
+          "probe_misses_full": 1,
+          "request4_same_sign": 0,
+          "applied4_same_sign": 0,
+          "measured_same_sign": 0,
+          "request4_error_reduced": 0,
+          "applied4_error_reduced": 0,
+          "measured_same_sign_but_overshot_and_worse": 0,
+          "measured_y_error_reduced": 0,
+          "measured_x_error_reduced": 1,
+          "abs_y_need_median_mm": 0.03274895711837189,
+          "abs_y_end_median_mm": 8.811731600146516,
+          "arm_limited_steps": 4,
+          "large_request_applied_difference": 1
+        }
+      }
+    }
+  },
+  "time_series": {
+    "train_00_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 3.39135818045213,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.7452545081109321,
+        "limited_arm": true,
+        "measured_mm": 0.49384847370325247,
+        "teacher_goal_fk_mm": -0.9459577737552394,
+        "teacher_measured_mm": -1.0358359501834542,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 1.846205362296999,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.5697249566119922,
+        "limited_arm": true,
+        "measured_mm": 1.494171798371653,
+        "teacher_goal_fk_mm": -1.3814029740523068,
+        "teacher_measured_mm": -1.4860322511487567,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 1.1351670031319827,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.233743243925943,
+        "limited_arm": true,
+        "measured_mm": 1.3949589629881416,
+        "teacher_goal_fk_mm": -1.3814029740523068,
+        "teacher_measured_mm": -1.479151784161246,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 0.9399136205453402,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.0331276809760652,
+        "limited_arm": true,
+        "measured_mm": 1.0491212238225387,
+        "teacher_goal_fk_mm": -1.3814029740523068,
+        "teacher_measured_mm": -1.3979201076216015,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_00_01": [
+      {
+        "step": 1,
+        "request_fk_mm": 2.4762830506654296,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.749680599325302,
+        "limited_arm": true,
+        "measured_mm": -1.717017089909774,
+        "teacher_goal_fk_mm": -0.507751032662469,
+        "teacher_measured_mm": -0.6317216132538874,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 2.6916969624841016,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.4482945727415881,
+        "limited_arm": true,
+        "measured_mm": -1.7594823237216985,
+        "teacher_goal_fk_mm": -0.8221940770228287,
+        "teacher_measured_mm": -0.9215010574289408,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 2.833392192797362,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.5201340764582767,
+        "limited_arm": true,
+        "measured_mm": -0.7481784883784428,
+        "teacher_goal_fk_mm": -0.8221940770228287,
+        "teacher_measured_mm": -0.9061476583321166,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 3.026799419498417,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.7019896492453199,
+        "limited_arm": true,
+        "measured_mm": 0.5468698566479873,
+        "teacher_goal_fk_mm": -0.8221940770228287,
+        "teacher_measured_mm": -0.8288648157794114,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_01_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.541839393579565,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.3950628379297711,
+        "limited_arm": true,
+        "measured_mm": -1.1893566490073226,
+        "teacher_goal_fk_mm": 0.06848325013356771,
+        "teacher_measured_mm": 0.09713562605071502,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.3125778596874227,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.0247772776862405,
+        "limited_arm": true,
+        "measured_mm": -2.1030267333840413,
+        "teacher_goal_fk_mm": 0.05602023090166597,
+        "teacher_measured_mm": 0.10652375278887405,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.2321795264155497,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.664822788507223,
+        "limited_arm": true,
+        "measured_mm": -2.652368688020644,
+        "teacher_goal_fk_mm": 0.05215201515315471,
+        "teacher_measured_mm": 0.10250239060277977,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.11107073194664,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.1262393458680435,
+        "limited_arm": true,
+        "measured_mm": -3.1269102657449963,
+        "teacher_goal_fk_mm": 0.05215201515315471,
+        "teacher_measured_mm": 0.10191196164777239,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_01_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.739564176018092,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.1119832813553785,
+        "limited_arm": true,
+        "measured_mm": -2.6345533201869245,
+        "teacher_goal_fk_mm": -0.8185822971925205,
+        "teacher_measured_mm": -0.6789316693839993,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -4.15561716056358,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.683660816047436,
+        "limited_arm": true,
+        "measured_mm": -7.234488801796232,
+        "teacher_goal_fk_mm": -1.0767788579596669,
+        "teacher_measured_mm": -1.0271954039353233,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.754192521516572,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.09986341147264,
+        "limited_arm": true,
+        "measured_mm": -10.23201846607553,
+        "teacher_goal_fk_mm": -1.2056583972058945,
+        "teacher_measured_mm": -1.1848523595406135,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -4.799215452490046,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.21441943042835,
+        "limited_arm": true,
+        "measured_mm": -10.549679269341269,
+        "teacher_goal_fk_mm": -1.2056583972058945,
+        "teacher_measured_mm": -1.1948027439596842,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_02_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.5350945671307272,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.5989235810359617,
+        "limited_arm": true,
+        "measured_mm": -1.513059289082122,
+        "teacher_goal_fk_mm": -0.15443452334352514,
+        "teacher_measured_mm": -0.1419426357396958,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.582666478912884,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.4117501719404117,
+        "limited_arm": true,
+        "measured_mm": -2.3823337154153137,
+        "teacher_goal_fk_mm": -0.27392734815896347,
+        "teacher_measured_mm": -0.25035362308186393,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.6367279061133644,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.803774757571219,
+        "limited_arm": true,
+        "measured_mm": -2.79274488596225,
+        "teacher_goal_fk_mm": -0.3324857265268406,
+        "teacher_measured_mm": -0.3058819276620568,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.5864889761912195,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.9176271134937934,
+        "limited_arm": true,
+        "measured_mm": -2.9382798322198767,
+        "teacher_goal_fk_mm": -0.3324857265268406,
+        "teacher_measured_mm": -0.30477537268828314,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_03_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -5.704448777579884,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.3929675377859496,
+        "limited_arm": true,
+        "measured_mm": -1.2892054517690639,
+        "teacher_goal_fk_mm": 0.013511306817449054,
+        "teacher_measured_mm": -0.11211322660844303,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -5.66212517402532,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.048494824197249,
+        "limited_arm": true,
+        "measured_mm": -3.9022590849632053,
+        "teacher_goal_fk_mm": 0.013511306817449054,
+        "teacher_measured_mm": -0.06862942796394123,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -5.564737481680098,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.2378346494425045,
+        "limited_arm": true,
+        "measured_mm": -7.105056758583203,
+        "teacher_goal_fk_mm": 0.013511306817449054,
+        "teacher_measured_mm": 0.0015697597803097096,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -5.443087701237701,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.792503967292419,
+        "limited_arm": true,
+        "measured_mm": -8.874072572038045,
+        "teacher_goal_fk_mm": 0.013511306817449054,
+        "teacher_measured_mm": 0.013414368798024157,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_05_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 3.4694666100825344,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.8840834702699993,
+        "limited_arm": true,
+        "measured_mm": 1.607250191338423,
+        "teacher_goal_fk_mm": -0.14177369694181152,
+        "teacher_measured_mm": -0.2109601355335542,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 2.884375972909993,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.0348516459781933,
+        "limited_arm": true,
+        "measured_mm": 2.1605951255504294,
+        "teacher_goal_fk_mm": -0.14177369694181152,
+        "teacher_measured_mm": -0.20957013020122872,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 3.0001252655710005,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.3848875747145684,
+        "limited_arm": true,
+        "measured_mm": 2.406602119518382,
+        "teacher_goal_fk_mm": -0.1417712706651315,
+        "teacher_measured_mm": -0.14448423874674177,
+        "teacher_phase": "clear"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 2.8133701287079447,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.8133701287079447,
+        "limited_arm": false,
+        "measured_mm": 2.8346982019254483,
+        "teacher_goal_fk_mm": -0.14177369641789994,
+        "teacher_measured_mm": -0.11925584226814578,
+        "teacher_phase": "clear"
+      }
+    ],
+    "train_05_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -13.38274828635133,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.7933338658432092,
+        "limited_arm": true,
+        "measured_mm": -1.5446479196058363,
+        "teacher_goal_fk_mm": -0.5087685919060334,
+        "teacher_measured_mm": -0.42839519457268693,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -15.059150919011614,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.053002313278924,
+        "limited_arm": true,
+        "measured_mm": -4.707797896544079,
+        "teacher_goal_fk_mm": -0.5871722040022291,
+        "teacher_measured_mm": -0.5805187212501579,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -15.914082696715852,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.03701559208237,
+        "limited_arm": true,
+        "measured_mm": -9.679739975194735,
+        "teacher_goal_fk_mm": -0.5871722040022291,
+        "teacher_measured_mm": -0.5997922824124373,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -16.344708781548576,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -16.595816771479036,
+        "limited_arm": true,
+        "measured_mm": -16.23246243136441,
+        "teacher_goal_fk_mm": -0.5871722040022291,
+        "teacher_measured_mm": -0.5749889057504021,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_06_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -7.376724768565907,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.9235135848781368,
+        "limited_arm": true,
+        "measured_mm": -1.756905238124375,
+        "teacher_goal_fk_mm": -0.37194799022203995,
+        "teacher_measured_mm": -0.4557066453299399,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -7.989014670378751,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.362537565515822,
+        "limited_arm": true,
+        "measured_mm": -5.111655247979343,
+        "teacher_goal_fk_mm": -0.37194799022203995,
+        "teacher_measured_mm": -0.4717476568949053,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -8.603230576458742,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.046993867941438,
+        "limited_arm": true,
+        "measured_mm": -8.07917575271162,
+        "teacher_goal_fk_mm": -0.37194799022203995,
+        "teacher_measured_mm": -0.3974438028542693,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -9.02560114189211,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -9.26149924921458,
+        "limited_arm": true,
+        "measured_mm": -9.453958691817988,
+        "teacher_goal_fk_mm": -0.37194799022203995,
+        "teacher_measured_mm": -0.37845117136124884,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_06_01": [
+      {
+        "step": 1,
+        "request_fk_mm": 1.3809374363067093,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.8307471265495394,
+        "limited_arm": true,
+        "measured_mm": -2.124419526464834,
+        "teacher_goal_fk_mm": -1.312748445039432,
+        "teacher_measured_mm": -1.6614518046856688,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 1.3326321735536055,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.8039894411682553,
+        "limited_arm": true,
+        "measured_mm": -2.2297855002859706,
+        "teacher_goal_fk_mm": -1.312748445039432,
+        "teacher_measured_mm": -1.6608908184483653,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 1.0029287419010586,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.2969542452593146,
+        "limited_arm": true,
+        "measured_mm": -0.1544907995274798,
+        "teacher_goal_fk_mm": -1.312748445039432,
+        "teacher_measured_mm": -1.4258950075155497,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 0.7337860389651496,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.868296648002513,
+        "limited_arm": true,
+        "measured_mm": 1.7383947847346803,
+        "teacher_goal_fk_mm": -1.312748445039432,
+        "teacher_measured_mm": -1.3500016940289754,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_07_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 2.7153536634408084,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.498878903029123,
+        "limited_arm": true,
+        "measured_mm": -5.710783443484388,
+        "teacher_goal_fk_mm": -6.491512909726012,
+        "teacher_measured_mm": -6.5506517642356386,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 0.29106312874360185,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.2706627148456,
+        "limited_arm": true,
+        "measured_mm": -8.616038119659606,
+        "teacher_goal_fk_mm": -11.04480707510757,
+        "teacher_measured_mm": -11.258945777399845,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -1.4244198579238656,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -9.460310428122,
+        "limited_arm": true,
+        "measured_mm": -9.723686123369419,
+        "teacher_goal_fk_mm": -14.096118850144393,
+        "teacher_measured_mm": -14.355699144198596,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.7260390434577175,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -9.048967686191304,
+        "limited_arm": true,
+        "measured_mm": -9.318913094049222,
+        "teacher_goal_fk_mm": -15.626469909546884,
+        "teacher_measured_mm": -15.901685833930117,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_07_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -7.549110877998487,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.27179387665395893,
+        "limited_arm": true,
+        "measured_mm": -0.2586595492924175,
+        "teacher_goal_fk_mm": 0.2716093910298838,
+        "teacher_measured_mm": 0.1848318656704322,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -7.746066928356811,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.0033389019676378,
+        "limited_arm": true,
+        "measured_mm": -1.8351598951664556,
+        "teacher_goal_fk_mm": 0.2716093910298838,
+        "teacher_measured_mm": 0.26469876999115627,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -7.988792030209424,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.844066166287178,
+        "limited_arm": true,
+        "measured_mm": -4.627635433538089,
+        "teacher_goal_fk_mm": 0.2716093910298838,
+        "teacher_measured_mm": 0.27660704240086886,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -8.135370666996081,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.97594907784098,
+        "limited_arm": true,
+        "measured_mm": -8.650896559816658,
+        "teacher_goal_fk_mm": 0.2716093910298838,
+        "teacher_measured_mm": 0.2740407513010723,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_08_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -8.03561515935445,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.29815127051473667,
+        "limited_arm": true,
+        "measured_mm": -0.27055806561969575,
+        "teacher_goal_fk_mm": 0.5753043093278336,
+        "teacher_measured_mm": 0.4664438255551602,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -8.300349323469945,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.986250279347047,
+        "limited_arm": true,
+        "measured_mm": -1.8429272812479667,
+        "teacher_goal_fk_mm": 0.5753043093278336,
+        "teacher_measured_mm": 0.5552632065017775,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -8.629485719030171,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.906387171029422,
+        "limited_arm": true,
+        "measured_mm": -4.666525420977791,
+        "teacher_goal_fk_mm": 0.5753043093278336,
+        "teacher_measured_mm": 0.587471571088102,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -8.850969056684463,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.50708598612043,
+        "limited_arm": true,
+        "measured_mm": -8.264428913732772,
+        "teacher_goal_fk_mm": 0.5753043093278336,
+        "teacher_measured_mm": 0.5841885085739591,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_09_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -3.4721100514262133,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.706168992359565,
+        "limited_arm": true,
+        "measured_mm": -3.4191610410270386,
+        "teacher_goal_fk_mm": -1.5445282974481103,
+        "teacher_measured_mm": -1.6288298304365156,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -4.236341827767845,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.858806874727563,
+        "limited_arm": true,
+        "measured_mm": -5.147036368012849,
+        "teacher_goal_fk_mm": -2.2751879991888444,
+        "teacher_measured_mm": -2.405266714649528,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.925237933671852,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.85995575324138,
+        "limited_arm": true,
+        "measured_mm": -5.163847168537288,
+        "teacher_goal_fk_mm": -2.2751879991888444,
+        "teacher_measured_mm": -2.417424713706012,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -5.324314371599783,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.300661965924363,
+        "limited_arm": true,
+        "measured_mm": -5.331321047719811,
+        "teacher_goal_fk_mm": -2.2751879991888444,
+        "teacher_measured_mm": -2.318684530067131,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_09_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -6.212461081721941,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.44783479846017826,
+        "limited_arm": true,
+        "measured_mm": -0.4333808139334252,
+        "teacher_goal_fk_mm": 0.46840414371555994,
+        "teacher_measured_mm": 0.33615921727177067,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -6.8436074107155775,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.654799543751821,
+        "limited_arm": true,
+        "measured_mm": -2.499915698622047,
+        "teacher_goal_fk_mm": 0.46840414371555994,
+        "teacher_measured_mm": 0.41582153868554883,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -7.3905869063035965,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.253901332811267,
+        "limited_arm": true,
+        "measured_mm": -6.8521949531520505,
+        "teacher_goal_fk_mm": 0.46840414371555994,
+        "teacher_measured_mm": 0.46696079316164685,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.75535645782,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.336570647435096,
+        "limited_arm": true,
+        "measured_mm": -10.408299939608654,
+        "teacher_goal_fk_mm": 0.46840414371555994,
+        "teacher_measured_mm": 0.4721242142588977,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_10_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 0.6037536198055165,
+        "executed_ms": 43,
+        "applied_goal_fk_mm": 0.6037536198055165,
+        "limited_arm": false,
+        "measured_mm": 0.43443990575423186,
+        "teacher_goal_fk_mm": -0.04423149825817063,
+        "teacher_measured_mm": 0.008296713896967844,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 0.7629746728766946,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": -0.04423149825817063,
+        "teacher_measured_mm": -0.03577917675214337,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 0.8434875962595783,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": -0.04423149825817063,
+        "teacher_measured_mm": -0.04416499896029791,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 0.9554714850127652,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": -0.04423149825817063,
+        "teacher_measured_mm": -0.0443461286810134,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_10_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -6.1234809983591845,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.24406204946249943,
+        "limited_arm": true,
+        "measured_mm": 0.6425479474398088,
+        "teacher_goal_fk_mm": 1.525142773318592,
+        "teacher_measured_mm": 1.7246730706933278,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -6.433623364262033,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.4548920829243315,
+        "limited_arm": true,
+        "measured_mm": -1.0012244784986564,
+        "teacher_goal_fk_mm": 2.3836548462244593,
+        "teacher_measured_mm": 2.585130926188043,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -6.43941383427736,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.205747439477179,
+        "limited_arm": true,
+        "measured_mm": -4.753775590251053,
+        "teacher_goal_fk_mm": 2.3836548462244593,
+        "teacher_measured_mm": 2.5860492551319254,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -6.3436926031967005,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -9.283365245397732,
+        "limited_arm": true,
+        "measured_mm": -9.09599258085808,
+        "teacher_goal_fk_mm": 2.3836548462244593,
+        "teacher_measured_mm": 2.444416565013995,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_11_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -0.5438078880560511,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.4760367809969779,
+        "limited_arm": true,
+        "measured_mm": -0.4963874467117222,
+        "teacher_goal_fk_mm": -0.24167615144703802,
+        "teacher_measured_mm": -0.20134874856205442,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -0.46433898406466767,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.577648583566102,
+        "limited_arm": true,
+        "measured_mm": -0.5376995501324728,
+        "teacher_goal_fk_mm": -0.36929845113566273,
+        "teacher_measured_mm": -0.3382376253149886,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -0.5648794266541586,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.766679808428691,
+        "limited_arm": true,
+        "measured_mm": -0.7155473238163239,
+        "teacher_goal_fk_mm": -0.4321169444327069,
+        "teacher_measured_mm": -0.4062169140961487,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -0.5482427205309648,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.636106223951515,
+        "limited_arm": true,
+        "measured_mm": -0.6618374630306363,
+        "teacher_goal_fk_mm": -0.4321169444327069,
+        "teacher_measured_mm": -0.40816723559727563,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_11_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.2817686904895993,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.006121725683741,
+        "limited_arm": true,
+        "measured_mm": -0.6743119457246394,
+        "teacher_goal_fk_mm": 0.23116252760272005,
+        "teacher_measured_mm": 0.4037372049292287,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.6891923699946574,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.2964023700189387,
+        "limited_arm": true,
+        "measured_mm": -2.912943577865562,
+        "teacher_goal_fk_mm": 0.5214754903146854,
+        "teacher_measured_mm": 0.6339300022099508,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.372775229698078,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.0600994157628065,
+        "limited_arm": true,
+        "measured_mm": -4.08731598008923,
+        "teacher_goal_fk_mm": 0.5214754903146854,
+        "teacher_measured_mm": 0.6132050860173024,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.0009487824821974,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.237784897659637,
+        "limited_arm": true,
+        "measured_mm": -3.4638391803545545,
+        "teacher_goal_fk_mm": 0.5214754903146854,
+        "teacher_measured_mm": 0.5482530112833359,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_12_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -5.801935156935784,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.6954058703505837,
+        "limited_arm": true,
+        "measured_mm": -0.6811519194772018,
+        "teacher_goal_fk_mm": 0.21691975102322658,
+        "teacher_measured_mm": 0.10024983141953214,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -6.8387618094680676,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.8007406655628415,
+        "limited_arm": true,
+        "measured_mm": -2.6245535373559505,
+        "teacher_goal_fk_mm": 0.21691975102322658,
+        "teacher_measured_mm": 0.199366102307593,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -7.409671097861008,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.0666463358700895,
+        "limited_arm": true,
+        "measured_mm": -5.818990144789424,
+        "teacher_goal_fk_mm": 0.21691975102322658,
+        "teacher_measured_mm": 0.21835053420329587,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.72185660731364,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.807892500083824,
+        "limited_arm": true,
+        "measured_mm": -8.711881887993968,
+        "teacher_goal_fk_mm": 0.21691975102322658,
+        "teacher_measured_mm": 0.21813104811150197,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_12_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -5.114385429278798,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.3669962397362525,
+        "limited_arm": true,
+        "measured_mm": -3.164015355788891,
+        "teacher_goal_fk_mm": -1.290478591930082,
+        "teacher_measured_mm": -1.3498876267427278,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -6.043884256057609,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.0345298180621825,
+        "limited_arm": true,
+        "measured_mm": -5.995197057233128,
+        "teacher_goal_fk_mm": -1.290478591930082,
+        "teacher_measured_mm": -1.4617819007651178,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -6.7176721655143865,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.541078570201918,
+        "limited_arm": true,
+        "measured_mm": -7.6557550654445095,
+        "teacher_goal_fk_mm": -1.290478591930082,
+        "teacher_measured_mm": -1.3404121270420148,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.193679464129772,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.333838066003324,
+        "limited_arm": true,
+        "measured_mm": -7.596861535252856,
+        "teacher_goal_fk_mm": -1.290478591930082,
+        "teacher_measured_mm": -1.3053713110473097,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_13_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 4.537516303595382,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.009080882224339,
+        "limited_arm": true,
+        "measured_mm": 1.6757506114804528,
+        "teacher_goal_fk_mm": 0.4060842685423296,
+        "teacher_measured_mm": 0.28091120656240776,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 2.734617229141932,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.517436858269008,
+        "limited_arm": true,
+        "measured_mm": 2.559382248475899,
+        "teacher_goal_fk_mm": 0.4060842685423296,
+        "teacher_measured_mm": 0.3577377002828257,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 1.787621959969016,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.2140434498667219,
+        "limited_arm": true,
+        "measured_mm": 1.5688434004716498,
+        "teacher_goal_fk_mm": 0.4060842685423296,
+        "teacher_measured_mm": 0.40471909038316767,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 1.11950992271926,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.086316880684123,
+        "limited_arm": true,
+        "measured_mm": 1.1045658980453226,
+        "teacher_goal_fk_mm": 0.4060842685423296,
+        "teacher_measured_mm": 0.40989615041981153,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_13_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -4.373923565547102,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.9316079622626319,
+        "limited_arm": true,
+        "measured_mm": -1.778927593207655,
+        "teacher_goal_fk_mm": -0.34198144292668076,
+        "teacher_measured_mm": -0.44596741139734775,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -4.787130533940967,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.406445128962844,
+        "limited_arm": true,
+        "measured_mm": -5.161811982827373,
+        "teacher_goal_fk_mm": -0.34198144292668076,
+        "teacher_measured_mm": -0.45226373202191894,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -5.202711503746627,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.245605366347448,
+        "limited_arm": true,
+        "measured_mm": -7.369623758437342,
+        "teacher_goal_fk_mm": -0.34198144292668076,
+        "teacher_measured_mm": -0.3711358977205208,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -5.4576970775866585,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.567430601116982,
+        "limited_arm": true,
+        "measured_mm": -7.807030610079153,
+        "teacher_goal_fk_mm": -0.34198144292668076,
+        "teacher_measured_mm": -0.349756503600787,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_14_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 0.8603605642125132,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.5721416834239932,
+        "limited_arm": true,
+        "measured_mm": 0.3353684953400631,
+        "teacher_goal_fk_mm": -1.1476850022518192,
+        "teacher_measured_mm": -1.1155754137174227,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -1.1958501242478121,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.06731099081103764,
+        "limited_arm": true,
+        "measured_mm": 0.033596295414568544,
+        "teacher_goal_fk_mm": -1.5326656930492817,
+        "teacher_measured_mm": -1.5964647940454313,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.5380849283110933,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.250285910678329,
+        "limited_arm": true,
+        "measured_mm": -1.9546431122352743,
+        "teacher_goal_fk_mm": -1.5326656930492817,
+        "teacher_measured_mm": -1.6233369506210522,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -3.5860632284484097,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.6754510438043155,
+        "limited_arm": true,
+        "measured_mm": -3.6485704843401976,
+        "teacher_goal_fk_mm": -1.5326656930492817,
+        "teacher_measured_mm": -1.555705547504104,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_14_01": [
+      {
+        "step": 1,
+        "request_fk_mm": 1.936693147317456,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.15566104980386797,
+        "limited_arm": true,
+        "measured_mm": -0.08440227204886241,
+        "teacher_goal_fk_mm": -1.4246062377798694,
+        "teacher_measured_mm": -1.4138221966354365,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -0.1124548927774498,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.531580118389968,
+        "limited_arm": true,
+        "measured_mm": 0.44708406536450696,
+        "teacher_goal_fk_mm": -1.9502913986274137,
+        "teacher_measured_mm": -2.0409267524299537,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -1.4394175779076477,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.8970724082898158,
+        "limited_arm": true,
+        "measured_mm": -0.6370009180314327,
+        "teacher_goal_fk_mm": -1.9502913986274137,
+        "teacher_measured_mm": -2.069628603149752,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.484928088516881,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.421851372484795,
+        "limited_arm": true,
+        "measured_mm": -2.3068427131116493,
+        "teacher_goal_fk_mm": -1.9502913986274137,
+        "teacher_measured_mm": -1.98318910836133,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_15_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 0.9154905482316593,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.9154905482316593,
+        "limited_arm": false,
+        "measured_mm": 0.8211236301543892,
+        "teacher_goal_fk_mm": -0.05106390531175009,
+        "teacher_measured_mm": -0.015170342514963409,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 1.021151970978778,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.021151970978778,
+        "limited_arm": false,
+        "measured_mm": 1.088273535968753,
+        "teacher_goal_fk_mm": -0.06349608523099448,
+        "teacher_measured_mm": -0.0290608333871063,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 0.9098986891933265,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.9098986891933265,
+        "limited_arm": false,
+        "measured_mm": 0.9814744381571785,
+        "teacher_goal_fk_mm": -0.06349608523099448,
+        "teacher_measured_mm": -0.03123743995254813,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 0.9168858635480319,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.9168858635480319,
+        "limited_arm": false,
+        "measured_mm": 0.9399303633287985,
+        "teacher_goal_fk_mm": -0.06349532969090887,
+        "teacher_measured_mm": -0.06259929964494404,
+        "teacher_phase": "clear"
+      }
+    ],
+    "train_15_01": [
+      {
+        "step": 1,
+        "request_fk_mm": 1.671022222175253,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.2320839418000418,
+        "limited_arm": true,
+        "measured_mm": 0.9954707918364818,
+        "teacher_goal_fk_mm": 0.05347828227755258,
+        "teacher_measured_mm": -0.03371916830724331,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 1.8506682604697602,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.9625704976773761,
+        "limited_arm": true,
+        "measured_mm": 1.8647191532560754,
+        "teacher_goal_fk_mm": 0.05347828227755258,
+        "teacher_measured_mm": 0.025435348246233502,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 1.8195338076692735,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.5215120321256705,
+        "limited_arm": true,
+        "measured_mm": 2.479348715640782,
+        "teacher_goal_fk_mm": 0.05347828227755258,
+        "teacher_measured_mm": 0.043220604545183505,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 1.7616466092308514,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.4316524921614757,
+        "limited_arm": true,
+        "measured_mm": 2.504503271620905,
+        "teacher_goal_fk_mm": 0.05347828227755258,
+        "teacher_measured_mm": 0.04960405504810694,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_16_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 4.703926070247263,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.6503018956897364,
+        "limited_arm": true,
+        "measured_mm": 1.6120994767753984,
+        "teacher_goal_fk_mm": 0.8220306429649042,
+        "teacher_measured_mm": 0.8869331774236571,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 2.842744976660441,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.388160165650291,
+        "limited_arm": true,
+        "measured_mm": 2.5069434999102924,
+        "teacher_goal_fk_mm": 1.331667205060441,
+        "teacher_measured_mm": 1.40196050634205,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 1.9418114010041592,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.9986173831271543,
+        "limited_arm": true,
+        "measured_mm": 2.2020046622107117,
+        "teacher_goal_fk_mm": 1.331667205060441,
+        "teacher_measured_mm": 1.4153156324696994,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 1.3309451865489308,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.13710209944075302,
+        "limited_arm": true,
+        "measured_mm": 0.26412637228442293,
+        "teacher_goal_fk_mm": 1.331667205060441,
+        "teacher_measured_mm": 1.390823416356696,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_16_01": [
+      {
+        "step": 1,
+        "request_fk_mm": 4.245452658294425,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.6921249793238786,
+        "limited_arm": true,
+        "measured_mm": 2.629132049848465,
+        "teacher_goal_fk_mm": 1.376766795943496,
+        "teacher_measured_mm": 1.469165454429728,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 2.0212742559431263,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 4.430443530236573,
+        "limited_arm": true,
+        "measured_mm": 4.561531375603153,
+        "teacher_goal_fk_mm": 2.1721963671224955,
+        "teacher_measured_mm": 2.285081872059024,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 0.6863614511819094,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 4.972379741688911,
+        "limited_arm": true,
+        "measured_mm": 5.1959107784609415,
+        "teacher_goal_fk_mm": 2.1721963671224955,
+        "teacher_measured_mm": 2.3057926980423247,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -0.30264058283704287,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 3.655443082255175,
+        "limited_arm": true,
+        "measured_mm": 4.0304095803876265,
+        "teacher_goal_fk_mm": 2.1721963671224955,
+        "teacher_measured_mm": 2.248180398236599,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_17_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.199652884790467,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.1521087493180318,
+        "limited_arm": true,
+        "measured_mm": -1.0082614257835871,
+        "teacher_goal_fk_mm": 0.10266220963336536,
+        "teacher_measured_mm": 0.12787513444521892,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -3.8082457267352083,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.693797908411426,
+        "limited_arm": true,
+        "measured_mm": -3.4504910100130814,
+        "teacher_goal_fk_mm": 0.10266220963336536,
+        "teacher_measured_mm": 0.11537441982648033,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.69370203256598,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.69370203256598,
+        "limited_arm": false,
+        "measured_mm": -4.751794616954413,
+        "teacher_goal_fk_mm": 0.10266220963336536,
+        "teacher_measured_mm": 0.12054221353349703,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -5.417351227954171,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.417351227954171,
+        "limited_arm": false,
+        "measured_mm": -5.461557055748656,
+        "teacher_goal_fk_mm": 0.10266220963336536,
+        "teacher_measured_mm": 0.11258111500733037,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_18_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 1.7342428877782936,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.7751549150843147,
+        "limited_arm": true,
+        "measured_mm": 0.6224515524791912,
+        "teacher_goal_fk_mm": -0.03114320819901195,
+        "teacher_measured_mm": -0.1158311232753988,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 0.512513951820921,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.512513951820921,
+        "limited_arm": true,
+        "measured_mm": 0.5572467749123717,
+        "teacher_goal_fk_mm": -0.03114320819901195,
+        "teacher_measured_mm": -0.06695866280992391,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -0.6286958812819705,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.46494053186083306,
+        "limited_arm": true,
+        "measured_mm": -0.389634418057085,
+        "teacher_goal_fk_mm": -0.03114320819901195,
+        "teacher_measured_mm": -0.04524096854333948,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -1.4269873362551095,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.4269873362551095,
+        "limited_arm": false,
+        "measured_mm": -1.394620409786853,
+        "teacher_goal_fk_mm": -0.03114320819901195,
+        "teacher_measured_mm": -0.03622407708721198,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_18_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.5657646925700845,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.4383152707093245,
+        "limited_arm": true,
+        "measured_mm": -2.171477974534028,
+        "teacher_goal_fk_mm": 0.11408232038796484,
+        "teacher_measured_mm": -0.03975871909673856,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.82736819954674,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.82736819954674,
+        "limited_arm": false,
+        "measured_mm": -3.043855356837895,
+        "teacher_goal_fk_mm": 0.11408232038796484,
+        "teacher_measured_mm": 0.06512974248887815,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.8741393839768676,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.6963224627914144,
+        "limited_arm": true,
+        "measured_mm": -2.8793622303586517,
+        "teacher_goal_fk_mm": 0.11408232038796484,
+        "teacher_measured_mm": 0.09894428605308292,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.8629935179539103,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.663090327317633,
+        "limited_arm": true,
+        "measured_mm": -2.7533040029284734,
+        "teacher_goal_fk_mm": 0.11408232038796484,
+        "teacher_measured_mm": 0.10894440022676122,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_19_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 6.747563752111503,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.695782486896448,
+        "limited_arm": true,
+        "measured_mm": 1.4651591240516808,
+        "teacher_goal_fk_mm": 0.14843461615707554,
+        "teacher_measured_mm": 0.1964394570914152,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 4.7966309083656995,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 4.895330269797512,
+        "limited_arm": true,
+        "measured_mm": 4.569631730129316,
+        "teacher_goal_fk_mm": 0.14843461615707554,
+        "teacher_measured_mm": 0.21011666702126774,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 4.204677096053345,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 6.296712872165244,
+        "limited_arm": true,
+        "measured_mm": 6.446553502446108,
+        "teacher_goal_fk_mm": 0.14843591166552983,
+        "teacher_measured_mm": 0.15192518737192984,
+        "teacher_phase": "clear"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 4.2477970012634785,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 5.994973699845502,
+        "limited_arm": true,
+        "measured_mm": 6.310822561105596,
+        "teacher_goal_fk_mm": 0.14843461646945855,
+        "teacher_measured_mm": 0.15529845222827987,
+        "teacher_phase": "clear"
+      }
+    ],
+    "train_19_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.182831684266361,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.194421474674968,
+        "limited_arm": true,
+        "measured_mm": -2.1115657324927923,
+        "teacher_goal_fk_mm": -0.5532770268175256,
+        "teacher_measured_mm": -0.6891197361432262,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -3.770402991931789,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.8796478602573643,
+        "limited_arm": true,
+        "measured_mm": -3.917495214851627,
+        "teacher_goal_fk_mm": -0.5532770268175256,
+        "teacher_measured_mm": -0.7054244596335622,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.6020132618659915,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.476237458441005,
+        "limited_arm": true,
+        "measured_mm": -4.609047193928689,
+        "teacher_goal_fk_mm": -0.5532770268175256,
+        "teacher_measured_mm": -0.5903641211966857,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -5.249166951057504,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.249166951057504,
+        "limited_arm": false,
+        "measured_mm": -5.274156202256464,
+        "teacher_goal_fk_mm": -0.5532770268175256,
+        "teacher_measured_mm": -0.5622959221061024,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_20_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -0.5128939474474947,
+        "executed_ms": 45,
+        "applied_goal_fk_mm": -0.5128939474474947,
+        "limited_arm": false,
+        "measured_mm": -0.37075185482250106,
+        "teacher_goal_fk_mm": -0.031678041743731455,
+        "teacher_measured_mm": 0.00939550627748531,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -0.31037727290005535,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": -0.031678041743731455,
+        "teacher_measured_mm": -0.02541735659394817,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -0.16494979407200105,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": -0.031678041743731455,
+        "teacher_measured_mm": -0.031690638212666045,
+        "teacher_phase": "reopen"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -0.072117554391113,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": -0.031678041743731455,
+        "teacher_measured_mm": -0.031743525903081604,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_20_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -3.6695183516589225,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.8858516115433588,
+        "limited_arm": true,
+        "measured_mm": -0.47628043454159297,
+        "teacher_goal_fk_mm": 0.7199072116470688,
+        "teacher_measured_mm": 0.8999114053324178,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -5.912831283431913,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.6043046988022382,
+        "limited_arm": true,
+        "measured_mm": -3.1600563852679926,
+        "teacher_goal_fk_mm": 1.2141899243781609,
+        "teacher_measured_mm": 1.3604253583813204,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -7.020264701689712,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.588595206345559,
+        "limited_arm": true,
+        "measured_mm": -7.240344870927871,
+        "teacher_goal_fk_mm": 1.2141899243781609,
+        "teacher_measured_mm": 1.3500134526290566,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.501457566730778,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.140703193187662,
+        "limited_arm": true,
+        "measured_mm": -10.170882975502252,
+        "teacher_goal_fk_mm": 1.2141899243781609,
+        "teacher_measured_mm": 1.247313715951563,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_21_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 6.828297414405711,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.487474316345157,
+        "limited_arm": true,
+        "measured_mm": 1.3709091346873095,
+        "teacher_goal_fk_mm": 0.042673067116922425,
+        "teacher_measured_mm": 0.07764386103049503,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 5.433886168474331,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 5.317431366322992,
+        "limited_arm": true,
+        "measured_mm": 4.9322032037093635,
+        "teacher_goal_fk_mm": 0.05590533144051335,
+        "teacher_measured_mm": 0.09816177344430344,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 5.593332750990768,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 7.145182766061183,
+        "limited_arm": true,
+        "measured_mm": 7.260503495938579,
+        "teacher_goal_fk_mm": 0.06347107554233844,
+        "teacher_measured_mm": 0.10162492247675914,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 6.216268179011692,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 7.186981300009279,
+        "limited_arm": true,
+        "measured_mm": 7.479099731112996,
+        "teacher_goal_fk_mm": 0.06347107554233844,
+        "teacher_measured_mm": 0.09941436479634547,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_21_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -1.2104208539323196,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.502655886512045,
+        "limited_arm": true,
+        "measured_mm": 0.4583884956222306,
+        "teacher_goal_fk_mm": -0.3701598301971387,
+        "teacher_measured_mm": -0.33616758151380566,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.9825466421885807,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.9994723992215455,
+        "limited_arm": true,
+        "measured_mm": -0.7119012613362656,
+        "teacher_goal_fk_mm": -0.556923822096735,
+        "teacher_measured_mm": -0.5358431063463911,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -3.6919088616215134,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.151497850150051,
+        "limited_arm": true,
+        "measured_mm": -3.805793893846271,
+        "teacher_goal_fk_mm": -0.6497193704256716,
+        "teacher_measured_mm": -0.6302763718269375,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -4.191161664010792,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.478116142067549,
+        "limited_arm": true,
+        "measured_mm": -5.59736460070873,
+        "teacher_goal_fk_mm": -0.6497193704256716,
+        "teacher_measured_mm": -0.6303786064271151,
+        "teacher_phase": "brake"
+      }
+    ],
+    "train_22_01": [
+      {
+        "step": 1,
+        "request_fk_mm": -25.523605702979722,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.7662757943315341,
+        "limited_arm": true,
+        "measured_mm": -0.5005984431506931,
+        "teacher_goal_fk_mm": 0.4018815924237913,
+        "teacher_measured_mm": 0.60199559481606,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -25.316385967246063,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.769713166164479,
+        "limited_arm": true,
+        "measured_mm": -2.4831001501140406,
+        "teacher_goal_fk_mm": 0.7745113318351002,
+        "teacher_measured_mm": 0.9132374549507318,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -25.21833659332131,
+        "executed_ms": 37,
+        "applied_goal_fk_mm": -6.812284632086943,
+        "limited_arm": true,
+        "measured_mm": -5.197514654828382,
+        "teacher_goal_fk_mm": 0.7745113318351002,
+        "teacher_measured_mm": 0.888080766666107,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -25.42896271521539,
+        "executed_ms": 0,
+        "applied_goal_fk_mm": null,
+        "limited_arm": null,
+        "measured_mm": null,
+        "teacher_goal_fk_mm": 0.7745113318351002,
+        "teacher_measured_mm": 0.8012998743281372,
+        "teacher_phase": "reopen"
+      }
+    ],
+    "train_24_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 3.3487200246905786,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.8421856301054902,
+        "limited_arm": true,
+        "measured_mm": 1.5752662939404303,
+        "teacher_goal_fk_mm": 0.04043278466581057,
+        "teacher_measured_mm": 0.0739676844998769,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 3.553972788482241,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 3.4657484285598343,
+        "limited_arm": true,
+        "measured_mm": 3.465006431051876,
+        "teacher_goal_fk_mm": 0.05882528723394387,
+        "teacher_measured_mm": 0.09868539295514722,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 3.362410289776406,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 3.452679660644222,
+        "limited_arm": true,
+        "measured_mm": 3.669907363680011,
+        "teacher_goal_fk_mm": 0.06892814677162562,
+        "teacher_measured_mm": 0.10665616551304424,
+        "teacher_phase": "brake"
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 3.1183891243009327,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 3.1183891243009327,
+        "limited_arm": false,
+        "measured_mm": 3.241398206330416,
+        "teacher_goal_fk_mm": 0.06892814677162562,
+        "teacher_measured_mm": 0.10550159633019973,
+        "teacher_phase": "brake"
+      }
+    ],
+    "reserve_00_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -6.92735973883552,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.0518030427551537,
+        "limited_arm": true,
+        "measured_mm": -1.7687439155533582
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -7.007870581111348,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.921324813743013,
+        "limited_arm": true,
+        "measured_mm": -5.568398653776484
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -7.080482046155566,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.218613203578172,
+        "limited_arm": true,
+        "measured_mm": -8.303693796477688
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.0323748647658135,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.556581856745112,
+        "limited_arm": true,
+        "measured_mm": -8.844480557264887
+      }
+    ],
+    "reserve_01_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.571146927555887,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.9635875345260985,
+        "limited_arm": true,
+        "measured_mm": -1.8869977766708814
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.6587278951836737,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.9074551554512027,
+        "limited_arm": true,
+        "measured_mm": -2.20948849459883
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.7710820209295406,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.6815550287647056,
+        "limited_arm": true,
+        "measured_mm": -1.8283308241296936
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.7174751445048457,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.8031552559321256,
+        "limited_arm": true,
+        "measured_mm": -1.8085989970058307
+      }
+    ],
+    "reserve_03_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 16.720426421921616,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 2.153518903158755,
+        "limited_arm": true,
+        "measured_mm": 1.773591890800418
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 14.032172886216927,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 5.874818272081939,
+        "limited_arm": true,
+        "measured_mm": 5.4957094290971895
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 13.105615235175733,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 11.237849150338675,
+        "limited_arm": true,
+        "measured_mm": 10.85314876359314
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 13.055061939619321,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 14.562984639520508,
+        "limited_arm": true,
+        "measured_mm": 14.684157001027785
+      }
+    ],
+    "reserve_05_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 0.20581525018471325,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.2003249936119573,
+        "limited_arm": true,
+        "measured_mm": -2.007857560038218
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -1.2166347014508005,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.205505569506016,
+        "limited_arm": true,
+        "measured_mm": -4.9918071749227835
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -1.7464795453247035,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.677359750601539,
+        "limited_arm": true,
+        "measured_mm": -5.890398845976165
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.0347456478359476,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.261196883735522,
+        "limited_arm": true,
+        "measured_mm": -5.374734933925808
+      }
+    ],
+    "reserve_06_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -3.686995906684075,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.039862575593360816,
+        "limited_arm": true,
+        "measured_mm": 0.023726354890854395
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -3.3199591692033152,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.7648194460827256,
+        "limited_arm": true,
+        "measured_mm": -1.6197986521373906
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -3.3178646519340447,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.981903001267426,
+        "limited_arm": true,
+        "measured_mm": -3.9112120007609263
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -3.3334214292060693,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.9994448943471212,
+        "limited_arm": true,
+        "measured_mm": -4.28391670691245
+      }
+    ],
+    "reserve_07_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -4.472531460604458,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.91311588914472,
+        "limited_arm": true,
+        "measured_mm": -1.8078944708145315
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -5.518820603831784,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.898122190949934,
+        "limited_arm": true,
+        "measured_mm": -4.704504291191952
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -6.15443094208463,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.384477757661088,
+        "limited_arm": true,
+        "measured_mm": -6.43292708194177
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -6.6138484269201285,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.765928476031235,
+        "limited_arm": true,
+        "measured_mm": -6.924902361993844
+      }
+    ],
+    "reserve_08_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 6.619890050377464,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.593262992766498,
+        "limited_arm": true,
+        "measured_mm": -5.776402277977624
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 4.305982976464421,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -9.115954327725603,
+        "limited_arm": true,
+        "measured_mm": -9.351726494383001
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 2.709443170641933,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.821846520114576,
+        "limited_arm": true,
+        "measured_mm": -11.110581019454088
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 1.5002131001387795,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -10.479872960750924,
+        "limited_arm": true,
+        "measured_mm": -10.834898556498786
+      }
+    ],
+    "reserve_09_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 9.110430924782108,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.3759744685935544,
+        "limited_arm": true,
+        "measured_mm": 1.1683367549911026
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 7.902170063591569,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 5.1913215692097054,
+        "limited_arm": true,
+        "measured_mm": 4.8278983520742855
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 7.380947706794132,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 6.986424924294951,
+        "limited_arm": true,
+        "measured_mm": 7.155118443049943
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 7.162649224514894,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 7.15375994090904,
+        "limited_arm": true,
+        "measured_mm": 7.42570024704392
+      }
+    ],
+    "reserve_10_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.777818859205908,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.12441399555163457,
+        "limited_arm": true,
+        "measured_mm": 0.29273693365350084
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -2.8506384123426614,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.7118553576680142,
+        "limited_arm": true,
+        "measured_mm": -0.5439036405293223
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -2.951422641000832,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.5540209032631367,
+        "limited_arm": true,
+        "measured_mm": -2.3720482376172924
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.992544497664028,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.723524161121304,
+        "limited_arm": true,
+        "measured_mm": -4.5538878160894996
+      }
+    ],
+    "reserve_11_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -4.761901804449295,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.7286542698585663,
+        "limited_arm": true,
+        "measured_mm": -3.543937961600804
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -4.287272003573406,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.367752666811754,
+        "limited_arm": true,
+        "measured_mm": -5.592506673036823
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.201463523271954,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.8534960522232495,
+        "limited_arm": true,
+        "measured_mm": -5.246439900009534
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -4.236325156986567,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.177876396090397,
+        "limited_arm": true,
+        "measured_mm": -4.345220201418712
+      }
+    ],
+    "reserve_12_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -4.940432959826595,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.92773467866499,
+        "limited_arm": true,
+        "measured_mm": -1.7006985526050045
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -5.528437043839787,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.450198994788678,
+        "limited_arm": true,
+        "measured_mm": -5.143931548804929
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -6.085883474649265,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.363320897036971,
+        "limited_arm": true,
+        "measured_mm": -7.496313809943828
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -6.510238015472581,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -7.831121267232632,
+        "limited_arm": true,
+        "measured_mm": -8.045429817199647
+      }
+    ],
+    "reserve_13_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.465938718720949,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.7034658991445042,
+        "limited_arm": true,
+        "measured_mm": -1.57933447312395
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -3.8870763576477714,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.432593026315388,
+        "limited_arm": true,
+        "measured_mm": -4.214795886955002
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.614690866949843,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -5.915527874832534,
+        "limited_arm": true,
+        "measured_mm": -5.937584562142291
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -5.137020319895186,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.298857417614471,
+        "limited_arm": true,
+        "measured_mm": -6.457194423537473
+      }
+    ],
+    "reserve_14_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -5.588154857083751,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.4550772336638715,
+        "limited_arm": true,
+        "measured_mm": -2.332617382500459
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -6.69348532405985,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.367592757737398,
+        "limited_arm": true,
+        "measured_mm": -6.126328698784164
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -7.391955669947194,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -8.73766040078361,
+        "limited_arm": true,
+        "measured_mm": -8.841129505395457
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.915399787664413,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -9.978301836121105,
+        "limited_arm": true,
+        "measured_mm": -10.153112063917561
+      }
+    ],
+    "reserve_15_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -2.695971847923957,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -1.9503139173202726,
+        "limited_arm": true,
+        "measured_mm": -1.9389855930962767
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -4.906187291111152,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.7260383235118155,
+        "limited_arm": true,
+        "measured_mm": -3.7267907115084284
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -6.184463930747455,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.883427978263143,
+        "limited_arm": true,
+        "measured_mm": -4.936728176345682
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -7.244199478706122,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -6.111575343886187,
+        "limited_arm": true,
+        "measured_mm": -6.1261143685311765
+      }
+    ],
+    "reserve_16_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -3.1252079329835425,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.3539200126085547,
+        "limited_arm": true,
+        "measured_mm": -2.1611269812575813
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -3.088504972258505,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.168277651374794,
+        "limited_arm": true,
+        "measured_mm": -3.280757040822124
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -3.023316198381451,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.0235490542361276,
+        "limited_arm": true,
+        "measured_mm": -3.240351713282081
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -2.883986861111751,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.9644590406548303,
+        "limited_arm": true,
+        "measured_mm": -3.067531596103592
+      }
+    ],
+    "reserve_18_00": [
+      {
+        "step": 1,
+        "request_fk_mm": -3.315430615620784,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -2.1892957995198117,
+        "limited_arm": true,
+        "measured_mm": -1.9947684612701266
+      },
+      {
+        "step": 2,
+        "request_fk_mm": -3.8760728402168496,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -3.896665367501228,
+        "limited_arm": true,
+        "measured_mm": -3.90827793652754
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -4.4505331055091375,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.068273094776174,
+        "limited_arm": true,
+        "measured_mm": -4.310060593222929
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -4.854858635209027,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -4.385960149777745,
+        "limited_arm": true,
+        "measured_mm": -4.435648246955395
+      }
+    ],
+    "reserve_19_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 2.5340935877759847,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.0133004862715325,
+        "limited_arm": true,
+        "measured_mm": 0.8349750944079801
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 1.1608922848930945,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.1608922848930945,
+        "limited_arm": false,
+        "measured_mm": 1.1655560700078524
+      },
+      {
+        "step": 3,
+        "request_fk_mm": -0.037330212319005796,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.037330212319005796,
+        "limited_arm": false,
+        "measured_mm": 0.12692333894847252
+      },
+      {
+        "step": 4,
+        "request_fk_mm": -0.7764214935339169,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.7764214935339169,
+        "limited_arm": false,
+        "measured_mm": -0.74791041650019
+      }
+    ],
+    "reserve_20_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 1.0173339499624205,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.1292503923419446,
+        "limited_arm": true,
+        "measured_mm": 1.0477405871121164
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 1.2625595616667198,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.2238247759832461,
+        "limited_arm": true,
+        "measured_mm": 1.3270093866119907
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 1.2878957787280143,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.1568700385112152,
+        "limited_arm": true,
+        "measured_mm": 1.254101011516056
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 1.4707325221517493,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 1.383316495608895,
+        "limited_arm": true,
+        "measured_mm": 1.3942365861000923
+      }
+    ],
+    "reserve_21_00": [
+      {
+        "step": 1,
+        "request_fk_mm": 2.7107879711706886,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.057104638179609424,
+        "limited_arm": true,
+        "measured_mm": -0.037529799063690916
+      },
+      {
+        "step": 2,
+        "request_fk_mm": 2.2036544041105515,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": -0.1433442216741554,
+        "limited_arm": true,
+        "measured_mm": -0.11934344692461707
+      },
+      {
+        "step": 3,
+        "request_fk_mm": 2.137516960059216,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.12005946923297017,
+        "limited_arm": true,
+        "measured_mm": 0.086527917746551
+      },
+      {
+        "step": 4,
+        "request_fk_mm": 1.8486529718090452,
+        "executed_ms": 50,
+        "applied_goal_fk_mm": 0.40205648832892393,
+        "limited_arm": true,
+        "measured_mm": 0.41254919313857386
+      }
+    ]
+  },
+  "teacher_all": {
+    "count": 40,
+    "center_from_ms": 650,
+    "center_to_ms": 1450,
+    "median_ms": 900.0,
+    "first_four_with_center": 0,
+    "first_twenty_with_center": 22,
+    "first_twenty_without_center": 18,
+    "end_center_same_direction": 40,
+    "first_four_signed_labels": {
+      "minus": 16,
+      "nominal": 13,
+      "plus": 11
+    }
+  },
+  "teacher_misses": {
+    "count": 6,
+    "center_from_ms": 750,
+    "center_to_ms": 1350,
+    "median_ms": 1175.0,
+    "first_four_with_center": 0,
+    "first_twenty_with_center": 2,
+    "first_twenty_without_center": 4,
+    "end_center_same_direction": 6,
+    "first_four_signed_labels": {
+      "minus": 1,
+      "nominal": 5
+    }
+  },
+  "csv_sha256": "8d7e51099467aed1846cefd00769430448cbe71ed467c80a4db609ad38caefc8"
+}

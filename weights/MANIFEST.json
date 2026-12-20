@@ -1,0 +1,41 @@
+{
+  "format": "oresat-act-inference-v1",
+  "name": "policy.pt",
+  "bytes": 206433275,
+  "sha256": "73e1f7c24e5f6c5cd8436561b997a61ff2028d35aff8274a4d941fa6fc20049a",
+  "policy_sha256": "5bde4fb452302e542c45132ce560527a6f5d408fb0d8516a68c38485b0056ce4",
+  "mode": "exec1_all_exp",
+  "source": {
+    "training_format": "oresat-act-cp6-v1",
+    "arm": "base",
+    "steps": 300000,
+    "sha256": "bc77671ff234f5040190507bc65d4587b62acee1a9f209c38ad3a97e9d9dd5e6"
+  },
+  "parts": [
+    {
+      "name": "policy.pt.part01",
+      "bytes": 41943040,
+      "sha256": "91b58779097b1c21506be9b293d48618e65a6cbfc45f0c9fa208a86298bb119c"
+    },
+    {
+      "name": "policy.pt.part02",
+      "bytes": 41943040,
+      "sha256": "56891b77c9bd9793167a61387e1e759302a27de6c58ff73536bdc9585dc32bc6"
+    },
+    {
+      "name": "policy.pt.part03",
+      "bytes": 41943040,
+      "sha256": "1f2a4c0941b50c902d7420d83e22dbc6fd8100d859345cbb7cc0818d3d43002e"
+    },
+    {
+      "name": "policy.pt.part04",
+      "bytes": 41943040,
+      "sha256": "c423c7f3f7274a24d1b3a78783c137de3efaa6f32f50bd1c926e9bc823d1ec60"
+    },
+    {
+      "name": "policy.pt.part05",
+      "bytes": 38661115,
+      "sha256": "df24c2f02d22cb0f7052aa27adfe9dbfedb7b8b252cc4ea2b76f39fbce6682c0"
+    }
+  ]
+}

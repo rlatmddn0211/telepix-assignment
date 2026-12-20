@@ -1,0 +1,11 @@
+placement_id,handover_ms,first_rgb_max_delta,terminal,detail,duration_ms,release_after_ms,retreat_after_ms,staged_after_ms,strict_after_ms,final_error_mm,audit_sha256
+train_12_00,11100,0,release,11484 ms: recontact or closure after release,384,367,,,,0.1361295270057963,95c4e9ebf13d9ae3f9334c9e013a89fc56f8228bb2d3e2cdabfc56c3abfd252a
+train_00_00,11100,1,release,11479 ms: recontact or closure after release,379,366,,,,0.13597147228602857,ea737aac9691e093b7236015b36b38c2cc64f3366966c9b1017316f1ce4e5ba1
+train_24_00,11100,0,release,11478 ms: recontact or closure after release,378,366,,,,0.1306987953019699,9d9be280d1edfed390ba24bb6c779fdbd4711a8fa78871106ee18c4aa1b65ec2
+train_04_00,11100,0,release,11481 ms: recontact or closure after release,381,367,,,,0.13106712407341634,7e39f23c3890c44a7104c5454a428b817a5e58f15d4bbe3316e3f964ed7b880d
+train_20_00,11100,0,release,11479 ms: recontact or closure after release,379,366,,,,0.13769944304068693,ae00cbe2dad61eb03be5e80a7a2596155ad6940311f51abd217cd427de16bc0a
+train_02_00,11100,0,release,11478 ms: recontact or closure after release,378,366,,,,0.13382998978252267,05228b54de1756124271d8d17cb618b6eb4f83e7cc4b12b576dc525df69a8970
+train_22_00,11100,0,release,11502 ms: recontact or closure after release,402,367,,,,0.13369837963987144,9cb39846c8f790a7973a5333db8d0555e00fe4af1cd682ffb6d3f6c07006a310
+train_10_00,11100,0,release,11479 ms: recontact or closure after release,379,366,,,,0.13739285615209007,eb3939b8833707cbfaec7db5c91adb1b7daa394bc1861773957b46501e424946
+train_14_00,11100,0,release,11481 ms: recontact or closure after release,381,366,,,,0.13077612065995717,379d8011d6f4ff255d7edee91267120330e7fb9c2d275cfd4ab183c72ace00fc
+train_18_00,11100,0,release,11481 ms: recontact or closure after release,381,367,,,,0.13362031020852438,b3af03abd62ad52a9a6ecd0e7095e3b8589c9044e116a2b154d0bbfb55cd320f

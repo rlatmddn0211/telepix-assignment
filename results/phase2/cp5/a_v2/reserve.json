@@ -1,0 +1,926 @@
+{
+  "input_sha256": "2cbc2968668f7c4418c378a81ed29a7ed8ac8c43f5161ef3c4e9e5d5d27c0d04",
+  "source_sha256": "3d9530331d12391896a4fce8d27bf6ff9de646da0e558e3de6c7b18f3c9fffbb",
+  "stages": {
+    "initial": {
+      "unaugmented": {
+        "positions": 19,
+        "rows": 19,
+        "classes": [
+          "minus",
+          "nominal",
+          "plus"
+        ],
+        "class_parents": {
+          "minus": 13,
+          "nominal": 2,
+          "plus": 4
+        },
+        "confusion": [
+          [
+            12.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "recall": {
+          "minus": 0.9230769230769231,
+          "nominal": 0.5,
+          "plus": 1.0
+        },
+        "macro_recall": 0.8076923076923078,
+        "min_recall": 0.5,
+        "parent_only": {
+          "minus": {
+            "n": 13,
+            "correct": 12
+          },
+          "nominal": {
+            "n": 2,
+            "correct": 1
+          },
+          "plus": {
+            "n": 4,
+            "correct": 4
+          }
+        },
+        "errors": [
+          {
+            "placement_id": "reserve_00_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -0.11409152941473621,
+            "label": "nominal",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          }
+        ],
+        "meets_recall_thresholds": false,
+        "correct": 17,
+        "predictions": [
+          {
+            "placement_id": "reserve_00_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -0.11409152941473621,
+            "label": "nominal",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_01_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -5.141880981170544,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_03_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": 3.5724203033872755,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_05_00",
+            "source": "policy",
+            "ms": 3900,
+            "y_mm": -3.0329197743784277,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_06_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -13.597979617801172,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_07_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -4.932576236686074,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_08_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -1.0906279591758334,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_09_00",
+            "source": "policy",
+            "ms": 4100,
+            "y_mm": 0.021284247995652095,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_10_00",
+            "source": "policy",
+            "ms": 4100,
+            "y_mm": 1.979634252096801,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_11_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -10.4924589624285,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_12_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -2.219329368710234,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_13_00",
+            "source": "policy",
+            "ms": 3100,
+            "y_mm": -5.555972339391531,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_14_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -7.070906174018575,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_15_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -8.191180828954828,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_16_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -4.604146165275026,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_19_00",
+            "source": "policy",
+            "ms": 6300,
+            "y_mm": 14.946828815298645,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_20_00",
+            "source": "policy",
+            "ms": 4500,
+            "y_mm": -3.0366721879349967,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_21_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": 6.220009288615472,
+            "label": "plus",
+            "predicted": "plus"
+          }
+        ]
+      },
+      "augmented": {
+        "positions": 19,
+        "rows": 19,
+        "classes": [
+          "minus",
+          "nominal",
+          "plus"
+        ],
+        "class_parents": {
+          "minus": 13,
+          "nominal": 2,
+          "plus": 4
+        },
+        "confusion": [
+          [
+            12.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "recall": {
+          "minus": 0.9230769230769231,
+          "nominal": 0.5,
+          "plus": 1.0
+        },
+        "macro_recall": 0.8076923076923078,
+        "min_recall": 0.5,
+        "parent_only": {
+          "minus": {
+            "n": 13,
+            "correct": 12
+          },
+          "nominal": {
+            "n": 2,
+            "correct": 1
+          },
+          "plus": {
+            "n": 4,
+            "correct": 4
+          }
+        },
+        "errors": [
+          {
+            "placement_id": "reserve_00_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -0.11409152941473621,
+            "label": "nominal",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          }
+        ],
+        "meets_recall_thresholds": false,
+        "correct": 17,
+        "predictions": [
+          {
+            "placement_id": "reserve_00_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -0.11409152941473621,
+            "label": "nominal",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_01_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -5.141880981170544,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_03_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": 3.5724203033872755,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_05_00",
+            "source": "policy",
+            "ms": 3900,
+            "y_mm": -3.0329197743784277,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_06_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -13.597979617801172,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_07_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -4.932576236686074,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_08_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -1.0906279591758334,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_09_00",
+            "source": "policy",
+            "ms": 4100,
+            "y_mm": 0.021284247995652095,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_10_00",
+            "source": "policy",
+            "ms": 4100,
+            "y_mm": 1.979634252096801,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_11_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -10.4924589624285,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_12_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -2.219329368710234,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_13_00",
+            "source": "policy",
+            "ms": 3100,
+            "y_mm": -5.555972339391531,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_14_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -7.070906174018575,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_15_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -8.191180828954828,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_16_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -4.604146165275026,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_19_00",
+            "source": "policy",
+            "ms": 6300,
+            "y_mm": 14.946828815298645,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_20_00",
+            "source": "policy",
+            "ms": 4500,
+            "y_mm": -3.0366721879349967,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_21_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": 6.220009288615472,
+            "label": "plus",
+            "predicted": "plus"
+          }
+        ]
+      }
+    },
+    "fine": {
+      "unaugmented": {
+        "positions": 19,
+        "rows": 19,
+        "classes": [
+          "minus",
+          "nominal",
+          "plus"
+        ],
+        "class_parents": {
+          "minus": 13,
+          "nominal": 3,
+          "plus": 3
+        },
+        "confusion": [
+          [
+            10.0,
+            3.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            3.0
+          ]
+        ],
+        "recall": {
+          "minus": 0.7692307692307693,
+          "nominal": 1.0,
+          "plus": 1.0
+        },
+        "macro_recall": 0.923076923076923,
+        "min_recall": 0.7692307692307693,
+        "parent_only": {
+          "minus": {
+            "n": 13,
+            "correct": 10
+          },
+          "nominal": {
+            "n": 3,
+            "correct": 3
+          },
+          "plus": {
+            "n": 3,
+            "correct": 3
+          }
+        },
+        "errors": [
+          {
+            "placement_id": "reserve_05_00",
+            "source": "policy",
+            "ms": 4500,
+            "y_mm": -0.21269636271841819,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_08_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -0.340763738824748,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          }
+        ],
+        "meets_recall_thresholds": true,
+        "correct": 16,
+        "predictions": [
+          {
+            "placement_id": "reserve_00_00",
+            "source": "policy",
+            "ms": 4900,
+            "y_mm": -0.02652845014659988,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_01_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -1.4988175947356552,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_03_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": 1.201507227038661,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_05_00",
+            "source": "policy",
+            "ms": 4500,
+            "y_mm": -0.21269636271841819,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_06_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -1.495989427538646,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_07_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -0.9539986212350868,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_08_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -0.340763738824748,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_09_00",
+            "source": "policy",
+            "ms": 4700,
+            "y_mm": 0.004850269647334926,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_10_00",
+            "source": "policy",
+            "ms": 4700,
+            "y_mm": 0.1899414573517788,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_11_00",
+            "source": "policy",
+            "ms": 4100,
+            "y_mm": -1.4851333154454807,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_12_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -2.219329368710234,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_13_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -1.4986613554287942,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_14_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -1.4984153638500715,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_15_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -1.4981110635360864,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_16_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -1.499052983588598,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_19_00",
+            "source": "policy",
+            "ms": 6900,
+            "y_mm": 1.4958623352829221,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_20_00",
+            "source": "policy",
+            "ms": 5100,
+            "y_mm": -0.8219248080296495,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_21_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": 1.117591808380368,
+            "label": "plus",
+            "predicted": "plus"
+          }
+        ]
+      },
+      "augmented": {
+        "positions": 19,
+        "rows": 19,
+        "classes": [
+          "minus",
+          "nominal",
+          "plus"
+        ],
+        "class_parents": {
+          "minus": 13,
+          "nominal": 3,
+          "plus": 3
+        },
+        "confusion": [
+          [
+            11.0,
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            3.0
+          ]
+        ],
+        "recall": {
+          "minus": 0.8461538461538461,
+          "nominal": 1.0,
+          "plus": 1.0
+        },
+        "macro_recall": 0.9487179487179488,
+        "min_recall": 0.8461538461538461,
+        "parent_only": {
+          "minus": {
+            "n": 13,
+            "correct": 11
+          },
+          "nominal": {
+            "n": 3,
+            "correct": 3
+          },
+          "plus": {
+            "n": 3,
+            "correct": 3
+          }
+        },
+        "errors": [
+          {
+            "placement_id": "reserve_05_00",
+            "source": "policy",
+            "ms": 4500,
+            "y_mm": -0.21269636271841819,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          }
+        ],
+        "meets_recall_thresholds": true,
+        "correct": 17,
+        "predictions": [
+          {
+            "placement_id": "reserve_00_00",
+            "source": "policy",
+            "ms": 4900,
+            "y_mm": -0.02652845014659988,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_01_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -1.4988175947356552,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_03_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": 1.201507227038661,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_05_00",
+            "source": "policy",
+            "ms": 4500,
+            "y_mm": -0.21269636271841819,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_06_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -1.495989427538646,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_07_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -0.9539986212350868,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_08_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -0.340763738824748,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_09_00",
+            "source": "policy",
+            "ms": 4700,
+            "y_mm": 0.004850269647334926,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_10_00",
+            "source": "policy",
+            "ms": 4700,
+            "y_mm": 0.1899414573517788,
+            "label": "nominal",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_11_00",
+            "source": "policy",
+            "ms": 4100,
+            "y_mm": -1.4851333154454807,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_12_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -2.219329368710234,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_13_00",
+            "source": "policy",
+            "ms": 3700,
+            "y_mm": -1.4986613554287942,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_14_00",
+            "source": "policy",
+            "ms": 3500,
+            "y_mm": -1.4984153638500715,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_15_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -1.4981110635360864,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_16_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": -1.499052983588598,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_18_00",
+            "source": "policy",
+            "ms": 2900,
+            "y_mm": -0.594726013118688,
+            "label": "minus",
+            "predicted": "nominal"
+          },
+          {
+            "placement_id": "reserve_19_00",
+            "source": "policy",
+            "ms": 6900,
+            "y_mm": 1.4958623352829221,
+            "label": "plus",
+            "predicted": "plus"
+          },
+          {
+            "placement_id": "reserve_20_00",
+            "source": "policy",
+            "ms": 5100,
+            "y_mm": -0.8219248080296495,
+            "label": "minus",
+            "predicted": "minus"
+          },
+          {
+            "placement_id": "reserve_21_00",
+            "source": "policy",
+            "ms": 4300,
+            "y_mm": 1.117591808380368,
+            "label": "plus",
+            "predicted": "plus"
+          }
+        ]
+      }
+    }
+  },
+  "physical": 18,
+  "n": 19,
+  "optimizer_steps": 0,
+  "training_eligible": false
+}

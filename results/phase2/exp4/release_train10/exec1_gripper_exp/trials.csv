@@ -1,0 +1,11 @@
+placement_id,handover_ms,first_rgb_max_delta,terminal,detail,duration_ms,release_after_ms,retreat_after_ms,staged_after_ms,strict_after_ms,final_error_mm,audit_sha256
+train_12_00,11100,0,slip,11408 ms: lost bilateral load before seating,308,,,,,0.3642863206320673,c15687247029d67e30ad902e52d5c55ce9181817ddb083aa50c620019d305eba
+train_00_00,11100,0,release,11355 ms: second bilateral grasp during release,255,,,,,0.0781996558191839,4f2e7eea961942d681a5456c57dc79866ae5822004e581aad41d8cdcc4196011
+train_24_00,11100,0,slip,11404 ms: lost bilateral load before seating,304,,,,,0.405517810387685,677ce2eeab28de7152d06bade5454f09bef46874b79f64a9baef07433e738509
+train_04_00,11100,0,slip,11404 ms: lost bilateral load before seating,304,,,,,2.948430946335976,005cfc0c4266b47438d0fa116358ee854f625db97bce51c75d3dda2df3bcf857
+train_20_00,11100,0,slip,11406 ms: lost bilateral load before seating,306,,,,,0.33899667057444755,370a124ac55669b6f414b3e5835294417e3c3bd88dab004cb3ce5ddee72519e2
+train_02_00,11100,0,release,11442 ms: recontact or closure after release,342,308,,,,0.1651123903208186,b8f3eb2e83f167aee8d6cbbd5bf944f23693a7107f0546103f87e0a59abb553b
+train_22_00,11100,0,slip,11401 ms: lost bilateral load before seating,301,,,,,1.9491165268174124,445000045798c51f2ef6ee2aa5fba5716dee0fec2a6601197b69e3371a89c135
+train_10_00,11100,0,slip,11403 ms: lost bilateral load before seating,303,,,,,3.339220927207124,94dd6fcd5073b4ab42e09fa0e4fc234a6f5aca1322c832ac682105ce4f49da41
+train_14_00,11100,0,slip,11403 ms: lost bilateral load before seating,303,,,,,3.1176231658553144,8710e8b3f67fbe5ec1be62044303d5e632db9e99bcd9bc012c3f96be3ffa0078
+train_18_00,11100,0,slip,11407 ms: lost bilateral load before seating,307,,,,,0.3569643251564552,1685da1c6182c6351748a9457b5662d7cfc238ac00937d4fb4cd2842ab3415ac

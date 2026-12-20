@@ -1,0 +1,25 @@
+{
+  "rows": 27200,
+  "images_checked": 54400,
+  "episodes": 100,
+  "passed": true,
+  "files": {
+    "cp3.json": "d426dbf82270416ce92ad537224aada9db5aa81336b7ff6f7996ae7b5515b4d4",
+    "data/chunk-000/file-000.parquet": "73bdb9aa5ec6d59da73e6e1998dcfac26a8855388f7b5b23912787e66e81c659",
+    "data/chunk-000/file-001.parquet": "71480745e92a95e166448bb25445ff2057647754162b7431cb86674a0861ebd1",
+    "data/chunk-000/file-002.parquet": "9b92d9b566377dd53ae6975937332c590bc53c6a8b94695dbf63c2e6375f1dfc",
+    "data/chunk-000/file-003.parquet": "7ad6671b3c1d5fd85cafc823c44de3c2811a62cf7f6708b7852369c096f5aa25",
+    "data/chunk-000/file-004.parquet": "08176c7f25a614e5b5383e7a3361659383c17d78a95726b7700b5528292b0281",
+    "data/chunk-000/file-005.parquet": "35b41d27e5ccb63241eceba9b2241aee23ddd2612f1f3f7695f2dcdfa70cce3c",
+    "data/chunk-000/file-006.parquet": "b8c078fb338aaa54c9bb91fa652a07232585376f81f7d9cda9fe78e87b3c12ef",
+    "data/chunk-000/file-007.parquet": "c4fe2559fdcf3eba400f7306a4e865c55ee64875dcbf51524975702fd59b135d",
+    "data/chunk-000/file-008.parquet": "40f253f2072184e2a0858bb4ec2cf3875c5b90499899cd382ee1ce34eecf4582",
+    "data/chunk-000/file-009.parquet": "362330b95cb844a57b1baf1194e77f88f550a7395649575488ddfbee49a99597",
+    "data/chunk-000/file-010.parquet": "0e29f0cea4384de9d58b52b1ba72232662e8a5499e92a8d8f67ebeac773858d2",
+    "data/chunk-000/file-011.parquet": "1396b47a791c843a4b1909799e1d06338c8384b7315574901a36ee684b6c64ed",
+    "meta/episodes/chunk-000/file-000.parquet": "e901d203032d4e52e8938cfab7ff3ceceb2b13e07883ea80618912ad0da0b02b",
+    "meta/info.json": "e40b85c838110185f35f347c65e5deda4077bf85d8f8af1d40955d4812c4b2e4",
+    "meta/stats.json": "5164b9c7c8f5aeda92b0cddca8f7a3fc839c5785d17afdf7885696c7dd5cec01",
+    "meta/tasks.parquet": "e1c53743f0d069e46073cc9f759a97b07341a7102431c41c8a35af1965ba13ef"
+  }
+}

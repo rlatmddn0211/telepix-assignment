@@ -1,0 +1,64 @@
+{
+  "format": "oresat-act-exp5-v1",
+  "arm": "recovery",
+  "experimental": true,
+  "cp5_approved": false,
+  "parent_sha256": "5eac977ed968fb1be7f531a9d29acf8d2a0e4de1bebe34ec71cde77829a2a850",
+  "start": 200000,
+  "steps": 50000,
+  "batch": 16,
+  "normal": 760000,
+  "recovery": {
+    "original": 20000,
+    "minus": 9000,
+    "plus": 9000,
+    "center": 2000
+  },
+  "chunk": 20,
+  "execute": 4,
+  "lr": 1e-05,
+  "device": "cuda",
+  "seed_mix": 20261220,
+  "cp4": {
+    "format": "oresat-act-v1",
+    "subset": "train50",
+    "reports": {
+      "readback": "68cbaf7be5ce611e3842523b42d0d664839657e2ec82a21bff32466372231145",
+      "smoke": "e2e1d51567ce954a7fc06905fd6484c622f35b9801b00d7be78184fddf6ab608",
+      "physics": "6ee9a865c3640a69b8f5cf16a33f3ca7cb6da1fde1146cf16119585058cd9f6c"
+    },
+    "parent_sha256": "5cfb08c1264445eb70112f34b415f4f255df05ed010851479509c54fab0d27fd",
+    "batch": 16,
+    "seed": 20261218,
+    "chunk": 20,
+    "execute": 4,
+    "device": "cuda",
+    "versions": {
+      "torch": "2.12.1",
+      "torchvision": "0.27.1",
+      "lerobot": "0.7.1",
+      "numpy": "2.3.5"
+    },
+    "code": {
+      "train.py": "a80d258d22a354ea67cbedfc1b67eb6fc0f1e961a5ed0d28145f6d40348b6270",
+      "dataset.py": "6063d9c19b08cbdfa5d2ae87ead62ad3e0e9eeef8d36c34ad970a31b15324446",
+      "placements.py": "9c9428e1c4821f1236a7f2c3e27052f112bc1b9fb83b063a7dc4db181c9e1725",
+      "train_act.py": "80af7ae9d29e7b9ed8b444f9017304d1cbb5e448648b9aff6f844c325c72a045",
+      "act_smoke.py": "5a7e4e2965d874dea2e32f323edba579ccfa741da23eae3b4c943dbdf779a9fa",
+      "cp3_dataset.py": "486136d164e24aef59a73a64b9e59f762d14f2e5c8cd632e610f011fd6217382",
+      "cp3_raw.py": "0d2359761da2e54f1519ad03193b680acbefbe2c4b659e7ad44ad017284d3398"
+    }
+  },
+  "verified_sha256": "3bff93f2a9a294b8c2695d42e0163ed1874035f20b10711ea93d09efc01b662c",
+  "schedule_sha256": "03882ec555f62f0eb6a1bf91769726efeada4b3090b07538c0d08d867ee918ff",
+  "code": {
+    "exp5_train.py": "272cc50b6d9dedc6cb023c66ca4fbe142e5f4b3555cbfc9f74aa1210b5d15115",
+    "exp5_data.py": "538fc78b2efaa42a3fce2e98b54e0dd75ce91e8283d004fe0bf5c3547a212e69",
+    "exp5_physics.py": "2bdd40d1753a568e483dab6c426975e3f85e2b35dcf18905766724111c1d7e47",
+    "cp6_train.py": "15c289f48425b10521a0b463bab90399301cbdc20cb2d71a6762b619eb00267c",
+    "cp6_data.py": "c3841e190230f2801e8b6f5d3f2427a5c7ca5bfd1400feb9c7e159dd1a734949",
+    "cp6_mix.py": "103330bbcfdb3298d0d47b5ac67348311e5df7ac0beed3110d5c2f2e17a12ff4",
+    "cp5_a_dataset.py": "674bbbb9c043288703b01708c050e3c634903d8d9fcbab14d5ab35a9d71cd91c",
+    "cp5_export.py": "859451a01db94ce9a8facb8caf648b73ce3e3be2fd8c0432253421369c7cfef7"
+  }
+}

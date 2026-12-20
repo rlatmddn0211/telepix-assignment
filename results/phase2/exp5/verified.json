@@ -1,0 +1,73 @@
+{
+  "variants": {
+    "original": 20000,
+    "minus": 9000,
+    "plus": 9000,
+    "center": 2000
+  },
+  "stages": {
+    "retained": 25000,
+    "loaded": 10000,
+    "rejoin": 5000
+  },
+  "phase": {
+    "coarse": 6503,
+    "hold": 2991,
+    "close": 4995,
+    "fine": 6886,
+    "descend": 7506,
+    "lift": 5006,
+    "clear": 2813,
+    "grasp": 2003,
+    "reopen": 524,
+    "brake": 773
+  },
+  "first_four": {
+    "coarse": 26012,
+    "hold": 12961,
+    "close": 18719,
+    "fine": 27544,
+    "descend": 28775,
+    "grasp": 7519,
+    "lift": 22030,
+    "clear": 12469,
+    "reopen": 2030,
+    "brake": 1941
+  },
+  "remaining_sixteen": {
+    "fine": 71672,
+    "descend": 188892,
+    "hold": 76882,
+    "transfer": 14983,
+    "close": 75046,
+    "grasp": 34700,
+    "lift": 93377,
+    "coarse": 48740,
+    "clear": 34654,
+    "reopen": 1035,
+    "brake": 19
+  },
+  "used_indices": 6512,
+  "min_draws": 1,
+  "max_draws": 19,
+  "parent_sha256": "5eac977ed968fb1be7f531a9d29acf8d2a0e4de1bebe34ec71cde77829a2a850",
+  "split_sha256": "fba66afde09c437b5f933aa37375f171cd855f89596534f927b26a149dedc3a9",
+  "source_verified": "713ac54b254babdbe025ade801bbf726712154cb3cc78a11db1fb6a8e3125bbc",
+  "schedule_sha256": "03882ec555f62f0eb6a1bf91769726efeada4b3090b07538c0d08d867ee918ff",
+  "reference_sha256": "d656363eb5553ed0e6680408427619d035cd17bfb6f39e828333f20e89909ca1",
+  "physics_sha256": "06417a0de88e5f69caa27185a2e9bfd18f60fbe152901e22a7572b54935520e6",
+  "anchors_sha256": "36876af36c948f6436477771fea82270829394c1d59a25c6b4a077af37538972",
+  "code_sha256": "538fc78b2efaa42a3fce2e98b54e0dd75ce91e8283d004fe0bf5c3547a212e69",
+  "normal": 760000,
+  "passed": true,
+  "episodes": 264,
+  "parents": 40,
+  "steps": 50000,
+  "seed": 20261220,
+  "optimizer_steps": 0,
+  "checked": {
+    "windows": 6512,
+    "images": 13024,
+    "action_tokens": 130240
+  }
+}

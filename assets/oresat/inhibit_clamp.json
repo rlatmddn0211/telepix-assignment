@@ -1,0 +1,67 @@
+{
+  "url": "https://raw.githubusercontent.com/oresat/oresat-structure/4c02299f908e8b60afd23ca562b4ec418d51ce56/BatteryCard/InhibitSwitch/build/OreSat_InhibitClampNormal.STEP",
+  "source": "assets/vendor/oresat/original/BatteryCard/InhibitSwitch/build/OreSat_InhibitClampNormal.STEP",
+  "sha256": "2df11ac8c8d72c9c58a67f2b73602f9a004615a6d9cdc844e822585ee1e2ee01",
+  "git_blob": "bccb586d220a3a9c40189b81a3fc6d2c7bfd9f22",
+  "size_mm": [
+    12.6,
+    10,
+    25
+  ],
+  "mesh_size_mm": [
+    12.6,
+    10.0,
+    25.0
+  ],
+  "obj": "assets/vendor/oresat/inhibit_clamp.obj",
+  "obj_sha256": "542ce3cf8f7dfecba251fa96b4087e9d7c6c2660a9f9ae763447187b667c587f",
+  "obj_unit": "m",
+  "faces": 2742,
+  "source_kind": "STEP solid",
+  "source_center_mm": [
+    3.5,
+    4.9,
+    12.5
+  ],
+  "rotation": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "volume_mm3": 1166.034957,
+  "uniform_centroid_mm": [
+    -2.779988,
+    0.222513,
+    -10.610435
+  ],
+  "axial_r08_xy_mm": [],
+  "uniform_inertia_over_mass_mm2": [
+    [
+      82.976083708,
+      -0.008240493,
+      2.330689482
+    ],
+    [
+      -0.008240493,
+      82.96703736,
+      0.468546731
+    ],
+    [
+      2.330689482,
+      0.468546731,
+      26.322986279
+    ]
+  ]
+}

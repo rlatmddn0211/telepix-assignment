@@ -1,0 +1,82 @@
+<div id="oresat-positions">
+  <style>
+    #oresat-positions{display:grid;gap:12px;word-break:keep-all}
+    #oresat-positions .places{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+    #oresat-positions .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    #oresat-positions .number{font-variant-numeric:tabular-nums}
+    #oresat-positions .chip{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+    #oresat-positions .place-info{display:grid;gap:5px;min-width:0}
+  </style>
+  <h3>검증 위치별 실패 원인 · 300K</h3>
+  <div class="card" aria-live="polite">
+    <div class="place-info">
+      <div id="ore-pos" class="number"></div>
+      <div class="pair">
+        <div class="place-info">
+          <span class="text-small">Base</span>
+          <strong id="ore-base"></strong>
+          <span class="text-small number" id="ore-base-x"></span>
+        </div>
+        <div class="place-info">
+          <span class="text-small">Recovery</span>
+          <strong id="ore-ft"></strong>
+          <span class="text-small number" id="ore-ft-x"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="places" role="group" aria-label="검증 위치, 오른쪽이 양의 X, 위쪽이 양의 Y"></div>
+  <div class="viz-row text-small" id="ore-key"><span>Recovery</span></div>
+  <div class="text-small text-muted">X 여유는 기판 중심 위 10 mm에 처음 도달했을 때의 추정치 · 빈 칸은 검증 대상 외 위치</div>
+</div>
+<script>
+(() => {
+  const root=document.getElementById('oresat-positions')
+  const records={"01":[-4.336,-9.362,3,1,0.5155863,null],"02":[0.106,-7.958,2,1,1.0089627,null],"03":[3.602,-9.726,3,0,0.3963593,0.0292254],"04":[6.999,-8.429,3,0,0.483939,-0.0662534],"05":[-8.835,-5.027,4,0,0.622767,-0.0537819],"07":[-0.167,-5.761,2,2,0.7152769,-3.2955849],"08":[4.362,-4.161,1,0,null,-0.2216447],"09":[7.664,-2.503,3,0,0.5339582,-0.130496],"10":[-7.945,-0.953,0,0,-7.4166786,-1.0439985],"11":[-5.273,0.842,1,0,null,-0.4523984],"13":[3.242,-1.252,0,1,-0.25984,null],"14":[7.155,1.006,0,2,-0.3918065,0.0821827],"15":[-6.646,3.508,2,0,0.494221,-1.4536892],"16":[-3.642,2.564,2,0,0.6864017,0.2122893],"17":[-0.066,3.821,2,0,0.6758449,1.0399488],"19":[8.809,5.379,0,0,-16.2866596,0.4159747],"20":[-6.367,6.149,3,1,0.538833,null],"21":[-3.307,9.066,3,0,0.8537783,0.3008998],"22":[1.05,8.318,0,1,-2.7098945,1.0227631],"23":[5.094,7.683,0,1,-0.3161429,null]}
+  const grid=root.querySelector('.places')
+  const names=['패드 충돌','시간 초과','파지 확정 전 들림','파지 후 하중 상실','받침대 재접촉']
+  const palette=['var(--viz-series-1)','var(--viz-series-2)','var(--viz-series-3)']
+  const fmt=v=>(v>0?'+':'')+v.toFixed(2)
+  const items=new Map()
+  function show(id) {
+    const [x,y,a,b,m,n]=records[id]
+    root.querySelector('#ore-pos').textContent='위치 '+id+'  ·  X '+fmt(x)+' mm  /  Y '+fmt(y)+' mm'
+    for(const [key,i,margin] of [['base',a,m],['ft',b,n]]) {
+      root.querySelector('#ore-'+key).textContent=names[i]
+      root.querySelector('#ore-'+key+'-x').textContent=margin===null?'10 mm 높이 미도달':'X 여유 '+fmt(margin)+' mm'
+    }
+    items.forEach((button,k)=>button.setAttribute('aria-pressed',String(id===k)))
+  }
+  for(let y=4;y>=0;y--) for(let x=0;x<5;x++) {
+    const id=String(5*y+x).padStart(2,'0')
+    if(!records[id]) continue
+    const cause=records[id][3]
+    const el=document.createElement('button')
+    el.type='button'
+    el.className='btn viz-tile tabular-nums'
+    el.style.gridArea=(5-y)+' / '+(x+1)
+    el.style.backgroundColor='color-mix(in srgb, '+palette[cause]+' 23%, var(--background))'
+    el.setAttribute('aria-label','위치 '+id+' · Recovery '+names[cause])
+    el.textContent=id
+    el.addEventListener('click',()=>{
+      show(id)
+      window.openai?.setWidgetState?.({modelContent:{position:id},privateContent:null}).catch(()=>{})
+    })
+    grid.append(el)
+    items.set(id,el)
+  }
+  palette.forEach((color,i)=>{
+    const key=document.createElement('span')
+    const chip=document.createElement('span')
+    chip.className='chip'
+    chip.style.background=color
+    key.append(chip, names[i]+' '+Object.values(records).filter(r=>r[3]===i).length+'곳')
+    root.querySelector('#ore-key').append(key)
+  })
+  function restore(s){const id=s?.modelContent?.position;show(items.has(id)?id:'03')}
+  restore(window.openai?.widgetState)
+  window.addEventListener('openai:set_globals',({detail})=>{
+    if(detail?.globals && 'widgetState' in detail.globals)restore(detail.globals.widgetState)
+  })
+})()
+</script>

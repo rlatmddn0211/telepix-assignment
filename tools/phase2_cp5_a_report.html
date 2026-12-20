@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OreSat · Recovery A 단계별 검증</title>
+<style>
+:root{--ink:#142e45;--green:#007969;--red:#b84825;--blue:#2564a6;--line:#d9e2ed}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:var(--ink);font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+main{max-width:1110px;margin:auto;padding:25px}header,nav,.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{font-size:13px;color:#365f7e;letter-spacing:.05em;font-weight:bold}h1,h2,p,figure{margin:0}
+h1{font-size:clamp(25px,4vw,34px);letter-spacing:-.04em}h2{font-size:19px;letter-spacing:-.03em}a{color:var(--blue)}
+nav{margin:16px 0 10px;justify-content:flex-start}select,button{font:inherit;color:inherit;background:white;border:1px solid #b6c7d6;padding:6px 12px;border-radius:7px;cursor:pointer}
+select:hover,button:hover{border-color:var(--blue)}section{margin:13px 0;background:white;border:1px solid var(--line);border-radius:14px;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.stats{background:var(--ink);border-radius:14px;color:white;padding:16px 20px}.stats strong{display:block;font-size:23px;line-height:1.25;color:#9cf4de}
+.fine,footer{font-size:13px;color:#576b7e}.line{overflow:auto}
+img{width:100%;display:block;margin:6px 0;border-radius:7px}table{border-collapse:collapse;width:100%;text-align:right}
+td,th{font-size:14px;padding:5px 7px;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:#4b647a}
+.ik{color:var(--green)}.act{color:var(--red)}.note{padding:10px 13px;background:#eff5fa;border-left:3px solid #4685ba;margin:12px 0 0}
+#plot svg{display:block;width:100%;min-width:650px}#position{font-weight:650}.legend{display:flex;gap:12px;flex-wrap:wrap;font-weight:600}footer{padding:12px 0}
+@media(max-width:700px){main{padding:12px}section{padding:13px}.grid{gap:7px}.stats{font-size:12px;padding:12px}.stats strong{font-size:19px}figure figcaption{font-size:12px}select,button{padding:6px 8px}}
+</style>
+<main>
+<header><span>ORESAT　/　PHASE 2　/　CP5　·　RECOVERY A</span><a href="../y_axis/index.html">기존 Y 오판 비교 ↗</a></header>
+<h1>정렬을 마친 뒤 하강하는가?</h1>
+<p>200K ACT의 파지 전 실패를 복원하고, IK 전문가가 이어서 조립한 경로를 확인합니다.</p>
+<div class="grid stats"><div><strong>40 / 40</strong>원본 인계 후 전문가 성공</div><div><strong>109쌍</strong>같은 자세에서 비교한 ±Y</div><div><strong>284 / 284</strong>역변환 명령으로 조립 성공</div></div>
+<nav><label for="position">원본 위치</label><select id="position"></select><button id="prev">← 이전</button><button id="next">다음 →</button><button id="focus">중앙 오판 예시</button><span id="status" class="fine"></span></nav>
+<section>
+<div class="row"><h2>01　전문가의 파지 전 경로</h2><div class="legend"><span style="color:#2564a6">● X 오차</span><span class="act">● Y 오차</span><span class="ik">● 손 높이</span></div></div>
+<p class="fine">인계 후 50 ms마다 측정했습니다. 오차는 기판 중심에서 손 중심을 뺀 값입니다. 가로축은 초, 세로축은 mm입니다.</p>
+<div class="line" id="plot"></div>
+<div class="line"><table><thead><tr><th>시점</th><th>인계 후</th><th>X 오차</th><th>Y 오차</th></tr></thead><tbody id="steps"></tbody></table></div>
+<p id="result" class="note"></p>
+</section>
+<section>
+<div class="row"><h2>02　같은 손 자세에서 기판만 옮긴 세 장면</h2><select id="radius" aria-label="중심에서의 거리"></select></div>
+<p class="fine" id="guide"></p>
+<div class="grid" id="images"></div>
+<div class="line"><table><thead><tr><th>기판 Y</th><th>판별기 · 원본</th><th>균형 표본 추가</th><th class="act">ACT 이동 Y</th><th class="ik">전문가 이동 Y</th><th class="act">ACT 이동 Z</th><th class="ik">전문가 이동 Z</th></tr></thead><tbody id="moves"></tbody></table></div>
+<p class="note" id="warning"></p>
+</section>
+<footer>학습용 위치에 대한 시뮬레이션 진단입니다. ACT는 재학습하지 않았습니다.　<a href="README.md">전체 결과와 한계</a>　<a href="episodes.csv">경로별 실측값</a></footer>
+</main>
+<script>
+const data=__DATA__;
+const $=x=>document.getElementById(x), keys=Object.keys(data).sort();
+const val=n=>Math.abs(n)<.0005?'0.000':(n>0?'+':'−')+Math.abs(n).toFixed(3);
+const tr=xs=>'<tr>'+xs.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+const label=v=>({minus:'−Y',nominal:'정렬',plus:'+Y'})[v]||'—';
+function graph({v,ticks}) {
+ const end=v.grasp_ms, x=t=>55+895*t/end, y=h=>153-1.85*h;
+ const parts=[[0,'A1'],[v.brake_ms,'A2'],...(v.coarse?[[v.align_ms,'A3a']]:[]),[v.fine_ms,'A3b'],[v.descend_ms,'A4']];
+ let s='<svg role="img" aria-label="인계 후 X와 Y 오차, 손의 상대 높이" viewBox="0 0 980 282"><g font-size="13" fill="#52697b">';
+ parts.forEach(([t,name],i)=>{
+  const until=parts[i+1]?.[0]??end, w=x(until)-x(t);
+  s+='<rect x="'+x(t)+'" width="'+w+'" y="26" height="222" fill="'+(i%2?'#edf3fa':'#f6f8fb')+'"/><text x="'+(x(t)+w/2)+'" y="16" text-anchor="middle">'+name+'</text>';
+ });
+ for(let h=-40;h<=60;h+=20)s+='<path d="M55 '+y(h)+'h895" stroke="'+(h===0?'#71879a':'#d7e1eb')+'"/><text x="43" y="'+(y(h)+4)+'" text-anchor="end">'+h+'</text>';
+ for(let t=0;t<=end;t+=500)s+='<text x="'+x(t)+'" y="269" text-anchor="middle">'+(t/1000).toFixed(1)+'</text>';
+ ['#2564a6','#b84825','#007969'].forEach((color,i)=>{
+  const pts=ticks.map(t=>x(t[0])+','+y(t[i+1]*(i===2?-1:1))).join(' ');
+  s+='<polyline stroke="'+color+'" stroke-width="2.7" fill="none" points="'+pts+'"/>';
+ });
+ $('plot').innerHTML=s+'</g></svg>';
+}
+function show(){
+ const pid=$('position').value, family=data[pid], original=family.find(r=>r.v.variant==='original'), v=original.v;
+ graph(original);
+ $('status').textContent='작업 시작 '+(v.branch_ms/1000).toFixed(2)+'초에 인계 · 조립 완료 '+(v.elapsed_ms/1000).toFixed(2)+'초';
+ const phases=[...(v.coarse?[['align','A3a　큰 오차 보정']]:[]),['fine','A3b　미세 정렬'],['descend','A4　하강 시작'],['close','A4　그리퍼 닫기']];
+ $('steps').innerHTML=phases.map(([k,n])=>tr([n,v[k+'_ms']+' ms',val(v[k+'_x_mm']),val(v[k+'_y_mm'])])).join('');
+ $('result').textContent='A1 제동 '+v.brake_ms+' ms, A2 재개방·높이 확보 '+(v.align_ms-v.brake_ms)+' ms. '+(v.coarse?'':'양 축 모두 4 mm 이내라 A3a를 건너뛰었습니다. ')+'하강 중 축별 최대 오차 '+v.max_descend_error_mm.toFixed(3)+' mm · 최종 구멍 최대 오차 '+v.max_verify_error_mm.toFixed(4)+' mm';
+ const radii=family.filter(r=>r.v.variant==='minus').map(r=>r.v.radius_mm).sort((a,b)=>a-b);
+ const last=Number($('radius').value)||1;
+ $('radius').hidden=!radii.length;
+ $('radius').innerHTML=radii.map(r=>'<option value="'+r+'">±'+r+' mm</option>').join('');
+ if(radii.length)$('radius').value=String(radii.includes(last)?last:radii[0]);
+ pairs();
+}
+function pairs(){
+ const family=data[$('position').value], r=$('radius').hidden?0:Number($('radius').value);
+ const views=r?['minus','center','plus'].map(k=>family.find(t=>t.v.variant===k&&(k==='center'||t.v.radius_mm===r))):family.filter(t=>t.v.variant==='original');
+ $('guide').textContent=r?'수평 정렬 직전의 손목 RGB입니다. 같은 배치 안에서 X와 로봇 상태를 고정했습니다.':'이 위치는 대칭 배치가 작업 영역을 벗어나 원본만 표시합니다.';
+ $('images').innerHTML=views.map(t=>'<figure><figcaption>'+val(t.v.align_y_mm)+' mm　·　'+(t.v.coarse?'A3a':'A3b')+'</figcaption><img alt="수평 정렬 직전 손목 영상" src="'+t.image+'"></figure>').join('');
+ $('moves').innerHTML=views.map(({v})=>tr([val(v.align_y_mm),label(v.unaugmented),label(v.matched),val(v.act_y_mm),val(v.expert_y_mm),val(v.act_z_mm),val(v.expert_z_mm)])).join('');
+ const mixed=views.length===3&&views[0].v.coarse!==views[2].v.coarse;
+ const centerMiss=views.length===3&&views[1].v.matched!=='nominal';
+ $('warning').textContent=(centerMiss?'기판 Y가 중앙인데도 판별기가 보정을 예측했습니다. ':'')+(mixed?'±4 mm 경계에서 두 방향의 시작 단계가 달라 균형 표본에서 제외한 쌍입니다. ':'')+'판별기 열은 균형 표본 99쌍을 추가하기 전후의 별도 분류 결과입니다. 이동량은 같은 자세에서 시작한 200K ACT와 전문가의 첫 200 ms 실측입니다. 단위는 mm입니다.';
+}
+$('position').innerHTML=keys.map(k=>'<option>'+k+'</option>').join('');
+$('position').value=keys.includes(location.hash.slice(1))?location.hash.slice(1):'train_19_00';
+$('position').onchange=show;$('radius').onchange=pairs;
+function move(n){const m=$('position');m.selectedIndex=(m.selectedIndex+n+keys.length)%keys.length;show()}
+$('focus').onclick=()=>{$('position').value='train_00_00';show();$('radius').value='1';pairs()};
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);show();
+</script>
+</html>

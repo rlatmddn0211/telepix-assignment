@@ -1,0 +1,43 @@
+{
+  "mujoco": "3.3.0",
+  "step_s": 0.001,
+  "closure": 0,
+  "attempts": 1,
+  "successes": 0,
+  "rate": 0.0,
+  "cases": [
+    {
+      "case": 1,
+      "xy_mm": [
+        600.0,
+        -140.0
+      ],
+      "success": false,
+      "failure": "grasp_failed",
+      "last_stage": "grasp",
+      "duration_s": 4.7,
+      "metrics": {
+        "peak_lift_mm": 0.006074377003493021,
+        "held_ms": 0,
+        "grip_left_N": 0.0,
+        "grip_right_N": 0.0,
+        "grip_gap_mm": 85.12104733693693,
+        "max_slip_mm": 0.0,
+        "deepest_held_mm": 0.0,
+        "release_depth_mm": 0.0,
+        "retreat_mm": 0.0,
+        "stable_ms": 0,
+        "support_ms": 0,
+        "depth_mm": 28.017017694997897,
+        "radial_mm": 280.0001175420603,
+        "tilt_deg": 0.011348311310897353,
+        "gap_mm": 85.12104733693693,
+        "left_N": 0.0,
+        "right_N": 0.0,
+        "socket_force_N": 0.0,
+        "max_socket_force_N": 0.0,
+        "max_penetration_mm": 0.08338803982478472
+      }
+    }
+  ]
+}

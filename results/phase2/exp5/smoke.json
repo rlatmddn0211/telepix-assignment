@@ -1,0 +1,35 @@
+{
+  "sha256": "0dad0f1a645ef1097005ddefa29ae517f05277eb8a3cc4a64e2dd722f1f6ae0f",
+  "step": 200100,
+  "sources": [
+    {
+      "stage": "retained",
+      "id": "A2_train_00_00_center",
+      "index": 24,
+      "chunk": [
+        20,
+        7
+      ]
+    },
+    {
+      "stage": "rejoin",
+      "id": "A2_train_00_00_center",
+      "index": 44,
+      "chunk": [
+        20,
+        7
+      ]
+    },
+    {
+      "stage": "loaded",
+      "id": "A2_train_00_00_center",
+      "index": 84,
+      "chunk": [
+        20,
+        7
+      ]
+    }
+  ],
+  "finite": true,
+  "device": "cpu"
+}

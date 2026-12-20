@@ -1,0 +1,119 @@
+{
+  "analysis_only": true,
+  "results": {
+    "train_policy": {
+      "n": 40,
+      "by_label": {
+        "minus": {
+          "geometric": 31,
+          "probe": 28,
+          "n": 31
+        },
+        "nominal": {
+          "geometric": 0,
+          "probe": 0,
+          "n": 0
+        },
+        "plus": {
+          "geometric": 9,
+          "probe": 6,
+          "n": 9
+        }
+      },
+      "mae_mm": 0.046754396157657044,
+      "max_error_mm": 0.16169351777190855,
+      "median_error_mm": 0.03687964617173378,
+      "recovered": [
+        "train_02_01",
+        "train_05_00",
+        "train_15_00",
+        "train_19_00",
+        "train_21_00",
+        "train_24_00"
+      ],
+      "new_errors": []
+    },
+    "train_expert": {
+      "n": 40,
+      "by_label": {
+        "minus": {
+          "geometric": 0,
+          "probe": 0,
+          "n": 0
+        },
+        "nominal": {
+          "geometric": 40,
+          "probe": 39,
+          "n": 40
+        },
+        "plus": {
+          "geometric": 0,
+          "probe": 0,
+          "n": 0
+        }
+      },
+      "mae_mm": 0.04627185668649236,
+      "max_error_mm": 0.1042098738541739,
+      "median_error_mm": 0.04259830985142088,
+      "recovered": [
+        "train_18_00"
+      ],
+      "new_errors": []
+    },
+    "reserve_policy": {
+      "n": 19,
+      "by_label": {
+        "minus": {
+          "geometric": 14,
+          "probe": 14,
+          "n": 14
+        },
+        "nominal": {
+          "geometric": 1,
+          "probe": 0,
+          "n": 1
+        },
+        "plus": {
+          "geometric": 4,
+          "probe": 3,
+          "n": 4
+        }
+      },
+      "mae_mm": 0.049797794533308536,
+      "max_error_mm": 0.15197167623090024,
+      "median_error_mm": 0.03860578752271948,
+      "recovered": [
+        "reserve_00_00",
+        "reserve_21_00"
+      ],
+      "new_errors": []
+    },
+    "reserve_expert": {
+      "n": 19,
+      "by_label": {
+        "minus": {
+          "geometric": 0,
+          "probe": 0,
+          "n": 0
+        },
+        "nominal": {
+          "geometric": 19,
+          "probe": 19,
+          "n": 19
+        },
+        "plus": {
+          "geometric": 0,
+          "probe": 0,
+          "n": 0
+        }
+      },
+      "mae_mm": 0.03702004659943201,
+      "max_error_mm": 0.10314927893546155,
+      "median_error_mm": 0.033948733825880595,
+      "recovered": [],
+      "new_errors": []
+    }
+  },
+  "source_sha256": "ec30361a54b46a6ea54ea4a872c073f9950214f0b5c9190e0ae4f919416078e0",
+  "code_sha256": "90f2570762700e84196e1db754f275a50a4e1cd04a81233c7eb7ec38b82e06a6"
+}

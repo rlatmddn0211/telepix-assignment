@@ -1,0 +1,2146 @@
+{
+  "results_sha256": "52de540d03ae849e99aebf3986373506cf847061e77f4b11d7296034e7481f53",
+  "approval": false,
+  "optimizer_steps": 0,
+  "interpretation": "All stages use group-held-out predictions on train locations only. Unaugmented fits use original and normal. Augmented fits add complete synthetic families. Initial means first coarse or fine. Fine includes pre-command frames after coarse motion. Pair metrics apply only to initial observations.",
+  "complete_pairs": 109,
+  "excluded": 0,
+  "rgb_state": {
+    "initial": {
+      "unaugmented": {
+        "x": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 22,
+              "nominal": 40,
+              "plus": 18
+            },
+            "confusion": [
+              [
+                20.0,
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                40.0,
+                0.0
+              ],
+              [
+                0.0,
+                2.0,
+                16.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9090909090909091,
+              "nominal": 1.0,
+              "plus": 0.8888888888888888
+            },
+            "macro_recall": 0.9326599326599326,
+            "min_recall": 0.8888888888888888,
+            "parent_only": {
+              "minus": {
+                "n": 22,
+                "correct": 20
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 18,
+                "correct": 16
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 76,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 22,
+              "nominal": 0,
+              "plus": 18
+            },
+            "confusion": [
+              [
+                20.0,
+                1.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                2.0,
+                16.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9090909090909091,
+              "nominal": null,
+              "plus": 0.8888888888888888
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 22,
+                "correct": 20
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 18,
+                "correct": 16
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 36,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 13,
+              "nominal": 0,
+              "plus": 13
+            },
+            "confusion": [
+              [
+                10.129648129648123,
+                2.6255966255966245,
+                0.24475524475524477
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.408214008214008,
+                9.591785991785983
+              ]
+            ],
+            "recall": {
+              "minus": 0.7792037022806249,
+              "nominal": null,
+              "plus": 0.7378296916758449
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 182,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 5
+            }
+          },
+          "coarse": {
+            "positions": 33,
+            "rows": 33,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 20,
+              "nominal": 0,
+              "plus": 13
+            },
+            "confusion": [
+              [
+                19.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                13.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.95,
+              "nominal": null,
+              "plus": 1.0
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 20,
+                "correct": 19
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 13,
+                "correct": 13
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 32,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 5
+            }
+          },
+          "fine": {
+            "positions": 7,
+            "rows": 7,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 2,
+              "nominal": 0,
+              "plus": 5
+            },
+            "confusion": [
+              [
+                1.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                2.0,
+                3.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.5,
+              "nominal": null,
+              "plus": 0.6
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 2,
+                "correct": 1
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 5,
+                "correct": 3
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 4,
+            "folds_per_class": {
+              "minus": 2,
+              "nominal": 0,
+              "plus": 4
+            }
+          }
+        },
+        "y": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 30,
+              "nominal": 40,
+              "plus": 9
+            },
+            "confusion": [
+              [
+                27.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                39.5,
+                0.5
+              ],
+              [
+                0.0,
+                2.0,
+                7.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9,
+              "nominal": 0.9875,
+              "plus": 0.7777777777777778
+            },
+            "macro_recall": 0.888425925925926,
+            "min_recall": 0.7777777777777778,
+            "parent_only": {
+              "minus": {
+                "n": 30,
+                "correct": 27
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 9,
+                "correct": 7
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 74,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 30,
+              "nominal": 1,
+              "plus": 9
+            },
+            "confusion": [
+              [
+                27.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                2.0,
+                7.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9,
+              "nominal": 0.0,
+              "plus": 0.7777777777777778
+            },
+            "macro_recall": 0.5592592592592592,
+            "min_recall": 0.0,
+            "parent_only": {
+              "minus": {
+                "n": 30,
+                "correct": 27
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 9,
+                "correct": 7
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 34,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 1,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 26,
+              "nominal": 26,
+              "plus": 26
+            },
+            "confusion": [
+              [
+                18.416666666666654,
+                4.333333333333333,
+                3.25
+              ],
+              [
+                2.0,
+                15.0,
+                9.0
+              ],
+              [
+                1.1,
+                8.350000000000001,
+                16.549999999999997
+              ]
+            ],
+            "recall": {
+              "minus": 0.7083333333333328,
+              "nominal": 0.5769230769230769,
+              "plus": 0.6365384615384614
+            },
+            "macro_recall": 0.6405982905982904,
+            "min_recall": 0.5769230769230769,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 163,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "coarse": {
+            "positions": 33,
+            "rows": 33,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 25,
+              "nominal": 1,
+              "plus": 7
+            },
+            "confusion": [
+              [
+                24.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                7.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.96,
+              "nominal": 0.0,
+              "plus": 1.0
+            },
+            "macro_recall": 0.6533333333333333,
+            "min_recall": 0.0,
+            "parent_only": {
+              "minus": {
+                "n": 25,
+                "correct": 24
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 7,
+                "correct": 7
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 31,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 1,
+              "plus": 5
+            }
+          },
+          "fine": {
+            "positions": 7,
+            "rows": 7,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 2
+            },
+            "confusion": [
+              [
+                3.0,
+                2.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                2.0,
+                0.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.6,
+              "nominal": null,
+              "plus": 0.0
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 5,
+                "correct": 3
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 2,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 3,
+            "folds_per_class": {
+              "minus": 4,
+              "nominal": 0,
+              "plus": 2
+            }
+          },
+          "pairs": {
+            "0.5": {
+              "n": 26,
+              "both": 3,
+              "center": 15,
+              "all_three": 0,
+              "by_phase": {
+                "coarse": {
+                  "n": 12,
+                  "both": 3,
+                  "center": 1,
+                  "all_three": 0
+                },
+                "fine": {
+                  "n": 14,
+                  "both": 0,
+                  "center": 14,
+                  "all_three": 0
+                }
+              }
+            },
+            "1": {
+              "n": 26,
+              "both": 10,
+              "center": 15,
+              "all_three": 4,
+              "by_phase": {
+                "coarse": {
+                  "n": 12,
+                  "both": 6,
+                  "center": 1,
+                  "all_three": 0
+                },
+                "fine": {
+                  "n": 14,
+                  "both": 4,
+                  "center": 14,
+                  "all_three": 4
+                }
+              }
+            },
+            "2": {
+              "n": 22,
+              "both": 10,
+              "center": 14,
+              "all_three": 4,
+              "by_phase": {
+                "coarse": {
+                  "n": 9,
+                  "both": 6,
+                  "center": 1,
+                  "all_three": 0
+                },
+                "fine": {
+                  "n": 13,
+                  "both": 4,
+                  "center": 13,
+                  "all_three": 4
+                }
+              }
+            },
+            "4": {
+              "n": 18,
+              "both": 17,
+              "center": 11,
+              "all_three": 10,
+              "by_phase": {
+                "coarse": {
+                  "n": 8,
+                  "both": 8,
+                  "center": 1,
+                  "all_three": 1
+                },
+                "mixed": {
+                  "n": 10,
+                  "both": 9,
+                  "center": 10,
+                  "all_three": 9
+                }
+              }
+            },
+            "6": {
+              "n": 12,
+              "both": 12,
+              "center": 8,
+              "all_three": 8,
+              "by_phase": {
+                "coarse": {
+                  "n": 12,
+                  "both": 12,
+                  "center": 8,
+                  "all_three": 8
+                }
+              }
+            },
+            "8": {
+              "n": 5,
+              "both": 5,
+              "center": 3,
+              "all_three": 3,
+              "by_phase": {
+                "coarse": {
+                  "n": 5,
+                  "both": 5,
+                  "center": 3,
+                  "all_three": 3
+                }
+              }
+            }
+          }
+        }
+      },
+      "augmented": {
+        "x": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 22,
+              "nominal": 40,
+              "plus": 18
+            },
+            "confusion": [
+              [
+                22.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                40.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                17.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 1.0,
+              "plus": 0.9444444444444444
+            },
+            "macro_recall": 0.9814814814814815,
+            "min_recall": 0.9444444444444444,
+            "parent_only": {
+              "minus": {
+                "n": 22,
+                "correct": 22
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 18,
+                "correct": 17
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 79,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 22,
+              "nominal": 0,
+              "plus": 18
+            },
+            "confusion": [
+              [
+                22.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                17.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": null,
+              "plus": 0.9444444444444444
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 22,
+                "correct": 22
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 18,
+                "correct": 17
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 39,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 13,
+              "nominal": 0,
+              "plus": 13
+            },
+            "confusion": [
+              [
+                12.755244755244771,
+                0.16783216783216784,
+                0.07692307692307693
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.5811965811965816,
+                11.418803418803401
+              ]
+            ],
+            "recall": {
+              "minus": 0.981172673480367,
+              "nominal": null,
+              "plus": 0.8783694937541078
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 224,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 5
+            }
+          },
+          "coarse": {
+            "positions": 33,
+            "rows": 33,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 20,
+              "nominal": 0,
+              "plus": 13
+            },
+            "confusion": [
+              [
+                20.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                13.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": null,
+              "plus": 1.0
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 20,
+                "correct": 20
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 13,
+                "correct": 13
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 33,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 5
+            }
+          },
+          "fine": {
+            "positions": 7,
+            "rows": 7,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 2,
+              "nominal": 0,
+              "plus": 5
+            },
+            "confusion": [
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                4.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": null,
+              "plus": 0.8
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 2,
+                "correct": 2
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 5,
+                "correct": 4
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 6,
+            "folds_per_class": {
+              "minus": 2,
+              "nominal": 0,
+              "plus": 4
+            }
+          }
+        },
+        "y": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 30,
+              "nominal": 40,
+              "plus": 9
+            },
+            "confusion": [
+              [
+                29.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                39.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                9.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9666666666666667,
+              "nominal": 0.9875,
+              "plus": 1.0
+            },
+            "macro_recall": 0.9847222222222222,
+            "min_recall": 0.9666666666666667,
+            "parent_only": {
+              "minus": {
+                "n": 30,
+                "correct": 29
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 9,
+                "correct": 9
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 78,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 30,
+              "nominal": 1,
+              "plus": 9
+            },
+            "confusion": [
+              [
+                29.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                9.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9666666666666667,
+              "nominal": 0.0,
+              "plus": 1.0
+            },
+            "macro_recall": 0.6555555555555556,
+            "min_recall": 0.0,
+            "parent_only": {
+              "minus": {
+                "n": 30,
+                "correct": 29
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 9,
+                "correct": 9
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 38,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 1,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 26,
+              "nominal": 26,
+              "plus": 26
+            },
+            "confusion": [
+              [
+                22.183333333333323,
+                2.65,
+                1.1666666666666665
+              ],
+              [
+                0.0,
+                17.0,
+                9.0
+              ],
+              [
+                0.0,
+                2.4333333333333336,
+                23.566666666666652
+              ]
+            ],
+            "recall": {
+              "minus": 0.8532051282051278,
+              "nominal": 0.6538461538461539,
+              "plus": 0.9064102564102559
+            },
+            "macro_recall": 0.8044871794871792,
+            "min_recall": 0.6538461538461539,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 212,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "coarse": {
+            "positions": 33,
+            "rows": 33,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 25,
+              "nominal": 1,
+              "plus": 7
+            },
+            "confusion": [
+              [
+                24.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                7.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.96,
+              "nominal": 0.0,
+              "plus": 1.0
+            },
+            "macro_recall": 0.6533333333333333,
+            "min_recall": 0.0,
+            "parent_only": {
+              "minus": {
+                "n": 25,
+                "correct": 24
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 7,
+                "correct": 7
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 31,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 1,
+              "plus": 5
+            }
+          },
+          "fine": {
+            "positions": 7,
+            "rows": 7,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 5,
+              "nominal": 0,
+              "plus": 2
+            },
+            "confusion": [
+              [
+                5.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                2.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": null,
+              "plus": 1.0
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "minus": {
+                "n": 5,
+                "correct": 5
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 2,
+                "correct": 2
+              }
+            },
+            "meets_recall_thresholds": null,
+            "correct": 7,
+            "folds_per_class": {
+              "minus": 4,
+              "nominal": 0,
+              "plus": 2
+            }
+          },
+          "pairs": {
+            "0.5": {
+              "n": 26,
+              "both": 13,
+              "center": 17,
+              "all_three": 7,
+              "by_phase": {
+                "coarse": {
+                  "n": 12,
+                  "both": 8,
+                  "center": 3,
+                  "all_three": 2
+                },
+                "fine": {
+                  "n": 14,
+                  "both": 5,
+                  "center": 14,
+                  "all_three": 5
+                }
+              }
+            },
+            "1": {
+              "n": 26,
+              "both": 23,
+              "center": 17,
+              "all_three": 15,
+              "by_phase": {
+                "coarse": {
+                  "n": 12,
+                  "both": 11,
+                  "center": 3,
+                  "all_three": 3
+                },
+                "fine": {
+                  "n": 14,
+                  "both": 12,
+                  "center": 14,
+                  "all_three": 12
+                }
+              }
+            },
+            "2": {
+              "n": 22,
+              "both": 22,
+              "center": 15,
+              "all_three": 15,
+              "by_phase": {
+                "coarse": {
+                  "n": 9,
+                  "both": 9,
+                  "center": 2,
+                  "all_three": 2
+                },
+                "fine": {
+                  "n": 13,
+                  "both": 13,
+                  "center": 13,
+                  "all_three": 13
+                }
+              }
+            },
+            "4": {
+              "n": 18,
+              "both": 18,
+              "center": 12,
+              "all_three": 12,
+              "by_phase": {
+                "coarse": {
+                  "n": 8,
+                  "both": 8,
+                  "center": 2,
+                  "all_three": 2
+                },
+                "mixed": {
+                  "n": 10,
+                  "both": 10,
+                  "center": 10,
+                  "all_three": 10
+                }
+              }
+            },
+            "6": {
+              "n": 12,
+              "both": 12,
+              "center": 8,
+              "all_three": 8,
+              "by_phase": {
+                "coarse": {
+                  "n": 12,
+                  "both": 12,
+                  "center": 8,
+                  "all_three": 8
+                }
+              }
+            },
+            "8": {
+              "n": 5,
+              "both": 5,
+              "center": 3,
+              "all_three": 3,
+              "by_phase": {
+                "coarse": {
+                  "n": 5,
+                  "both": 5,
+                  "center": 3,
+                  "all_three": 3
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fine": {
+      "unaugmented": {
+        "x": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 21,
+              "nominal": 40,
+              "plus": 16
+            },
+            "confusion": [
+              [
+                21.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                39.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                15.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 0.975,
+              "plus": 0.9375
+            },
+            "macro_recall": 0.9708333333333333,
+            "min_recall": 0.9375,
+            "parent_only": {
+              "minus": {
+                "n": 21,
+                "correct": 21
+              },
+              "nominal": {
+                "n": 3,
+                "correct": 1
+              },
+              "plus": {
+                "n": 16,
+                "correct": 15
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 77,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 21,
+              "nominal": 3,
+              "plus": 16
+            },
+            "confusion": [
+              [
+                21.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                15.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 0.3333333333333333,
+              "plus": 0.9375
+            },
+            "macro_recall": 0.7569444444444443,
+            "min_recall": 0.3333333333333333,
+            "parent_only": {
+              "minus": {
+                "n": 21,
+                "correct": 21
+              },
+              "nominal": {
+                "n": 3,
+                "correct": 1
+              },
+              "plus": {
+                "n": 16,
+                "correct": 15
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 37,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 3,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 13,
+              "nominal": 1,
+              "plus": 13
+            },
+            "confusion": [
+              [
+                10.682672882672879,
+                0.6623376623376623,
+                1.6549894549894548
+              ],
+              [
+                0.4,
+                0.4,
+                0.2
+              ],
+              [
+                0.452991452991453,
+                1.724553224553225,
+                10.822455322455308
+              ]
+            ],
+            "recall": {
+              "minus": 0.8217440678979138,
+              "nominal": 0.4,
+              "plus": 0.8324965632657929
+            },
+            "macro_recall": 0.6847468770545689,
+            "min_recall": 0.4,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 200,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 1,
+              "plus": 5
+            }
+          }
+        },
+        "y": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 28,
+              "nominal": 40,
+              "plus": 8
+            },
+            "confusion": [
+              [
+                27.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.5,
+                38.5,
+                1.0
+              ],
+              [
+                0.0,
+                2.0,
+                6.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9642857142857143,
+              "nominal": 0.9625,
+              "plus": 0.75
+            },
+            "macro_recall": 0.8922619047619048,
+            "min_recall": 0.75,
+            "parent_only": {
+              "minus": {
+                "n": 28,
+                "correct": 27
+              },
+              "nominal": {
+                "n": 4,
+                "correct": 1
+              },
+              "plus": {
+                "n": 8,
+                "correct": 6
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 74,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 28,
+              "nominal": 4,
+              "plus": 8
+            },
+            "confusion": [
+              [
+                27.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0,
+                2.0
+              ],
+              [
+                0.0,
+                2.0,
+                6.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.9642857142857143,
+              "nominal": 0.25,
+              "plus": 0.75
+            },
+            "macro_recall": 0.6547619047619048,
+            "min_recall": 0.25,
+            "parent_only": {
+              "minus": {
+                "n": 28,
+                "correct": 27
+              },
+              "nominal": {
+                "n": 4,
+                "correct": 1
+              },
+              "plus": {
+                "n": 8,
+                "correct": 6
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 34,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 3,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 26,
+              "nominal": 26,
+              "plus": 26
+            },
+            "confusion": [
+              [
+                19.566666666666652,
+                4.85,
+                1.5833333333333333
+              ],
+              [
+                5.161904761904761,
+                13.885714285714284,
+                6.952380952380952
+              ],
+              [
+                1.2,
+                8.6,
+                16.19999999999999
+              ]
+            ],
+            "recall": {
+              "minus": 0.752564102564102,
+              "nominal": 0.5340659340659341,
+              "plus": 0.6230769230769226
+            },
+            "macro_recall": 0.6365689865689862,
+            "min_recall": 0.5340659340659341,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 158,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          }
+        }
+      },
+      "augmented": {
+        "x": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 21,
+              "nominal": 40,
+              "plus": 16
+            },
+            "confusion": [
+              [
+                21.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                38.5,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                16.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 0.9625,
+              "plus": 1.0
+            },
+            "macro_recall": 0.9874999999999999,
+            "min_recall": 0.9625,
+            "parent_only": {
+              "minus": {
+                "n": 21,
+                "correct": 21
+              },
+              "nominal": {
+                "n": 3,
+                "correct": 0
+              },
+              "plus": {
+                "n": 16,
+                "correct": 16
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 77,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 21,
+              "nominal": 3,
+              "plus": 16
+            },
+            "confusion": [
+              [
+                21.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                2.0
+              ],
+              [
+                0.0,
+                0.0,
+                16.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 0.0,
+              "plus": 1.0
+            },
+            "macro_recall": 0.6666666666666666,
+            "min_recall": 0.0,
+            "parent_only": {
+              "minus": {
+                "n": 21,
+                "correct": 21
+              },
+              "nominal": {
+                "n": 3,
+                "correct": 0
+              },
+              "plus": {
+                "n": 16,
+                "correct": 16
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 37,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 3,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 13,
+              "nominal": 1,
+              "plus": 13
+            },
+            "confusion": [
+              [
+                13.000000000000016,
+                0.0,
+                0.0
+              ],
+              [
+                0.2,
+                0.0,
+                0.8
+              ],
+              [
+                0.0,
+                0.25,
+                12.749999999999979
+              ]
+            ],
+            "recall": {
+              "minus": 1.0000000000000013,
+              "nominal": 0.0,
+              "plus": 0.9807692307692292
+            },
+            "macro_recall": 0.6602564102564101,
+            "min_recall": 0.0,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": false,
+            "correct": 237,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 1,
+              "plus": 5
+            }
+          }
+        },
+        "y": {
+          "original_with_controls": {
+            "positions": 40,
+            "rows": 80,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 28,
+              "nominal": 40,
+              "plus": 8
+            },
+            "confusion": [
+              [
+                28.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                40.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                8.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 1.0,
+              "plus": 1.0
+            },
+            "macro_recall": 1.0,
+            "min_recall": 1.0,
+            "parent_only": {
+              "minus": {
+                "n": 28,
+                "correct": 28
+              },
+              "nominal": {
+                "n": 4,
+                "correct": 4
+              },
+              "plus": {
+                "n": 8,
+                "correct": 8
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 80,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          },
+          "original": {
+            "positions": 40,
+            "rows": 40,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 28,
+              "nominal": 4,
+              "plus": 8
+            },
+            "confusion": [
+              [
+                28.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                8.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 1.0,
+              "plus": 1.0
+            },
+            "macro_recall": 1.0,
+            "min_recall": 1.0,
+            "parent_only": {
+              "minus": {
+                "n": 28,
+                "correct": 28
+              },
+              "nominal": {
+                "n": 4,
+                "correct": 4
+              },
+              "plus": {
+                "n": 8,
+                "correct": 8
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 40,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 3,
+              "plus": 5
+            }
+          },
+          "synthetic": {
+            "positions": 26,
+            "rows": 244,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 26,
+              "nominal": 26,
+              "plus": 26
+            },
+            "confusion": [
+              [
+                22.43333333333332,
+                3.566666666666667,
+                0.0
+              ],
+              [
+                1.476190476190476,
+                19.771428571428576,
+                4.752380952380953
+              ],
+              [
+                0.0,
+                0.5666666666666667,
+                25.433333333333316
+              ]
+            ],
+            "recall": {
+              "minus": 0.8628205128205123,
+              "nominal": 0.7604395604395606,
+              "plus": 0.9782051282051275
+            },
+            "macro_recall": 0.8671550671550667,
+            "min_recall": 0.7604395604395606,
+            "parent_only": {
+              "minus": {
+                "n": 0,
+                "correct": 0
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "meets_recall_thresholds": true,
+            "correct": 215,
+            "folds_per_class": {
+              "minus": 5,
+              "nominal": 5,
+              "plus": 5
+            }
+          }
+        }
+      }
+    }
+  }
+}

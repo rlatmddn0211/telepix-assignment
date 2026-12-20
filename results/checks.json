@@ -1,0 +1,96 @@
+{
+  "mujoco": "3.3.0",
+  "timestep_s": 0.001,
+  "kinematics": {
+    "poses": 18,
+    "joints_checked": 6,
+    "flange_max_error_mm": 4.585973723508303e-13,
+    "flange_max_error_deg": 2.091309789151873e-06,
+    "tcp_max_error_mm": 4.646469054731874e-13,
+    "tcp_max_error_deg": 2.091309789151873e-06
+  },
+  "tool": {
+    "mount_separation_mm": -3.690244701535045e-06,
+    "closure": 0.4745,
+    "unloaded_gap_mm": 45.988576688021034,
+    "pad_center_in_tcp_mm": [
+      0.0,
+      0.0,
+      -3.83678
+    ]
+  },
+  "contact_probes": {
+    "home_contacts": 0,
+    "arm_table_detected": true,
+    "pad_table_detected": true
+  },
+  "gravity_hold": {
+    "duration_s": 5,
+    "max_tcp_drift_mm": 0.0001627604452200798,
+    "holding_torques_Nm": [
+      -0.0,
+      -50.39723,
+      -30.33526,
+      -2.8662,
+      0.00092,
+      -0.0
+    ]
+  },
+  "motion": {
+    "duration_s": 18.0,
+    "max_tracking_error_deg": [
+      0.181592,
+      0.120525,
+      0.087665,
+      0.090105,
+      0.052217,
+      0.149897
+    ],
+    "max_settled_error_deg": 0.00018779358558156887,
+    "peak_speed_rad_s": [
+      0.97849,
+      0.49128,
+      0.64995,
+      1.37348,
+      0.88785,
+      2.5018
+    ],
+    "peak_torque_Nm": [
+      20.42657,
+      79.59468,
+      38.20878,
+      3.70906,
+      0.91383,
+      0.44827
+    ],
+    "jaws": {
+      "open": {
+        "signed_gap_mm": 85.12108111615258,
+        "pad_center_in_tcp_mm": [
+          0.0,
+          -0.0,
+          -14.2098
+        ]
+      },
+      "closed": {
+        "signed_gap_mm": -0.05907600060739426,
+        "pad_center_in_tcp_mm": [
+          -0.00112,
+          -0.0,
+          -1.21206
+        ]
+      },
+      "reopened": {
+        "signed_gap_mm": 85.12104619761574,
+        "pad_center_in_tcp_mm": [
+          0.0,
+          0.0,
+          -14.20978
+        ]
+      }
+    },
+    "max_pad_contact_penetration_mm": 0.030607622068064742,
+    "unexpected_contacts": 0
+  },
+  "result": "PASS"
+}

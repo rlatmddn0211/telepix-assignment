@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OreSat 기판 조립 · CP5 검증 기록</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f9fa;--fg:#132c3b;--sub:#465f70;--line:#cddbe1;--paper:white;--warn:#a83b13;--ok:#006957;--link:#145da2}
+@media(prefers-color-scheme:dark){:root{--bg:#101b23;--fg:#eef5f8;--sub:#b9cbd4;--line:#435863;--paper:#1c2b36;--warn:#ffad86;--ok:#68e3c3;--link:#99cbff}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif;margin:auto;max-width:1100px;padding:4vw 3vw 6vw;word-break:keep-all;font-variant-numeric:tabular-nums}
+header,section{padding:20px 0;border-bottom:1px solid var(--line)}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}h2{font-size:21px}
+small,.sub{color:var(--sub);font-size:14px}a{color:var(--link)}.bad{color:var(--warn);font-weight:bold}.ok{color:var(--ok);font-weight:bold}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 5px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:8px 0}select,button{background:var(--paper);border:1px solid var(--line);color:var(--fg);border-radius:6px;font:inherit;padding:7px;max-width:100%}
+button{cursor:pointer}button[aria-pressed=true]{outline:2px solid var(--ok);font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.split>div{min-width:0}
+.camera{display:grid;grid-template-columns:1fr 1fr;gap:6px}.camera img,video{width:100%;display:block;border-radius:4px}
+#detail{background:var(--paper);border-radius:8px;margin-top:15px;padding:16px}#pred{margin:6px auto 12px}
+video{max-width:900px;margin:auto}footer{margin:24px 0}.scroll{overflow-x:auto}
+@media(max-width:780px){.split{grid-template-columns:1fr;gap:14px}table{font-size:14px}nav{gap:8px}select,button{min-height:44px}#detail{padding:10px}}
+</style>
+<header>
+<small>PHASE 2　/　CP5　　 ORESAT　·　A0912 × 2F-85　·　MuJoCo</small>
+<h1>기판을 다시 정렬할 수 있어도<br>보정 방향을 알아볼 수 있을까?</h1>
+<p>200K ACT가 실패한 50곳 중 48곳에서 같은 상태를 이어받은 전문가가 조립을 마쳤다. 이 중 43곳은 이탈 후 복구, 5곳은 예방이다. 48개 시연의 명령을 역변환해 다시 실행해도 정밀 조립에 성공했다.</p>
+<p class="bad">학습 승인 0건 · +Y 방향 판별 6/9 · CP6 보류</p>
+<p class="sub">아래 수치는 전문가 개입 결과와 단일 관측을 사용한 판별 실험이다. ACT의 가중치는 그대로 유지했다.</p>
+</header>
+<section class="split">
+<div><h2>현재 시점에서 교정 방향 판별</h2>
+<table><thead><tr><th>결정</th><th>상태만</th><th>영상 포함</th><th>최저 재현율</th></tr></thead>
+<tbody><tr><td>X 보정</td><td>76.4%</td><td>88.4%</td><td class="ok">81.8%</td></tr>
+<tr><td>Y 보정</td><td>81.6%</td><td>84.8%</td><td class="bad">66.7%</td></tr>
+<tr><td>그리퍼</td><td>92.5%</td><td>97.9%</td><td class="ok">93.8%</td></tr></tbody></table>
+<p class="sub">A 40곳과 같은 위치의 정상 대조를 묶어 5분할로 검사했다. 평균 재현율 80% 이상과 각 분류 70% 이상을 모두 요구했다.</p>
+</div>
+<div><h2>세 결정을 모두 맞힌 위치</h2>
+<table><thead><tr><th>인계 시 내폭</th><th>기존 A</th><th>추가 확인</th></tr></thead>
+<tbody><tr><td>84.5 mm 이하</td><td>25 / 27</td><td>12 / 15</td></tr>
+<tr><td>84.5 mm 초과</td><td>4 / 13</td><td>3 / 4</td></tr>
+<tr><td>전체</td><td>29 / 40</td><td>15 / 19</td></tr></tbody></table>
+<p class="sub">추가 25곳에서 A 신호를 보인 A 유형 19곳을 분리해 검사했다. 넓게 열린 사례는 4개여서 내폭에 따른 차이를 확정하기 어렵다.</p>
+</div></section>
+<section><h2>위치별 인계 장면</h2>
+<p class="sub">각 쌍의 왼쪽은 외부 카메라, 오른쪽은 손목 카메라다. A는 높이가 비슷한 정상 하강 장면을 비교한다. 보정 방향은 손에서 기판 중심을 향하는 방향이다.</p>
+<nav><label>표시 범위 <select id="filter">
+<option value="Y">+Y 오판 3곳</option><option value="errors">A의 판별 오류</option>
+<option value="A">A · 파지 전</option><option value="B">B · 접촉과 상승</option>
+<option value="C">C · 운반 재개</option><option value="all">전체 50곳</option></select></label>
+<label>위치 <select id="pick"></select></label>
+<button id="prev" type="button" aria-label="이전 위치">←</button><button id="next" type="button" aria-label="다음 위치">→</button><span class="sub" id="count"></span>
+</nav>
+<div id="detail" aria-live="polite">
+<h3 id="label"></h3><p id="numeric"></p><div class="split">
+<div><p id="act"></p><div class="camera"><img id="a0" alt="ACT 외부"><img id="a1" alt="ACT 손목"></div></div>
+<div><p id="ref"></p><div class="camera"><img id="a2" alt="전문가 외부"><img id="a3" alt="전문가 손목"></div></div></div>
+<div id="pred" class="scroll"></div><p id="outcome"></p><a id="link" href="#videos">비교 영상 보기</a></div>
+</section>
+<section id="videos"><h2>같은 시점에서 달라지는 두 궤적</h2>
+<p class="sub">왼쪽은 원본 ACT, 오른쪽은 표시된 시각부터 전문가가 제어한다. 종료한 쪽은 마지막 장면을 유지한다.</p>
+<nav id="clips"><button value="train_20_01">A · 빈손 운반</button><button value="train_15_00">A · 패드 충돌</button><button value="train_23_00">B · 하중 상실</button><button value="train_04_01">C · 정체</button></nav>
+<video id="video" controls playsinline preload="metadata"></video>
+</section>
+<footer><nav><a href="placements.csv">50곳 처리표</a><a href="attempts.csv">인계 기록</a><a href="decisions.csv">전체 판별 결과</a><a href="README.md">방법과 한계</a></nav></footer>
+<script>
+const rows=__ROWS__, pictures=__PHOTOS__
+const $=id=>document.getElementById(id)
+const keys=['A_x','A_y','A_jaw','B','C']
+const titles=['X 방향','Y 방향','그리퍼','파지','운반']
+const labels={nominal:'정상',plus:'양의 방향',minus:'음의 방향',reopen:'재개방',keep_open:'개방 유지',close:'닫기',stabilize:'파지 안정화',lift:'상승',transfer:'운반',wait:'대기'}
+const errors={no_grasp:'파지 미달',collision:'충돌',slip:'하중 상실',drop:'받침대 재접촉',unstable_seat:'안착 미달',lift:'상승 미달'}
+const seconds=ms=>(ms/1000).toFixed(3)+'초'
+let list=[]
+function draw(){
+const r=list[$('pick').selectedIndex]
+$('count').textContent=($('pick').selectedIndex+1)+' / '+list.length
+$('label').textContent=r.placement+'　·　'+(errors[r.original_failure]||r.original_failure)+'　·　'+seconds(r.original_end_ms)+' 종료'
+$('numeric').textContent='내폭 '+r.gap_mm.toFixed(2)+' mm　｜　기판까지 X '+r.tcp_to_board_x_mm.toFixed(2)+' mm, Y '+r.tcp_to_board_y_mm.toFixed(2)+' mm　｜　높이 차 '+r.h_mm.toFixed(2)+' mm'
+$('act').textContent='ACT '+seconds(r.observation_ms)+(r.branch_ms?' 인계':' 마지막 관측')
+$('ref').textContent='정상 시연 '+seconds(r.normal_ms)
+pictures[r.placement].forEach((url,i)=>$('a'+i).src=url)
+let body=''
+keys.forEach((k,i)=>{
+ const a=r[k+'_label'],b=r[k+'_predicted']
+ if(a)body+='<tr><td>'+titles[i]+'</td><td>'+labels[a]+'</td><td>'+labels[b]+'</td><td class="'+(a===b?'ok">일치':'bad">오판')+'</td></tr>'
+})
+$('pred').innerHTML=body?'<table><thead><tr><th>행동</th><th>교정 정답</th><th>판별기 예측</th><th>판정</th></tr></thead><tbody>'+body+'</tbody></table>':''
+$('outcome').textContent=r.branch_ms?
+ (r.role==='prevention'?'예방':'복구')+' 시연은 '+seconds(r.elapsed_ms)+'에 완료했다. 검증 구간의 최대 구멍 오차는 '+r.max_hole_mm.toFixed(4)+' mm였다. '+(r.kind==='A'?'Y축 판별 기준 미달로 A 전체를 보류했다.':'독립적인 복구 위치가 부족해 승인을 보류했다.'):
+ '패드와 받침대가 충돌했다. 정한 신호가 검출되지 않아 개입하지 않았다.'
+$('link').hidden=!r.video
+$('link').onclick=()=>clip(r.placement)
+}
+function update(){
+const mode=$('filter').value
+list=rows.filter(r=>mode==='all'||mode===r.kind||(mode==='Y'&&r.A_y_label==='plus'&&r.A_y_predicted!=='plus')||(mode==='errors'&&r.kind==='A'&&keys.some(k=>r[k+'_label']!==r[k+'_predicted'])))
+$('pick').replaceChildren(...list.map(r=>new Option(r.placement,r.placement)))
+$('pick').selectedIndex=0
+draw()
+}
+function clip(id){
+$('video').src=rows.find(r=>r.placement===id).video
+for(const b of $('clips').children)b.setAttribute('aria-pressed',String(b.value===id))
+}
+$('filter').onchange=update
+$('pick').onchange=draw
+for(const [k,d] of [['next',1],['prev',-1]])$(k).onclick=()=>{
+$('pick').selectedIndex=($('pick').selectedIndex+d+list.length)%list.length
+draw()
+}
+for(const b of $('clips').children)b.onclick=()=>clip(b.value)
+clip('train_20_01')
+update()
+</script></html>

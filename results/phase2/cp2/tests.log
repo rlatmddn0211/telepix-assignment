@@ -1,0 +1,88 @@
+test_detect_joint_sign (test_cp1.CP1Tests.test_detect_joint_sign) ... ok
+test_detect_missing_table_contacts (test_cp1.CP1Tests.test_detect_missing_table_contacts) ... ok
+test_detect_tcp_offset (test_cp1.CP1Tests.test_detect_tcp_offset) ... ok
+test_detect_wrong_torque (test_cp1.CP1Tests.test_detect_wrong_torque) ... ok
+test_gravity_hold_away_from_home (test_cp1.CP1Tests.test_gravity_hold_away_from_home) ... ok
+test_joint_and_actuator_order_used_by_step (test_cp1.CP1Tests.test_joint_and_actuator_order_used_by_step) ... ok
+test_mass_center_and_inertia_in_link_coordinates (test_cp1.CP1Tests.test_mass_center_and_inertia_in_link_coordinates) ... ok
+test_opening_sweep_and_return (test_cp1.CP1Tests.test_opening_sweep_and_return) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.380s
+
+OK
+test_centered_drop_seats_on_shoulder (test_task.TaskTests.test_centered_drop_seats_on_shoulder) ... ok
+test_initial_placements (test_task.TaskTests.test_initial_placements) ... ok
+test_offset_drop_stops_on_rim (test_task.TaskTests.test_offset_drop_stops_on_rim) ... ok
+test_repeatable_settling (test_task.TaskTests.test_repeatable_settling) ... ok
+test_rigid_body_and_camera_frames (test_task.TaskTests.test_rigid_body_and_camera_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.492s
+
+OK
+test_collision_between_clear_endpoints (test_ik.PlannerTests.test_collision_between_clear_endpoints) ... ok
+test_complete_path_and_early_retreat (test_ik.PlannerTests.test_complete_path_and_early_retreat) ... ok
+test_interpolation_timing (test_ik.PlannerTests.test_interpolation_timing) ... ok
+test_no_silent_clipping (test_ik.PlannerTests.test_no_silent_clipping) ... ok
+test_retiming_shares_one_budget (test_ik.PlannerTests.test_retiming_shares_one_budget) ... ok
+test_unloaded_approach_tracking (test_ik.PlannerTests.test_unloaded_approach_tracking) ... ok
+test_unreachable_and_nonfinite_targets (test_ik.PlannerTests.test_unreachable_and_nonfinite_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.737s
+
+OK
+test_air_rim_partial_and_tilted_seating (test_metrics.JudgeTests.test_air_rim_partial_and_tilted_seating) ... ok
+test_drop_into_socket_cannot_pass (test_metrics.JudgeTests.test_drop_into_socket_cannot_pass) ... ok
+test_grip_force_and_gap_must_pass_together_for_last_100_ms (test_metrics.JudgeTests.test_grip_force_and_gap_must_pass_together_for_last_100_ms) ... ok
+test_hold_is_consecutive_and_uses_peg_height (test_metrics.JudgeTests.test_hold_is_consecutive_and_uses_peg_height) ... ok
+test_real_support_requires_handle_normal_on_socket_top (test_metrics.JudgeTests.test_real_support_requires_handle_normal_on_socket_top) ... ok
+test_stability_resets_and_requires_last_100_ms_of_support (test_metrics.JudgeTests.test_stability_resets_and_requires_last_100_ms_of_support) ... ok
+test_still_in_hand_and_insufficient_retreat (test_metrics.JudgeTests.test_still_in_hand_and_insufficient_retreat) ... ok
+test_tick_time_teleportation_and_external_forces (test_metrics.JudgeTests.test_tick_time_teleportation_and_external_forces) ... ok
+test_transport_contact_loss_and_slip (test_metrics.JudgeTests.test_transport_contact_loss_and_slip) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.492s
+
+OK
+test_complete_motion_and_early_release (test_cp2.AssemblyTests.test_complete_motion_and_early_release) ... ok
+test_failed_attempts_remain_in_denominator (test_cp2.AssemblyTests.test_failed_attempts_remain_in_denominator) ... ok
+test_no_grasp_is_not_a_success (test_cp2.AssemblyTests.test_no_grasp_is_not_a_success) ... ok
+test_saved_actions_reproduce_live_states (test_cp2.AssemblyTests.test_saved_actions_reproduce_live_states) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.234s
+
+OK
+test_bad_source_is_rejected_before_conversion (test_phase2_cad.CadTests.test_bad_source_is_rejected_before_conversion) ... ok
+test_cache_and_hashes (test_phase2_cad.CadTests.test_cache_and_hashes) ... ok
+test_mujoco_units_orientation_and_closed_shells (test_phase2_cad.CadTests.test_mujoco_units_orientation_and_closed_shells) ... ok
+test_panel_to_y_frame_alignment (test_phase2_cad.CadTests.test_panel_to_y_frame_alignment) ... ok
+test_pin_flange_and_clamp_datum (test_phase2_cad.CadTests.test_pin_flange_and_clamp_datum) ... ok
+test_wrong_scale_and_axis_fail (test_phase2_cad.CadTests.test_wrong_scale_and_axis_fail) ... ok
+test_fresh_tree_and_independent_assets (test_phase2_cp1.Bench.test_fresh_tree_and_independent_assets) ... ok
+test_missing_unit_wrong_hash_and_wrong_scale (test_phase2_cp1.Bench.test_missing_unit_wrong_hash_and_wrong_scale) ... ok
+test_reference_home_and_fk (test_phase2_cp1.Bench.test_reference_home_and_fk) ... ok
+test_right_pad_obstacle_and_empty_control (test_phase2_cp1.Bench.test_right_pad_obstacle_and_empty_control) ... ok
+test_triangle_projection_clips_to_pad_band (test_phase2_cp1.Bench.test_triangle_projection_clips_to_pad_band) ... ok
+test_all_candidates_and_reference (test_phase2_cp1.LoadedCAD.test_all_candidates_and_reference) ... ok
+test_enter_offset_and_rotation_controls (test_phase2_cp1.LoadedCAD.test_enter_offset_and_rotation_controls) ... ok
+test_equal_screen_scale (test_phase2_cp1.LoadedCAD.test_equal_screen_scale) ... ok
+test_repeatable_after_other_assets (test_phase2_cp1.LoadedCAD.test_repeatable_after_other_assets) ... ok
+test_actually_seated_and_strict_alignment_are_separate (test_phase2_cp2.Feasibility.test_actually_seated_and_strict_alignment_are_separate) ... ok
+test_batch_and_frame_registration (test_phase2_cp2.Feasibility.test_batch_and_frame_registration) ... ok
+test_command_limits_on_wider_xy_grid (test_phase2_cp2.Feasibility.test_command_limits_on_wider_xy_grid) ... ok
+test_early_collision_not_skipped (test_phase2_cp2.Feasibility.test_early_collision_not_skipped) ... ok
+test_injected_force_and_jump_rejected (test_phase2_cp2.Feasibility.test_injected_force_and_jump_rejected) ... ok
+test_open_hand_is_not_a_grasp (test_phase2_cp2.Feasibility.test_open_hand_is_not_a_grasp) ... ok
+test_pin_transport_and_contact_gates (test_phase2_cp2.Feasibility.test_pin_transport_and_contact_gates) ... ok
+test_pose_uses_every_hole_and_bore (test_phase2_cp2.Feasibility.test_pose_uses_every_hole_and_bore) ... ok
+test_unassisted_solar_rollout (test_phase2_cp2.Feasibility.test_unassisted_solar_rollout) ... ok
+test_wrong_support_or_duration_fails (test_phase2_cp2.Feasibility.test_wrong_support_or_duration_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 16.870s
+
+OK

@@ -1,0 +1,2914 @@
+{
+  "mujoco": "3.3.0",
+  "optimizer_steps": 0,
+  "controls": {
+    "episodes": 100,
+    "rows": 27200,
+    "peak_rad_s": 0.45061975717544556,
+    "peak_rad_s2": 0.8548259735107422,
+    "max_delta_closure": 0.07071374356746674,
+    "blocks": 6800,
+    "false_stop_violations": 4300,
+    "episodes_with_false_stop": 100,
+    "continuous_velocity_violations": 0,
+    "closure_range": [
+      0.0,
+      0.5199999809265137
+    ],
+    "max_arm_delta_from_home_rad": {
+      "1": 0.0007535762852057815,
+      "4": 0.003808307461440563,
+      "20": 0.19238941371440887
+    }
+  },
+  "train10": [
+    {
+      "requested_xz_mm": [
+        0.0,
+        0.0
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        0.0,
+        0.05
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        0.0,
+        0.1
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        0.0,
+        0.25
+      ],
+      "successes": 0,
+      "reached_23mm": 0,
+      "failures": {
+        "slip": 10
+      }
+    },
+    {
+      "requested_xz_mm": [
+        0.0,
+        -0.25
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        0.0,
+        -0.5
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        -3.5,
+        0.0
+      ],
+      "successes": 0,
+      "reached_23mm": 0,
+      "failures": {
+        "slip": 10
+      }
+    },
+    {
+      "requested_xz_mm": [
+        -2.0,
+        0.0
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        2.0,
+        0.0
+      ],
+      "successes": 10,
+      "reached_23mm": 10,
+      "failures": {}
+    },
+    {
+      "requested_xz_mm": [
+        3.5,
+        0.0
+      ],
+      "successes": 0,
+      "reached_23mm": 0,
+      "failures": {
+        "slip": 10
+      }
+    }
+  ],
+  "trials": {
+    "train_00_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.064352034823163,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.014361288270983,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.9643697307941,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11757,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.81439019719412,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.31429359109257,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.564214821972282,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.506145161042156,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11366
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06479766087446,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06604806833552,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_04_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06436693645929,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.0143675336809,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.964367320055544,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11352,
+          "depth23": 11757,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.814361817868377,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.3143517754189,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.564316290446666,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.50585483034688,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11367
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.064645559021532,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06622986483664,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5740,
+          "hold": 6739
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_06_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06105136804034,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.01105874867153,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.961065318527048,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11758,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.811080166424727,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.311002285381093,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11342,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.560932882035146,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.50318815352516,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11366
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.061459870262276,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06278446208851,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_07_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.066919904397427,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.0169258290661,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11748,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.96693094424283,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11757,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.816941425736136,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.31687810042753,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.566815973819057,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.513551141426433,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11365
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.067299166389162,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.068682272266273,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11741,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11093,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_12_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.063316424653326,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.013321369089255,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.963325502662112,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11757,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.813333043629285,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.313279527127754,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.56322230262269,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.507437474419092,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11367
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06367767984526,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.065096846675452,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_13_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.063307333619626,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.013311899648365,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.963315654800898,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11757,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.813322057053956,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.313272326036678,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.563216995543627,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.50606088446546,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11367
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.0636605851862,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.065095676419947,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_16_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.059278113026675,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11743,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.00928741446733,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.959295905001095,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11759,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.809316513987753,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.309219429728582,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11342,
+          "depth23": 11712,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.559140421805914,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.50207881074656,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11366
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.059727055966423,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11743,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06097081167018,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_18_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.062002331543447,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.01200710597713,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.962011070569904,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11758,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.81201810110955,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.31196627936071,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.561909904064223,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.50501300272782,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11367
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.062360849642168,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.063785395804782,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_20_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.05783308581424,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11743,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.007843265162364,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.9578526335719,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11759,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.807875876854677,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.307770013956183,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11342,
+          "depth23": 11712,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.55768661604783,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.5006192128117,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11366
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.05830184090979,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11743,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.05950598667209,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11743,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4757,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    },
+    "train_24_00": {
+      "x+0_z+0": {
+        "requested_xz_mm": [
+          0.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.064015795149455,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11349,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.05": {
+        "requested_xz_mm": [
+          0.0,
+          0.05
+        ],
+        "realized_xyz_mm": [
+          -2.047689129369701e-06,
+          -3.4414110450242674e-07,
+          0.05000040515323878
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.014017893704864,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11351,
+          "depth23": 11749,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.1": {
+        "requested_xz_mm": [
+          0.0,
+          0.1
+        ],
+        "realized_xyz_mm": [
+          -8.19084156056249e-06,
+          -1.3765790451980564e-06,
+          0.10000162037920868
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.964019180242087,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11352,
+          "depth23": 11757,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z+0.25": {
+        "requested_xz_mm": [
+          0.0,
+          0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1194339323323845e-05,
+          -8.603879247948143e-06,
+          0.25001012297787284
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.8140181803735,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11357
+        },
+        "stop_ms": 11891,
+        "success": false,
+        "failure": "slip"
+      },
+      "x+0_z-0.25": {
+        "requested_xz_mm": [
+          0.0,
+          -0.25
+        ],
+        "realized_xyz_mm": [
+          -5.1189063876577734e-05,
+          -8.603012274788213e-06,
+          -0.24998986237836918
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.313993131194856,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11341,
+          "depth23": 11711,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+0_z-0.5": {
+        "requested_xz_mm": [
+          0.0,
+          -0.5
+        ],
+        "realized_xyz_mm": [
+          -0.00020474569661921294,
+          -3.4410313681787486e-05,
+          -0.49995942022842965
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.563950141891375,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11334,
+          "depth23": 11687,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x-3.5_z+0": {
+        "requested_xz_mm": [
+          -3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -3.5040375454634676,
+          -0.003954858670301986,
+          -0.0032822904275642273
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 22.505171432360434,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11366
+        },
+        "stop_ms": 11900,
+        "success": false,
+        "failure": "slip"
+      },
+      "x-2_z+0": {
+        "requested_xz_mm": [
+          -2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          -2.001320014361041,
+          -0.0012910620023065533,
+          -0.0010714904862263452
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.064324436252928,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11348,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12738,
+          "seated": 13237
+        },
+        "stop_ms": 13237,
+        "success": true,
+        "failure": null
+      },
+      "x+2_z+0": {
+        "requested_xz_mm": [
+          2.0,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          1.998675636785907,
+          -0.0012902012935245288,
+          -0.0010707454326519539
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": 23.06584874322102,
+        "depth23": true,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740,
+          "insert": 11350,
+          "depth23": 11742,
+          "release": 12023,
+          "retreat": 12737,
+          "seated": 13236
+        },
+        "stop_ms": 13236,
+        "success": true,
+        "failure": null
+      },
+      "x+3.5_z+0": {
+        "requested_xz_mm": [
+          3.5,
+          0.0
+        ],
+        "realized_xyz_mm": [
+          3.4959391474223,
+          -0.0039502458141771335,
+          -0.0032782974097034234
+        ],
+        "planned_open_ms": 11750,
+        "depth_at_planned_open_mm": null,
+        "depth23": false,
+        "events_ms": {
+          "settled": 300,
+          "grasp": 4304,
+          "liftoff": 4758,
+          "lift": 5741,
+          "hold": 6740
+        },
+        "stop_ms": 11094,
+        "success": false,
+        "failure": "slip"
+      }
+    }
+  }
+}

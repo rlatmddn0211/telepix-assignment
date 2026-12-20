@@ -1,0 +1,450 @@
+{"attempt_id": "dev_00_00_01", "placement_id": "dev_00_00", "event": "reserved", "utc": "2026-12-18T01:36:13.489305+00:00"}
+{"attempt_id": "dev_01_00_01", "placement_id": "dev_01_00", "event": "reserved", "utc": "2026-12-18T01:36:13.515493+00:00"}
+{"attempt_id": "dev_02_00_01", "placement_id": "dev_02_00", "event": "reserved", "utc": "2026-12-18T01:36:13.636701+00:00"}
+{"attempt_id": "dev_03_00_01", "placement_id": "dev_03_00", "event": "reserved", "utc": "2026-12-18T01:36:13.638998+00:00"}
+{"attempt_id": "dev_04_00_01", "placement_id": "dev_04_00", "event": "reserved", "utc": "2026-12-18T01:36:13.692745+00:00"}
+{"attempt_id": "dev_05_00_01", "placement_id": "dev_05_00", "event": "reserved", "utc": "2026-12-18T01:36:13.720062+00:00"}
+{"attempt_id": "dev_06_00_01", "placement_id": "dev_06_00", "event": "reserved", "utc": "2026-12-18T01:36:13.724294+00:00"}
+{"attempt_id": "dev_07_00_01", "placement_id": "dev_07_00", "event": "reserved", "utc": "2026-12-18T01:36:13.740652+00:00"}
+{"attempt_id": "dev_08_00_01", "placement_id": "dev_08_00", "event": "reserved", "utc": "2026-12-18T01:36:13.748195+00:00"}
+{"attempt_id": "dev_09_00_01", "placement_id": "dev_09_00", "event": "reserved", "utc": "2026-12-18T01:36:13.752947+00:00"}
+{"attempt_id": "dev_01_00_01", "placement_id": "dev_01_00", "event": "physics", "utc": "2026-12-18T01:36:15.775012+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_00_00_01", "placement_id": "dev_00_00", "event": "physics", "utc": "2026-12-18T01:36:15.802172+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_03_00_01", "placement_id": "dev_03_00", "event": "physics", "utc": "2026-12-18T01:36:15.919975+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_02_00_01", "placement_id": "dev_02_00", "event": "physics", "utc": "2026-12-18T01:36:15.932881+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_04_00_01", "placement_id": "dev_04_00", "event": "physics", "utc": "2026-12-18T01:36:16.008549+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_07_00_01", "placement_id": "dev_07_00", "event": "physics", "utc": "2026-12-18T01:36:16.047028+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_06_00_01", "placement_id": "dev_06_00", "event": "physics", "utc": "2026-12-18T01:36:16.097634+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_05_00_01", "placement_id": "dev_05_00", "event": "physics", "utc": "2026-12-18T01:36:16.108483+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_09_00_01", "placement_id": "dev_09_00", "event": "physics", "utc": "2026-12-18T01:36:16.221267+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_08_00_01", "placement_id": "dev_08_00", "event": "physics", "utc": "2026-12-18T01:36:19.230548+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_03_00_01", "placement_id": "dev_03_00", "event": "complete", "utc": "2026-12-18T01:36:20.211948+00:00", "success": true, "seconds": 6.573016668669879, "audit": "08462bdb829d47351636ea080a3c6f1bd1901d3e37e263b6b12b6ac3bb1b1b03"}
+{"attempt_id": "dev_10_00_01", "placement_id": "dev_10_00", "event": "reserved", "utc": "2026-12-18T01:36:20.212517+00:00"}
+{"attempt_id": "dev_00_00_01", "placement_id": "dev_00_00", "event": "complete", "utc": "2026-12-18T01:36:20.246094+00:00", "success": true, "seconds": 6.756789940409362, "audit": "2ce4cc4329b95c5c954bdc6777b1f839166f0eea3af23460412f5ac5e9cdf22e"}
+{"attempt_id": "dev_11_00_01", "placement_id": "dev_11_00", "event": "reserved", "utc": "2026-12-18T01:36:20.246608+00:00"}
+{"attempt_id": "dev_02_00_01", "placement_id": "dev_02_00", "event": "complete", "utc": "2026-12-18T01:36:20.271527+00:00", "success": true, "seconds": 6.634860390797257, "audit": "f0000813b4694198ad63319c273d22944a6c4edc8d9978f4407a1490f6317caa"}
+{"attempt_id": "dev_12_00_01", "placement_id": "dev_12_00", "event": "reserved", "utc": "2026-12-18T01:36:20.272076+00:00"}
+{"attempt_id": "dev_01_00_01", "placement_id": "dev_01_00", "event": "complete", "utc": "2026-12-18T01:36:20.280388+00:00", "success": true, "seconds": 6.764904738403857, "audit": "576b0f50d9daa68ee62433b14336fddefd86ce17a08a533cf30ff9ab59697af6"}
+{"attempt_id": "dev_13_00_01", "placement_id": "dev_13_00", "event": "reserved", "utc": "2026-12-18T01:36:20.280967+00:00"}
+{"attempt_id": "dev_07_00_01", "placement_id": "dev_07_00", "event": "complete", "utc": "2026-12-18T01:36:20.334526+00:00", "success": true, "seconds": 6.593914336524904, "audit": "c4d248396fffae52d8235e0ed82e6ae68b5bf86e107eab49943f0df0b1f8bb6d"}
+{"attempt_id": "dev_14_00_01", "placement_id": "dev_14_00", "event": "reserved", "utc": "2026-12-18T01:36:20.335101+00:00"}
+{"attempt_id": "dev_05_00_01", "placement_id": "dev_05_00", "event": "complete", "utc": "2026-12-18T01:36:20.363815+00:00", "success": true, "seconds": 6.6437525022774935, "audit": "5b518bf8777b14c93e30fb6b6e129f7f0ea918629fb775d8996763fc5b086983"}
+{"attempt_id": "dev_15_00_01", "placement_id": "dev_15_00", "event": "reserved", "utc": "2026-12-18T01:36:20.364230+00:00"}
+{"attempt_id": "dev_04_00_01", "placement_id": "dev_04_00", "event": "complete", "utc": "2026-12-18T01:36:20.369593+00:00", "success": true, "seconds": 6.676838445477188, "audit": "d5c9c614b5e71a8f353520a7ae59668ba72a6b853a3ecef2e25921cf7ca5593e"}
+{"attempt_id": "dev_16_00_01", "placement_id": "dev_16_00", "event": "reserved", "utc": "2026-12-18T01:36:20.370208+00:00"}
+{"attempt_id": "dev_06_00_01", "placement_id": "dev_06_00", "event": "complete", "utc": "2026-12-18T01:36:20.424652+00:00", "success": true, "seconds": 6.700378343462944, "audit": "93d795a5c0fad6adde7c1c62044edb6c1d1e5cb39e35db9461d9a9ed966d3603"}
+{"attempt_id": "dev_17_00_01", "placement_id": "dev_17_00", "event": "reserved", "utc": "2026-12-18T01:36:20.425245+00:00"}
+{"attempt_id": "dev_09_00_01", "placement_id": "dev_09_00", "event": "complete", "utc": "2026-12-18T01:36:20.488810+00:00", "success": true, "seconds": 6.735919171012938, "audit": "e3f31c1fbb6e5903c85794429b09800a6f5f7b32441c95637c254e6d2ce774a7"}
+{"attempt_id": "dev_18_00_01", "placement_id": "dev_18_00", "event": "reserved", "utc": "2026-12-18T01:36:20.489218+00:00"}
+{"attempt_id": "dev_12_00_01", "placement_id": "dev_12_00", "event": "physics", "utc": "2026-12-18T01:36:22.516101+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_10_00_01", "placement_id": "dev_10_00", "event": "physics", "utc": "2026-12-18T01:36:22.524508+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_11_00_01", "placement_id": "dev_11_00", "event": "physics", "utc": "2026-12-18T01:36:22.554144+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_13_00_01", "placement_id": "dev_13_00", "event": "physics", "utc": "2026-12-18T01:36:22.584064+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_14_00_01", "placement_id": "dev_14_00", "event": "physics", "utc": "2026-12-18T01:36:22.620573+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_15_00_01", "placement_id": "dev_15_00", "event": "physics", "utc": "2026-12-18T01:36:22.639236+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_18_00_01", "placement_id": "dev_18_00", "event": "physics", "utc": "2026-12-18T01:36:22.792493+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_17_00_01", "placement_id": "dev_17_00", "event": "physics", "utc": "2026-12-18T01:36:23.559158+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_08_00_01", "placement_id": "dev_08_00", "event": "complete", "utc": "2026-12-18T01:36:23.590340+00:00", "success": true, "seconds": 9.842155927792192, "audit": "f1a4ea11ae2560dc9e8074bbe22c9dc454e1c4968a15ba73c01e0dede96b114c"}
+{"attempt_id": "dev_19_00_01", "placement_id": "dev_19_00", "event": "reserved", "utc": "2026-12-18T01:36:23.590962+00:00"}
+{"attempt_id": "dev_16_00_01", "placement_id": "dev_16_00", "event": "physics", "utc": "2026-12-18T01:36:24.445792+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_11_00_01", "placement_id": "dev_11_00", "event": "complete", "utc": "2026-12-18T01:36:26.922515+00:00", "success": true, "seconds": 6.6759325712919235, "audit": "5f8209c795cb1567f0b9a1290fe4db5d8ed1b249f1caee4bb57cbcc65ef0e2fb"}
+{"attempt_id": "dev_20_00_01", "placement_id": "dev_20_00", "event": "reserved", "utc": "2026-12-18T01:36:26.923057+00:00"}
+{"attempt_id": "dev_12_00_01", "placement_id": "dev_12_00", "event": "complete", "utc": "2026-12-18T01:36:26.997362+00:00", "success": true, "seconds": 6.725305535830557, "audit": "997f1fbd37d015a925ab827d9d22c8a35d1336ca69d6054c38739fb110972679"}
+{"attempt_id": "dev_21_00_01", "placement_id": "dev_21_00", "event": "reserved", "utc": "2026-12-18T01:36:26.997794+00:00"}
+{"attempt_id": "dev_10_00_01", "placement_id": "dev_10_00", "event": "complete", "utc": "2026-12-18T01:36:27.057083+00:00", "success": true, "seconds": 6.8445698050782084, "audit": "2876bab3d2d609cc1356588c57157efb48358909ea390861708ad725bf50240e"}
+{"attempt_id": "dev_22_00_01", "placement_id": "dev_22_00", "event": "reserved", "utc": "2026-12-18T01:36:27.057616+00:00"}
+{"attempt_id": "dev_14_00_01", "placement_id": "dev_14_00", "event": "complete", "utc": "2026-12-18T01:36:27.069313+00:00", "success": true, "seconds": 6.734242113307118, "audit": "953537dce009860019233a32c748bfddfc64b9f91a85afd9670744416566ab5c"}
+{"attempt_id": "dev_23_00_01", "placement_id": "dev_23_00", "event": "reserved", "utc": "2026-12-18T01:36:27.069709+00:00"}
+{"attempt_id": "dev_18_00_01", "placement_id": "dev_18_00", "event": "complete", "utc": "2026-12-18T01:36:27.075209+00:00", "success": true, "seconds": 6.586007380858064, "audit": "23e582e89ab2d8f8e9d6064446eb1788964a66d378e702d2f99f9941d607ac51"}
+{"attempt_id": "dev_24_00_01", "placement_id": "dev_24_00", "event": "reserved", "utc": "2026-12-18T01:36:27.075710+00:00"}
+{"attempt_id": "dev_15_00_01", "placement_id": "dev_15_00", "event": "complete", "utc": "2026-12-18T01:36:27.080971+00:00", "success": true, "seconds": 6.716729794628918, "audit": "4f80d4f757bb975d02e6f51c46ad396e96b8dadae34e96989371945fed7f848c"}
+{"attempt_id": "dev_00_01_01", "placement_id": "dev_00_01", "event": "reserved", "utc": "2026-12-18T01:36:27.081519+00:00"}
+{"attempt_id": "dev_13_00_01", "placement_id": "dev_13_00", "event": "complete", "utc": "2026-12-18T01:36:27.088807+00:00", "success": true, "seconds": 6.807850094512105, "audit": "f62cb89bc0ecaa2f8f30faf3ae8dad2452b01022daa443f5c2ef1df9af201ee5"}
+{"attempt_id": "dev_01_01_01", "placement_id": "dev_01_01", "event": "reserved", "utc": "2026-12-18T01:36:27.089354+00:00"}
+{"attempt_id": "dev_19_00_01", "placement_id": "dev_19_00", "event": "physics", "utc": "2026-12-18T01:36:27.687258+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_17_00_01", "placement_id": "dev_17_00", "event": "complete", "utc": "2026-12-18T01:36:27.739315+00:00", "success": true, "seconds": 7.314121506176889, "audit": "12b4d0e182720df17ae4d99ab2dfd3f38a3ccc78be2a5ad9e49c2b84254a3446"}
+{"attempt_id": "dev_02_01_01", "placement_id": "dev_02_01", "event": "reserved", "utc": "2026-12-18T01:36:27.739718+00:00"}
+{"attempt_id": "dev_16_00_01", "placement_id": "dev_16_00", "event": "complete", "utc": "2026-12-18T01:36:28.599643+00:00", "success": true, "seconds": 8.229485794901848, "audit": "8ef75b75980bd85d93abe464030bc1bd21bcc9c14d5360a2208a87d0446d7eca"}
+{"attempt_id": "dev_03_01_01", "placement_id": "dev_03_01", "event": "reserved", "utc": "2026-12-18T01:36:28.600008+00:00"}
+{"attempt_id": "dev_20_00_01", "placement_id": "dev_20_00", "event": "physics", "utc": "2026-12-18T01:36:29.165134+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_21_00_01", "placement_id": "dev_21_00", "event": "physics", "utc": "2026-12-18T01:36:29.239940+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_22_00_01", "placement_id": "dev_22_00", "event": "physics", "utc": "2026-12-18T01:36:29.287108+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_23_00_01", "placement_id": "dev_23_00", "event": "physics", "utc": "2026-12-18T01:36:29.314767+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_24_00_01", "placement_id": "dev_24_00", "event": "physics", "utc": "2026-12-18T01:36:29.394982+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_01_01_01", "placement_id": "dev_01_01", "event": "physics", "utc": "2026-12-18T01:36:29.624880+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_02_01_01", "placement_id": "dev_02_01", "event": "physics", "utc": "2026-12-18T01:36:30.014744+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_00_01_01", "placement_id": "dev_00_01", "event": "physics", "utc": "2026-12-18T01:36:30.154301+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_03_01_01", "placement_id": "dev_03_01", "event": "physics", "utc": "2026-12-18T01:36:30.842310+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_19_00_01", "placement_id": "dev_19_00", "event": "complete", "utc": "2026-12-18T01:36:32.056921+00:00", "success": true, "seconds": 8.465957556851208, "audit": "e03ef5abd07d0548ff29df7f16e1b324f0b8bf9f2f9d6dbed9f381d6aaa87327"}
+{"attempt_id": "dev_04_01_01", "placement_id": "dev_04_01", "event": "reserved", "utc": "2026-12-18T01:36:32.057556+00:00"}
+{"attempt_id": "dev_20_00_01", "placement_id": "dev_20_00", "event": "complete", "utc": "2026-12-18T01:36:33.301899+00:00", "success": true, "seconds": 6.3788700783625245, "audit": "190c47ce9a3ad098319d9d58eee5dc1032c14a769926c8bda2b80a8c08f5a60a"}
+{"attempt_id": "dev_05_01_01", "placement_id": "dev_05_01", "event": "reserved", "utc": "2026-12-18T01:36:33.302412+00:00"}
+{"attempt_id": "dev_23_00_01", "placement_id": "dev_23_00", "event": "complete", "utc": "2026-12-18T01:36:33.541025+00:00", "success": true, "seconds": 6.471344669349492, "audit": "cd0dc7c320493765197c8c2c4e8ba9ddc7f10be9b98af60cea608a8d969a6e3c"}
+{"attempt_id": "dev_06_01_01", "placement_id": "dev_06_01", "event": "reserved", "utc": "2026-12-18T01:36:33.541399+00:00"}
+{"attempt_id": "dev_21_00_01", "placement_id": "dev_21_00", "event": "complete", "utc": "2026-12-18T01:36:33.570822+00:00", "success": true, "seconds": 6.573020444251597, "audit": "3ca36a7f7352d0b3e2d488a294de9b352eb2f14bb65e7e37c51b4783a34eaf24"}
+{"attempt_id": "dev_07_01_01", "placement_id": "dev_07_01", "event": "reserved", "utc": "2026-12-18T01:36:33.571366+00:00"}
+{"attempt_id": "dev_22_00_01", "placement_id": "dev_22_00", "event": "complete", "utc": "2026-12-18T01:36:33.578132+00:00", "success": true, "seconds": 6.520526194013655, "audit": "c6be476fff3bf8307766ec3154271470f0dfc56bfd91bbc2b11439bc7e1f377b"}
+{"attempt_id": "dev_08_01_01", "placement_id": "dev_08_01", "event": "reserved", "utc": "2026-12-18T01:36:33.578630+00:00"}
+{"attempt_id": "dev_24_00_01", "placement_id": "dev_24_00", "event": "complete", "utc": "2026-12-18T01:36:33.631293+00:00", "success": true, "seconds": 6.555572317913175, "audit": "03579422dfc57d17f13a35061952ad8f2bd4b9f94bcf6d56e7edd1cd2cf80572"}
+{"attempt_id": "dev_09_01_01", "placement_id": "dev_09_01", "event": "reserved", "utc": "2026-12-18T01:36:33.631838+00:00"}
+{"attempt_id": "dev_01_01_01", "placement_id": "dev_01_01", "event": "complete", "utc": "2026-12-18T01:36:33.793261+00:00", "success": true, "seconds": 6.70395074877888, "audit": "8e07dbee661009ead92936dc042e5002564b625014f53a2dfa1a97d301e44cbc"}
+{"attempt_id": "dev_10_01_01", "placement_id": "dev_10_01", "event": "reserved", "utc": "2026-12-18T01:36:33.793654+00:00"}
+{"attempt_id": "dev_02_01_01", "placement_id": "dev_02_01", "event": "complete", "utc": "2026-12-18T01:36:34.172579+00:00", "success": true, "seconds": 6.432858703657985, "audit": "efb658e5310b99399b58496aa949f0b9e4d3d33656929b2e90f31b2b40a18411"}
+{"attempt_id": "dev_11_01_01", "placement_id": "dev_11_01", "event": "reserved", "utc": "2026-12-18T01:36:34.173081+00:00"}
+{"attempt_id": "dev_00_01_01", "placement_id": "dev_00_01", "event": "complete", "utc": "2026-12-18T01:36:34.336300+00:00", "success": true, "seconds": 7.254821168258786, "audit": "1c0ed6b6dc6a067194d90b91cac3a6b7305ce842caf544b33a505c681ccca58d"}
+{"attempt_id": "dev_12_01_01", "placement_id": "dev_12_01", "event": "reserved", "utc": "2026-12-18T01:36:34.336710+00:00"}
+{"attempt_id": "dev_04_01_01", "placement_id": "dev_04_01", "event": "physics", "utc": "2026-12-18T01:36:34.933197+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_03_01_01", "placement_id": "dev_03_01", "event": "complete", "utc": "2026-12-18T01:36:34.938024+00:00", "success": true, "seconds": 6.33802749030292, "audit": "193fbcc3520bcd75a71b0f06cf5fdbe07a2c2b2a8d4b62b3a22630c5f5773570"}
+{"attempt_id": "dev_13_01_01", "placement_id": "dev_13_01", "event": "reserved", "utc": "2026-12-18T01:36:34.938396+00:00"}
+{"attempt_id": "dev_05_01_01", "placement_id": "dev_05_01", "event": "physics", "utc": "2026-12-18T01:36:35.622367+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_06_01_01", "placement_id": "dev_06_01", "event": "physics", "utc": "2026-12-18T01:36:35.862854+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_09_01_01", "placement_id": "dev_09_01", "event": "physics", "utc": "2026-12-18T01:36:35.967881+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_10_01_01", "placement_id": "dev_10_01", "event": "physics", "utc": "2026-12-18T01:36:36.098737+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_08_01_01", "placement_id": "dev_08_01", "event": "physics", "utc": "2026-12-18T01:36:36.102006+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_11_01_01", "placement_id": "dev_11_01", "event": "physics", "utc": "2026-12-18T01:36:36.473130+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_07_01_01", "placement_id": "dev_07_01", "event": "physics", "utc": "2026-12-18T01:36:36.567533+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_12_01_01", "placement_id": "dev_12_01", "event": "physics", "utc": "2026-12-18T01:36:36.597519+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_13_01_01", "placement_id": "dev_13_01", "event": "physics", "utc": "2026-12-18T01:36:37.246522+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_04_01_01", "placement_id": "dev_04_01", "event": "complete", "utc": "2026-12-18T01:36:39.281973+00:00", "success": true, "seconds": 7.224444145336747, "audit": "b7982760534cfbf3c0d8bfec766ea646f21f2fdd8feebd5e27d42775c2032349"}
+{"attempt_id": "dev_14_01_01", "placement_id": "dev_14_01", "event": "reserved", "utc": "2026-12-18T01:36:39.282496+00:00"}
+{"attempt_id": "dev_05_01_01", "placement_id": "dev_05_01", "event": "complete", "utc": "2026-12-18T01:36:39.728060+00:00", "success": true, "seconds": 6.425668217241764, "audit": "90547eb0cf06bfeae1441c670ca0b761ac53e833f7483e8eec1aada4296bd34c"}
+{"attempt_id": "dev_15_01_01", "placement_id": "dev_15_01", "event": "reserved", "utc": "2026-12-18T01:36:39.728456+00:00"}
+{"attempt_id": "dev_06_01_01", "placement_id": "dev_06_01", "event": "complete", "utc": "2026-12-18T01:36:40.167122+00:00", "success": true, "seconds": 6.625727444887161, "audit": "6bf27c1663c3c2fb1d5a188cd82d02da5a85c9c51016c9611356edabbadad541"}
+{"attempt_id": "dev_16_01_01", "placement_id": "dev_16_01", "event": "reserved", "utc": "2026-12-18T01:36:40.167593+00:00"}
+{"attempt_id": "dev_09_01_01", "placement_id": "dev_09_01", "event": "complete", "utc": "2026-12-18T01:36:40.194861+00:00", "success": true, "seconds": 6.5630471277982, "audit": "21e6495290f8bc926468fd1c53c40c5fc70116ea0b3e5d710a9d576ab2c17fac"}
+{"attempt_id": "dev_17_01_01", "placement_id": "dev_17_01", "event": "reserved", "utc": "2026-12-18T01:36:40.195230+00:00"}
+{"attempt_id": "dev_08_01_01", "placement_id": "dev_08_01", "event": "complete", "utc": "2026-12-18T01:36:40.250217+00:00", "success": true, "seconds": 6.6716374438256025, "audit": "e8873d7fcfca5dd9735b2d793b4a37924b99ea49e08ec6a0acdea93ada9ead9d"}
+{"attempt_id": "dev_18_01_01", "placement_id": "dev_18_01", "event": "reserved", "utc": "2026-12-18T01:36:40.250606+00:00"}
+{"attempt_id": "dev_10_01_01", "placement_id": "dev_10_01", "event": "complete", "utc": "2026-12-18T01:36:40.324001+00:00", "success": true, "seconds": 6.530314177274704, "audit": "7d9834f5b16e7e75f59cedab02e0bbacda9894db14948cf99312d8af375b6c87"}
+{"attempt_id": "dev_19_01_01", "placement_id": "dev_19_01", "event": "reserved", "utc": "2026-12-18T01:36:40.324627+00:00"}
+{"attempt_id": "dev_11_01_01", "placement_id": "dev_11_01", "event": "complete", "utc": "2026-12-18T01:36:40.710287+00:00", "success": true, "seconds": 6.537229999899864, "audit": "60ef3058caf4a0906c48b04e1571c7a0f67721d83ad35402541369934c77db6f"}
+{"attempt_id": "dev_20_01_01", "placement_id": "dev_20_01", "event": "reserved", "utc": "2026-12-18T01:36:40.710701+00:00"}
+{"attempt_id": "dev_12_01_01", "placement_id": "dev_12_01", "event": "complete", "utc": "2026-12-18T01:36:40.878737+00:00", "success": true, "seconds": 6.542039385065436, "audit": "55a58ddc197c01780b01241e6ee4bcec57f8f4f52f18347cda8d4f863d7911f8"}
+{"attempt_id": "dev_21_01_01", "placement_id": "dev_21_01", "event": "reserved", "utc": "2026-12-18T01:36:40.879134+00:00"}
+{"attempt_id": "dev_07_01_01", "placement_id": "dev_07_01", "event": "complete", "utc": "2026-12-18T01:36:40.927263+00:00", "success": true, "seconds": 7.355901776812971, "audit": "33cade53e1cb4d78ceafd423c8696c2453184e5e35bb9d5d43f93225f89c8943"}
+{"attempt_id": "dev_22_01_01", "placement_id": "dev_22_01", "event": "reserved", "utc": "2026-12-18T01:36:40.927831+00:00"}
+{"attempt_id": "dev_13_01_01", "placement_id": "dev_13_01", "event": "complete", "utc": "2026-12-18T01:36:41.438486+00:00", "success": true, "seconds": 6.500082308426499, "audit": "963bfa587d909fa7b5473afc795834b34b017f336991d4d1629601eec64dded6"}
+{"attempt_id": "dev_23_01_01", "placement_id": "dev_23_01", "event": "reserved", "utc": "2026-12-18T01:36:41.438889+00:00"}
+{"attempt_id": "dev_14_01_01", "placement_id": "dev_14_01", "event": "physics", "utc": "2026-12-18T01:36:41.581587+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_15_01_01", "placement_id": "dev_15_01", "event": "physics", "utc": "2026-12-18T01:36:42.028122+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_16_01_01", "placement_id": "dev_16_01", "event": "physics", "utc": "2026-12-18T01:36:42.438751+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_17_01_01", "placement_id": "dev_17_01", "event": "physics", "utc": "2026-12-18T01:36:42.448808+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_18_01_01", "placement_id": "dev_18_01", "event": "physics", "utc": "2026-12-18T01:36:42.523277+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_19_01_01", "placement_id": "dev_19_01", "event": "physics", "utc": "2026-12-18T01:36:42.723212+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_20_01_01", "placement_id": "dev_20_01", "event": "physics", "utc": "2026-12-18T01:36:42.973409+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_21_01_01", "placement_id": "dev_21_01", "event": "physics", "utc": "2026-12-18T01:36:43.113876+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_23_01_01", "placement_id": "dev_23_01", "event": "physics", "utc": "2026-12-18T01:36:43.679819+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_14_01_01", "placement_id": "dev_14_01", "event": "complete", "utc": "2026-12-18T01:36:45.844817+00:00", "success": true, "seconds": 6.562308398075402, "audit": "1a7b62df31f4c460a2dbb443c7f6a9b4305cbaa6885b5a9a64fca29f4e2c00e5"}
+{"attempt_id": "dev_24_01_01", "placement_id": "dev_24_01", "event": "reserved", "utc": "2026-12-18T01:36:45.845370+00:00"}
+{"attempt_id": "dev_22_01_01", "placement_id": "dev_22_01", "event": "physics", "utc": "2026-12-18T01:36:45.906786+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_15_01_01", "placement_id": "dev_15_01", "event": "complete", "utc": "2026-12-18T01:36:46.139982+00:00", "success": true, "seconds": 6.411501851864159, "audit": "7dc2e611fea4fc3bb60614e12daa8b41ff0610afbe18971e9650cc6b39836fff"}
+{"attempt_id": "dev_17_01_01", "placement_id": "dev_17_01", "event": "complete", "utc": "2026-12-18T01:36:46.637069+00:00", "success": true, "seconds": 6.441814883612096, "audit": "c0277ffe632f9b445aaa6fae74fa50e4bcc5d978d146223304431fe03204143e"}
+{"attempt_id": "dev_18_01_01", "placement_id": "dev_18_01", "event": "complete", "utc": "2026-12-18T01:36:46.637672+00:00", "success": true, "seconds": 6.387099476531148, "audit": "cf341559ec75b45511df5b48c98e6523d246bc05768fe37280f3da79962e0805"}
+{"attempt_id": "dev_16_01_01", "placement_id": "dev_16_01", "event": "complete", "utc": "2026-12-18T01:36:46.701846+00:00", "success": true, "seconds": 6.534273172728717, "audit": "9366b98a755475b38510f4d6837cbd46aea8073fabb77a35a704e77aef3531dc"}
+{"attempt_id": "dev_19_01_01", "placement_id": "dev_19_01", "event": "complete", "utc": "2026-12-18T01:36:46.831655+00:00", "success": true, "seconds": 6.507115270011127, "audit": "900e822296588ced747d81290f9f2ee15416c2237395485a55d7eaad8f002892"}
+{"attempt_id": "dev_20_01_01", "placement_id": "dev_20_01", "event": "complete", "utc": "2026-12-18T01:36:47.081004+00:00", "success": true, "seconds": 6.370323978364468, "audit": "0185ef5ebef6d133bdc6547462b55936966ccafe7fedff11c0f3f64ae13ca3cc"}
+{"attempt_id": "dev_21_01_01", "placement_id": "dev_21_01", "event": "complete", "utc": "2026-12-18T01:36:47.249366+00:00", "success": true, "seconds": 6.370238684117794, "audit": "d1dddfb9d272a0786487a163780d8a1e215a27e505734619ab5de0cbd0b8da07"}
+{"attempt_id": "dev_23_01_01", "placement_id": "dev_23_01", "event": "complete", "utc": "2026-12-18T01:36:47.812395+00:00", "success": true, "seconds": 6.373515126295388, "audit": "f35b92ea4782fd0db0d4814dfa0b9cf0a572f9931bef7ca73e38e9037b459e80"}
+{"attempt_id": "dev_24_01_01", "placement_id": "dev_24_01", "event": "physics", "utc": "2026-12-18T01:36:48.105252+00:00", "success": true, "failure": null}
+{"attempt_id": "dev_22_01_01", "placement_id": "dev_22_01", "event": "complete", "utc": "2026-12-18T01:36:50.052966+00:00", "success": true, "seconds": 9.12517303135246, "audit": "e1af619e737b91e29f229804099c6b509a7aeb9e7c106c3fc3c276367330384e"}
+{"attempt_id": "dev_24_01_01", "placement_id": "dev_24_01", "event": "complete", "utc": "2026-12-18T01:36:52.119987+00:00", "success": true, "seconds": 6.274652167223394, "audit": "53fe6fc6a178f342f445d64b1f3ed27bd7609768c52f0fd9ebb0846d10d3db77"}
+{"attempt_id": "train_00_00_01", "placement_id": "train_00_00", "event": "reserved", "utc": "2026-12-18T01:36:58.700174+00:00"}
+{"attempt_id": "train_04_00_01", "placement_id": "train_04_00", "event": "reserved", "utc": "2026-12-18T01:36:58.705129+00:00"}
+{"attempt_id": "train_06_00_01", "placement_id": "train_06_00", "event": "reserved", "utc": "2026-12-18T01:36:58.744219+00:00"}
+{"attempt_id": "train_07_00_01", "placement_id": "train_07_00", "event": "reserved", "utc": "2026-12-18T01:36:58.754621+00:00"}
+{"attempt_id": "train_12_00_01", "placement_id": "train_12_00", "event": "reserved", "utc": "2026-12-18T01:36:58.758593+00:00"}
+{"attempt_id": "train_13_00_01", "placement_id": "train_13_00", "event": "reserved", "utc": "2026-12-18T01:36:58.792007+00:00"}
+{"attempt_id": "train_16_00_01", "placement_id": "train_16_00", "event": "reserved", "utc": "2026-12-18T01:36:58.795922+00:00"}
+{"attempt_id": "train_18_00_01", "placement_id": "train_18_00", "event": "reserved", "utc": "2026-12-18T01:36:58.797545+00:00"}
+{"attempt_id": "train_20_00_01", "placement_id": "train_20_00", "event": "reserved", "utc": "2026-12-18T01:36:58.800199+00:00"}
+{"attempt_id": "train_24_00_01", "placement_id": "train_24_00", "event": "reserved", "utc": "2026-12-18T01:36:58.807236+00:00"}
+{"attempt_id": "train_04_00_01", "placement_id": "train_04_00", "event": "physics", "utc": "2026-12-18T01:37:00.967130+00:00", "success": true, "failure": null}
+{"attempt_id": "train_00_00_01", "placement_id": "train_00_00", "event": "physics", "utc": "2026-12-18T01:37:00.969600+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_00_01", "placement_id": "train_07_00", "event": "physics", "utc": "2026-12-18T01:37:00.998949+00:00", "success": true, "failure": null}
+{"attempt_id": "train_12_00_01", "placement_id": "train_12_00", "event": "physics", "utc": "2026-12-18T01:37:00.998956+00:00", "success": true, "failure": null}
+{"attempt_id": "train_06_00_01", "placement_id": "train_06_00", "event": "physics", "utc": "2026-12-18T01:37:01.023616+00:00", "success": true, "failure": null}
+{"attempt_id": "train_18_00_01", "placement_id": "train_18_00", "event": "physics", "utc": "2026-12-18T01:37:01.088329+00:00", "success": true, "failure": null}
+{"attempt_id": "train_13_00_01", "placement_id": "train_13_00", "event": "physics", "utc": "2026-12-18T01:37:01.095550+00:00", "success": true, "failure": null}
+{"attempt_id": "train_16_00_01", "placement_id": "train_16_00", "event": "physics", "utc": "2026-12-18T01:37:01.129139+00:00", "success": true, "failure": null}
+{"attempt_id": "train_24_00_01", "placement_id": "train_24_00", "event": "physics", "utc": "2026-12-18T01:37:01.129323+00:00", "success": true, "failure": null}
+{"attempt_id": "train_20_00_01", "placement_id": "train_20_00", "event": "physics", "utc": "2026-12-18T01:37:01.168638+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_00_01", "placement_id": "train_07_00", "event": "complete", "utc": "2026-12-18T01:37:05.483751+00:00", "success": true, "seconds": 6.729175316169858, "audit": "098e84eed65ffc6cde5552f15a3b598cdf58b7a755491d02359ca16913b61ea0"}
+{"attempt_id": "train_12_00_01", "placement_id": "train_12_00", "event": "complete", "utc": "2026-12-18T01:37:05.492556+00:00", "success": true, "seconds": 6.734015517868102, "audit": "8d5747715162679c8dce7c6e27391ff13cb6f5220e08ddef58f82f9afdb09781"}
+{"attempt_id": "train_00_00_01", "placement_id": "train_00_00", "event": "complete", "utc": "2026-12-18T01:37:05.540362+00:00", "success": true, "seconds": 6.840238742530346, "audit": "1a2db8b0b996d773946f325880ee55e3549b67695ead4664d66028172c146097"}
+{"attempt_id": "train_04_00_01", "placement_id": "train_04_00", "event": "complete", "utc": "2026-12-18T01:37:05.551933+00:00", "success": true, "seconds": 6.846868243068457, "audit": "7b1ab1ceb94d30ab8ef502c93fd7a403a0b4e9921263813047116f16c81e55c2"}
+{"attempt_id": "train_24_00_01", "placement_id": "train_24_00", "event": "complete", "utc": "2026-12-18T01:37:05.631692+00:00", "success": true, "seconds": 6.8245159005746245, "audit": "8dd8fbd170235aba736a88f0b528d1cfad1ed0c0dfe3558485252bdab627df1b"}
+{"attempt_id": "train_13_00_01", "placement_id": "train_13_00", "event": "complete", "utc": "2026-12-18T01:37:05.649086+00:00", "success": true, "seconds": 6.857147924602032, "audit": "a96108b67cdc87e676a06f2bc5fe0c9986642bb00e969beca207bc9dc1a2c6af"}
+{"attempt_id": "train_06_00_01", "placement_id": "train_06_00", "event": "complete", "utc": "2026-12-18T01:37:05.649747+00:00", "success": true, "seconds": 6.9055826822295785, "audit": "111262d89d5e4cbcfc45cfef45f002c93f424696c8564b0a0b561f044cd9fc2d"}
+{"attempt_id": "train_18_00_01", "placement_id": "train_18_00", "event": "complete", "utc": "2026-12-18T01:37:05.650910+00:00", "success": true, "seconds": 6.853406383655965, "audit": "91b30c8309c9136f6f982b1b769de56e65f670980bf6d05393aaa939bf897ebc"}
+{"attempt_id": "train_16_00_01", "placement_id": "train_16_00", "event": "complete", "utc": "2026-12-18T01:37:05.653923+00:00", "success": true, "seconds": 6.858052022755146, "audit": "883bcff8062d89c7999a0b90e0c0e97703f63e0f97ef4fe384504cfc6ee1939f"}
+{"attempt_id": "train_20_00_01", "placement_id": "train_20_00", "event": "complete", "utc": "2026-12-18T01:37:05.654649+00:00", "success": true, "seconds": 6.854515137150884, "audit": "2a37d8ad2208ca7aaf92888a497791299dfa78b2a8afedc62c8e60fd3a9b333a"}
+{"attempt_id": "train_01_00_01", "placement_id": "train_01_00", "event": "reserved", "utc": "2026-12-18T01:37:42.708049+00:00"}
+{"attempt_id": "train_02_00_01", "placement_id": "train_02_00", "event": "reserved", "utc": "2026-12-18T01:37:42.877892+00:00"}
+{"attempt_id": "train_03_00_01", "placement_id": "train_03_00", "event": "reserved", "utc": "2026-12-18T01:37:42.885508+00:00"}
+{"attempt_id": "train_05_00_01", "placement_id": "train_05_00", "event": "reserved", "utc": "2026-12-18T01:37:42.937609+00:00"}
+{"attempt_id": "train_08_00_01", "placement_id": "train_08_00", "event": "reserved", "utc": "2026-12-18T01:37:42.961973+00:00"}
+{"attempt_id": "train_09_00_01", "placement_id": "train_09_00", "event": "reserved", "utc": "2026-12-18T01:37:42.979791+00:00"}
+{"attempt_id": "train_10_00_01", "placement_id": "train_10_00", "event": "reserved", "utc": "2026-12-18T01:37:42.981789+00:00"}
+{"attempt_id": "train_11_00_01", "placement_id": "train_11_00", "event": "reserved", "utc": "2026-12-18T01:37:42.991851+00:00"}
+{"attempt_id": "train_14_00_01", "placement_id": "train_14_00", "event": "reserved", "utc": "2026-12-18T01:37:43.070438+00:00"}
+{"attempt_id": "train_15_00_01", "placement_id": "train_15_00", "event": "reserved", "utc": "2026-12-18T01:37:43.096370+00:00"}
+{"attempt_id": "train_01_00_01", "placement_id": "train_01_00", "event": "physics", "utc": "2026-12-18T01:37:44.970480+00:00", "success": true, "failure": null}
+{"attempt_id": "train_03_00_01", "placement_id": "train_03_00", "event": "physics", "utc": "2026-12-18T01:37:45.123846+00:00", "success": true, "failure": null}
+{"attempt_id": "train_02_00_01", "placement_id": "train_02_00", "event": "physics", "utc": "2026-12-18T01:37:45.130742+00:00", "success": true, "failure": null}
+{"attempt_id": "train_08_00_01", "placement_id": "train_08_00", "event": "physics", "utc": "2026-12-18T01:37:45.208585+00:00", "success": true, "failure": null}
+{"attempt_id": "train_05_00_01", "placement_id": "train_05_00", "event": "physics", "utc": "2026-12-18T01:37:45.253251+00:00", "success": true, "failure": null}
+{"attempt_id": "train_09_00_01", "placement_id": "train_09_00", "event": "physics", "utc": "2026-12-18T01:37:45.304621+00:00", "success": true, "failure": null}
+{"attempt_id": "train_10_00_01", "placement_id": "train_10_00", "event": "physics", "utc": "2026-12-18T01:37:45.311501+00:00", "success": true, "failure": null}
+{"attempt_id": "train_14_00_01", "placement_id": "train_14_00", "event": "physics", "utc": "2026-12-18T01:37:45.360381+00:00", "success": true, "failure": null}
+{"attempt_id": "train_11_00_01", "placement_id": "train_11_00", "event": "physics", "utc": "2026-12-18T01:37:45.384001+00:00", "success": true, "failure": null}
+{"attempt_id": "train_15_00_01", "placement_id": "train_15_00", "event": "physics", "utc": "2026-12-18T01:37:45.404131+00:00", "success": true, "failure": null}
+{"attempt_id": "train_01_00_01", "placement_id": "train_01_00", "event": "complete", "utc": "2026-12-18T01:37:49.176213+00:00", "success": true, "seconds": 6.468198332935572, "audit": "99e56d238239bcfb1da70e6ff09eea4fd240230baef004f530b5977876b5ddce"}
+{"attempt_id": "train_17_00_01", "placement_id": "train_17_00", "event": "reserved", "utc": "2026-12-18T01:37:49.236499+00:00"}
+{"attempt_id": "train_02_00_01", "placement_id": "train_02_00", "event": "complete", "utc": "2026-12-18T01:37:49.427277+00:00", "success": true, "seconds": 6.549478830769658, "audit": "28f87a1081b8866c516cb191153b60574d96093fdfc85605ee694d3fd4886b00"}
+{"attempt_id": "train_03_00_01", "placement_id": "train_03_00", "event": "complete", "utc": "2026-12-18T01:37:49.434372+00:00", "success": true, "seconds": 6.548911661840975, "audit": "9df5d324aae4f84a75fea14a44663d3299579e295afe522b590d274afcae070a"}
+{"attempt_id": "train_19_00_01", "placement_id": "train_19_00", "event": "reserved", "utc": "2026-12-18T01:37:49.434955+00:00"}
+{"attempt_id": "train_08_00_01", "placement_id": "train_08_00", "event": "complete", "utc": "2026-12-18T01:37:49.457535+00:00", "success": true, "seconds": 6.495590319857001, "audit": "a887b904f2c0bbe2eec25478216681ec45104731836012c74538593f14577fa4"}
+{"attempt_id": "train_21_00_01", "placement_id": "train_21_00", "event": "reserved", "utc": "2026-12-18T01:37:49.488549+00:00"}
+{"attempt_id": "train_22_00_01", "placement_id": "train_22_00", "event": "reserved", "utc": "2026-12-18T01:37:49.519894+00:00"}
+{"attempt_id": "train_09_00_01", "placement_id": "train_09_00", "event": "complete", "utc": "2026-12-18T01:37:49.620900+00:00", "success": true, "seconds": 6.641179780475795, "audit": "e57fd09167b520a4f0a055187e67e0211823351a78218be6029e0884aa6b156c"}
+{"attempt_id": "train_23_00_01", "placement_id": "train_23_00", "event": "reserved", "utc": "2026-12-18T01:37:49.621309+00:00"}
+{"attempt_id": "train_05_00_01", "placement_id": "train_05_00", "event": "complete", "utc": "2026-12-18T01:37:49.622076+00:00", "success": true, "seconds": 6.684526306577027, "audit": "5c357d83153cae1a860da726deb167bfc1dd6bd68cb8feae8f65b9d48f4342d2"}
+{"attempt_id": "train_14_00_01", "placement_id": "train_14_00", "event": "complete", "utc": "2026-12-18T01:37:49.634483+00:00", "success": true, "seconds": 6.564095531590283, "audit": "6e2bf79b611d7e1871e74d8b1efc297cba69260ebdfcb5d42e2416ad2232a822"}
+{"attempt_id": "train_10_00_01", "placement_id": "train_10_00", "event": "complete", "utc": "2026-12-18T01:37:49.709438+00:00", "success": true, "seconds": 6.727679806761444, "audit": "1f17007d8159abb14844e47e5bafad7129cb2400c03181b897da879d019ab215"}
+{"attempt_id": "train_11_00_01", "placement_id": "train_11_00", "event": "complete", "utc": "2026-12-18T01:37:49.741166+00:00", "success": true, "seconds": 6.749376277439296, "audit": "8d02ec897c0a237e3907cd3ed66e577f3960b7b60d03c40165cec5c8f24fbc98"}
+{"attempt_id": "train_15_00_01", "placement_id": "train_15_00", "event": "complete", "utc": "2026-12-18T01:37:49.744538+00:00", "success": true, "seconds": 6.6482751704752445, "audit": "9d9b916604b70f7834209ceb467cfd1ca0a35ca6855dede0d4e7ac7f6491b5c2"}
+{"attempt_id": "train_17_00_01", "placement_id": "train_17_00", "event": "physics", "utc": "2026-12-18T01:37:51.468298+00:00", "success": true, "failure": null}
+{"attempt_id": "train_19_00_01", "placement_id": "train_19_00", "event": "physics", "utc": "2026-12-18T01:37:51.719063+00:00", "success": true, "failure": null}
+{"attempt_id": "train_22_00_01", "placement_id": "train_22_00", "event": "physics", "utc": "2026-12-18T01:37:51.767670+00:00", "success": true, "failure": null}
+{"attempt_id": "train_21_00_01", "placement_id": "train_21_00", "event": "physics", "utc": "2026-12-18T01:37:51.779541+00:00", "success": true, "failure": null}
+{"attempt_id": "train_23_00_01", "placement_id": "train_23_00", "event": "physics", "utc": "2026-12-18T01:37:51.888944+00:00", "success": true, "failure": null}
+{"attempt_id": "train_17_00_01", "placement_id": "train_17_00", "event": "complete", "utc": "2026-12-18T01:37:55.495630+00:00", "success": true, "seconds": 6.259204219095409, "audit": "394b36809d7e9fffbc0e2f1d3c40223e7b47b5c86aa6ed951278a7c591097aa3"}
+{"attempt_id": "train_19_00_01", "placement_id": "train_19_00", "event": "complete", "utc": "2026-12-18T01:37:55.746432+00:00", "success": true, "seconds": 6.311513465829194, "audit": "ff87e133ab18e94fe3caef1c266eee1c01014b55e80ec28afdf6bc5cc5b19cd1"}
+{"attempt_id": "train_21_00_01", "placement_id": "train_21_00", "event": "complete", "utc": "2026-12-18T01:37:55.820878+00:00", "success": true, "seconds": 6.332332767546177, "audit": "77487527bcb41088ce67fb13788d6f56e10444908414a4753b7882c08c8554ed"}
+{"attempt_id": "train_22_00_01", "placement_id": "train_22_00", "event": "complete", "utc": "2026-12-18T01:37:55.858674+00:00", "success": true, "seconds": 6.33881988376379, "audit": "c2262fc50e3cfd788567bc61543ce248b2d6d716f08929720fcb28dc7346f9bd"}
+{"attempt_id": "train_23_00_01", "placement_id": "train_23_00", "event": "complete", "utc": "2026-12-18T01:37:55.954014+00:00", "success": true, "seconds": 6.332710369490087, "audit": "d5230c8ece7980d6926941d29a8e93f8bd1d791338325ccbde1edcf9fc204d29"}
+{"attempt_id": "train_00_01_01", "placement_id": "train_00_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956027+00:00"}
+{"attempt_id": "train_01_01_01", "placement_id": "train_01_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956151+00:00"}
+{"attempt_id": "train_02_01_01", "placement_id": "train_02_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956247+00:00"}
+{"attempt_id": "train_03_01_01", "placement_id": "train_03_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956402+00:00"}
+{"attempt_id": "train_04_01_01", "placement_id": "train_04_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956513+00:00"}
+{"attempt_id": "train_05_01_01", "placement_id": "train_05_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956754+00:00"}
+{"attempt_id": "train_06_01_01", "placement_id": "train_06_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956855+00:00"}
+{"attempt_id": "train_07_01_01", "placement_id": "train_07_01", "event": "reserved", "utc": "2026-12-18T01:37:55.956967+00:00"}
+{"attempt_id": "train_08_01_01", "placement_id": "train_08_01", "event": "reserved", "utc": "2026-12-18T01:37:55.957096+00:00"}
+{"attempt_id": "train_09_01_01", "placement_id": "train_09_01", "event": "reserved", "utc": "2026-12-18T01:37:55.957212+00:00"}
+{"attempt_id": "train_00_01_01", "placement_id": "train_00_01", "event": "physics", "utc": "2026-12-18T01:37:58.202628+00:00", "success": true, "failure": null}
+{"attempt_id": "train_02_01_01", "placement_id": "train_02_01", "event": "physics", "utc": "2026-12-18T01:37:58.206812+00:00", "success": true, "failure": null}
+{"attempt_id": "train_01_01_01", "placement_id": "train_01_01", "event": "physics", "utc": "2026-12-18T01:37:58.220758+00:00", "success": true, "failure": null}
+{"attempt_id": "train_04_01_01", "placement_id": "train_04_01", "event": "physics", "utc": "2026-12-18T01:37:58.229157+00:00", "success": true, "failure": null}
+{"attempt_id": "train_03_01_01", "placement_id": "train_03_01", "event": "physics", "utc": "2026-12-18T01:37:58.252884+00:00", "success": true, "failure": null}
+{"attempt_id": "train_09_01_01", "placement_id": "train_09_01", "event": "physics", "utc": "2026-12-18T01:37:58.263106+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_01_01", "placement_id": "train_07_01", "event": "physics", "utc": "2026-12-18T01:37:58.387736+00:00", "success": true, "failure": null}
+{"attempt_id": "train_05_01_01", "placement_id": "train_05_01", "event": "physics", "utc": "2026-12-18T01:37:58.408598+00:00", "success": true, "failure": null}
+{"attempt_id": "train_08_01_01", "placement_id": "train_08_01", "event": "physics", "utc": "2026-12-18T01:38:00.239988+00:00", "success": true, "failure": null}
+{"attempt_id": "train_06_01_01", "placement_id": "train_06_01", "event": "physics", "utc": "2026-12-18T01:38:01.268928+00:00", "success": true, "failure": null}
+{"attempt_id": "train_01_01_01", "placement_id": "train_01_01", "event": "complete", "utc": "2026-12-18T01:38:02.496719+00:00", "success": true, "seconds": 6.540587437339127, "audit": "b64aac33b4d237ee3d47ea017f69a9250d0a51fb0b6e710891ec680d83fa5db1"}
+{"attempt_id": "train_10_01_01", "placement_id": "train_10_01", "event": "reserved", "utc": "2026-12-18T01:38:02.497246+00:00"}
+{"attempt_id": "train_02_01_01", "placement_id": "train_02_01", "event": "complete", "utc": "2026-12-18T01:38:02.508463+00:00", "success": true, "seconds": 6.552200289443135, "audit": "d7277e82a057564c0c25c202c42ee9281071624fe049b25bffea869e6b0198e1"}
+{"attempt_id": "train_11_01_01", "placement_id": "train_11_01", "event": "reserved", "utc": "2026-12-18T01:38:02.508974+00:00"}
+{"attempt_id": "train_00_01_01", "placement_id": "train_00_01", "event": "complete", "utc": "2026-12-18T01:38:02.575936+00:00", "success": true, "seconds": 6.619942892342806, "audit": "c3cec6507458c9ef45b73c2c35fe101b4fca28c712dcff45ae2810a527ebe635"}
+{"attempt_id": "train_12_01_01", "placement_id": "train_12_01", "event": "reserved", "utc": "2026-12-18T01:38:02.576332+00:00"}
+{"attempt_id": "train_04_01_01", "placement_id": "train_04_01", "event": "complete", "utc": "2026-12-18T01:38:02.591543+00:00", "success": true, "seconds": 6.635022008791566, "audit": "8e8de3e19292cbf78c1cbc8eac2abe4c43dc278f5a50fb4a76c459d589bcf4ec"}
+{"attempt_id": "train_13_01_01", "placement_id": "train_13_01", "event": "reserved", "utc": "2026-12-18T01:38:02.591974+00:00"}
+{"attempt_id": "train_03_01_01", "placement_id": "train_03_01", "event": "complete", "utc": "2026-12-18T01:38:02.599091+00:00", "success": true, "seconds": 6.642695972695947, "audit": "dfb2a089d2b6f91f1dc35206bc45359b268b1b5174544b823c7e35fd02f4e9ad"}
+{"attempt_id": "train_14_01_01", "placement_id": "train_14_01", "event": "reserved", "utc": "2026-12-18T01:38:02.599469+00:00"}
+{"attempt_id": "train_05_01_01", "placement_id": "train_05_01", "event": "complete", "utc": "2026-12-18T01:38:02.667126+00:00", "success": true, "seconds": 6.710408367216587, "audit": "641805656b4273302d82dc2f77ae8b7d28c65ced72fadea77ef213c9863e662a"}
+{"attempt_id": "train_15_01_01", "placement_id": "train_15_01", "event": "reserved", "utc": "2026-12-18T01:38:02.667510+00:00"}
+{"attempt_id": "train_07_01_01", "placement_id": "train_07_01", "event": "complete", "utc": "2026-12-18T01:38:02.702851+00:00", "success": true, "seconds": 6.7458586394786835, "audit": "323e825e88254a3acd099c12b04d31dc28f77247fa31526e32a3873f1e087fb4"}
+{"attempt_id": "train_16_01_01", "placement_id": "train_16_01", "event": "reserved", "utc": "2026-12-18T01:38:02.703418+00:00"}
+{"attempt_id": "train_09_01_01", "placement_id": "train_09_01", "event": "complete", "utc": "2026-12-18T01:38:04.271240+00:00", "success": true, "seconds": 8.314055823720992, "audit": "89537f7f72a0462984469da1a195fd32c20e7fbe92e76d0670e87c7be40c3986"}
+{"attempt_id": "train_17_01_01", "placement_id": "train_17_01", "event": "reserved", "utc": "2026-12-18T01:38:04.271761+00:00"}
+{"attempt_id": "train_08_01_01", "placement_id": "train_08_01", "event": "complete", "utc": "2026-12-18T01:38:04.443721+00:00", "success": true, "seconds": 8.48664719145745, "audit": "b342103d5c8c9d1da67d998374b20d651315bd6ccf36c4038a398185af9128f5"}
+{"attempt_id": "train_18_01_01", "placement_id": "train_18_01", "event": "reserved", "utc": "2026-12-18T01:38:04.444108+00:00"}
+{"attempt_id": "train_12_01_01", "placement_id": "train_12_01", "event": "physics", "utc": "2026-12-18T01:38:04.812007+00:00", "success": true, "failure": null}
+{"attempt_id": "train_10_01_01", "placement_id": "train_10_01", "event": "physics", "utc": "2026-12-18T01:38:04.815432+00:00", "success": true, "failure": null}
+{"attempt_id": "train_11_01_01", "placement_id": "train_11_01", "event": "physics", "utc": "2026-12-18T01:38:04.827265+00:00", "success": true, "failure": null}
+{"attempt_id": "train_14_01_01", "placement_id": "train_14_01", "event": "physics", "utc": "2026-12-18T01:38:04.898968+00:00", "success": true, "failure": null}
+{"attempt_id": "train_13_01_01", "placement_id": "train_13_01", "event": "physics", "utc": "2026-12-18T01:38:04.902687+00:00", "success": true, "failure": null}
+{"attempt_id": "train_15_01_01", "placement_id": "train_15_01", "event": "physics", "utc": "2026-12-18T01:38:04.963724+00:00", "success": true, "failure": null}
+{"attempt_id": "train_06_01_01", "placement_id": "train_06_01", "event": "complete", "utc": "2026-12-18T01:38:05.432904+00:00", "success": true, "seconds": 9.476066212169826, "audit": "2850aafc9b4bc841840c425ac51506ef0f69331f6b51cecd602cc18a132a5213"}
+{"attempt_id": "train_19_01_01", "placement_id": "train_19_01", "event": "reserved", "utc": "2026-12-18T01:38:05.433313+00:00"}
+{"attempt_id": "train_16_01_01", "placement_id": "train_16_01", "event": "physics", "utc": "2026-12-18T01:38:05.817328+00:00", "success": true, "failure": null}
+{"attempt_id": "train_17_01_01", "placement_id": "train_17_01", "event": "physics", "utc": "2026-12-18T01:38:06.523396+00:00", "success": true, "failure": null}
+{"attempt_id": "train_18_01_01", "placement_id": "train_18_01", "event": "physics", "utc": "2026-12-18T01:38:06.706638+00:00", "success": true, "failure": null}
+{"attempt_id": "train_19_01_01", "placement_id": "train_19_01", "event": "physics", "utc": "2026-12-18T01:38:07.710046+00:00", "success": true, "failure": null}
+{"attempt_id": "train_12_01_01", "placement_id": "train_12_01", "event": "complete", "utc": "2026-12-18T01:38:09.092488+00:00", "success": true, "seconds": 6.516164726577699, "audit": "2f993eef13e4c9f202fbd1f11b306bb1157fcb34ec920c0eab5383fb0ba8b78a"}
+{"attempt_id": "train_20_01_01", "placement_id": "train_20_01", "event": "reserved", "utc": "2026-12-18T01:38:09.093056+00:00"}
+{"attempt_id": "train_14_01_01", "placement_id": "train_14_01", "event": "complete", "utc": "2026-12-18T01:38:09.222511+00:00", "success": true, "seconds": 6.623056041076779, "audit": "a3dd14ead9d6df36b8447e2f064f099c7c2bdfb7cf98ef363a4060c4cb75b10c"}
+{"attempt_id": "train_21_01_01", "placement_id": "train_21_01", "event": "reserved", "utc": "2026-12-18T01:38:09.222897+00:00"}
+{"attempt_id": "train_15_01_01", "placement_id": "train_15_01", "event": "complete", "utc": "2026-12-18T01:38:09.223522+00:00", "success": true, "seconds": 6.556037951260805, "audit": "1616e550bdf88a346776b5714215840bd67aad96e425f9ddf57e7ff8b31661a1"}
+{"attempt_id": "train_22_01_01", "placement_id": "train_22_01", "event": "reserved", "utc": "2026-12-18T01:38:09.223876+00:00"}
+{"attempt_id": "train_13_01_01", "placement_id": "train_13_01", "event": "complete", "utc": "2026-12-18T01:38:09.248214+00:00", "success": true, "seconds": 6.6562347412109375, "audit": "1cf260351b913a70a071693fda1b658e4825ecbcd3de4b588774ab1ee42bebed"}
+{"attempt_id": "train_23_01_01", "placement_id": "train_23_01", "event": "reserved", "utc": "2026-12-18T01:38:09.248792+00:00"}
+{"attempt_id": "train_11_01_01", "placement_id": "train_11_01", "event": "complete", "utc": "2026-12-18T01:38:09.489816+00:00", "success": true, "seconds": 6.980869407765567, "audit": "13b2a516aaf90fc56a787d9011e4e79b551a82b491e12d4781de5b39a16fada5"}
+{"attempt_id": "train_24_01_01", "placement_id": "train_24_01", "event": "reserved", "utc": "2026-12-18T01:38:09.490200+00:00"}
+{"attempt_id": "train_16_01_01", "placement_id": "train_16_01", "event": "complete", "utc": "2026-12-18T01:38:09.974834+00:00", "success": true, "seconds": 7.271427728235722, "audit": "b8fbcee60a76f1dba1aaae9b0bfd57cc0e964cc7c05cfdf1e1c682ec28c40ffc"}
+{"attempt_id": "train_10_01_01", "placement_id": "train_10_01", "event": "complete", "utc": "2026-12-18T01:38:10.251877+00:00", "success": true, "seconds": 7.754649994894862, "audit": "fb9fad850717024dfccd09cd433346046df80dd562e4f225846ec14a9810ec6c"}
+{"attempt_id": "train_17_01_01", "placement_id": "train_17_01", "event": "complete", "utc": "2026-12-18T01:38:10.598604+00:00", "success": true, "seconds": 6.326855338178575, "audit": "605e2c8ba8c062f0a259419eeb4471faf98368b0e5da551f5b9fa5a7b3452f5e"}
+{"attempt_id": "train_18_01_01", "placement_id": "train_18_01", "event": "complete", "utc": "2026-12-18T01:38:10.848803+00:00", "success": true, "seconds": 6.404705800116062, "audit": "89a4daf7374cf305a0df9bbf313dc8b614cf52fa739226b60c22044194c00190"}
+{"attempt_id": "train_20_01_01", "placement_id": "train_20_01", "event": "physics", "utc": "2026-12-18T01:38:11.347951+00:00", "success": true, "failure": null}
+{"attempt_id": "train_22_01_01", "placement_id": "train_22_01", "event": "physics", "utc": "2026-12-18T01:38:11.465214+00:00", "success": true, "failure": null}
+{"attempt_id": "train_21_01_01", "placement_id": "train_21_01", "event": "physics", "utc": "2026-12-18T01:38:11.466512+00:00", "success": true, "failure": null}
+{"attempt_id": "train_23_01_01", "placement_id": "train_23_01", "event": "physics", "utc": "2026-12-18T01:38:11.515950+00:00", "success": true, "failure": null}
+{"attempt_id": "train_24_01_01", "placement_id": "train_24_01", "event": "physics", "utc": "2026-12-18T01:38:11.740285+00:00", "success": true, "failure": null}
+{"attempt_id": "train_19_01_01", "placement_id": "train_19_01", "event": "complete", "utc": "2026-12-18T01:38:11.824343+00:00", "success": true, "seconds": 6.391041221097112, "audit": "ae8b7ffd62c94ad94be7f6a1b3fb74f82098d25e77692c33a0a9aca0dd071b41"}
+{"attempt_id": "train_20_01_01", "placement_id": "train_20_01", "event": "complete", "utc": "2026-12-18T01:38:15.443775+00:00", "success": true, "seconds": 6.350768623873591, "audit": "dae26fddc4268d7999698d3e2eb1f80dd6addb20a9115dd2ec92db6c9c48bcb2"}
+{"attempt_id": "train_22_01_01", "placement_id": "train_22_01", "event": "complete", "utc": "2026-12-18T01:38:15.549962+00:00", "success": true, "seconds": 6.326081492006779, "audit": "3d9a8ad8ece0ce729be7e8b3d22324de428f88d0aade4ef6a50713ad5f4158a1"}
+{"attempt_id": "train_21_01_01", "placement_id": "train_21_01", "event": "complete", "utc": "2026-12-18T01:38:15.568392+00:00", "success": true, "seconds": 6.345492566935718, "audit": "ce0e470bc830a462e4699ecd59b052aff4b2f9d4612f94f987ce50164aefe622"}
+{"attempt_id": "train_23_01_01", "placement_id": "train_23_01", "event": "complete", "utc": "2026-12-18T01:38:15.591612+00:00", "success": true, "seconds": 6.342860867269337, "audit": "10108464150e27776ecfeec5c0178e05633de6fdfa9079ea14ff191d321dcfe7"}
+{"attempt_id": "train_24_01_01", "placement_id": "train_24_01", "event": "complete", "utc": "2026-12-18T01:38:15.727244+00:00", "success": true, "seconds": 6.237050355412066, "audit": "711d16a776b0958a4cd4814839d7f5d52457f74beeb0e3383fe48b32e4d7c2a6"}
+{"attempt_id": "train_00_02_01", "placement_id": "train_00_02", "event": "reserved", "utc": "2026-12-18T01:38:15.728849+00:00"}
+{"attempt_id": "train_01_02_01", "placement_id": "train_01_02", "event": "reserved", "utc": "2026-12-18T01:38:15.728994+00:00"}
+{"attempt_id": "train_02_02_01", "placement_id": "train_02_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729062+00:00"}
+{"attempt_id": "train_03_02_01", "placement_id": "train_03_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729194+00:00"}
+{"attempt_id": "train_04_02_01", "placement_id": "train_04_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729320+00:00"}
+{"attempt_id": "train_05_02_01", "placement_id": "train_05_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729489+00:00"}
+{"attempt_id": "train_06_02_01", "placement_id": "train_06_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729641+00:00"}
+{"attempt_id": "train_07_02_01", "placement_id": "train_07_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729760+00:00"}
+{"attempt_id": "train_08_02_01", "placement_id": "train_08_02", "event": "reserved", "utc": "2026-12-18T01:38:15.729869+00:00"}
+{"attempt_id": "train_09_02_01", "placement_id": "train_09_02", "event": "reserved", "utc": "2026-12-18T01:38:15.730051+00:00"}
+{"attempt_id": "train_04_02_01", "placement_id": "train_04_02", "event": "physics", "utc": "2026-12-18T01:38:17.963071+00:00", "success": true, "failure": null}
+{"attempt_id": "train_00_02_01", "placement_id": "train_00_02", "event": "physics", "utc": "2026-12-18T01:38:17.968214+00:00", "success": true, "failure": null}
+{"attempt_id": "train_02_02_01", "placement_id": "train_02_02", "event": "physics", "utc": "2026-12-18T01:38:17.988662+00:00", "success": true, "failure": null}
+{"attempt_id": "train_03_02_01", "placement_id": "train_03_02", "event": "physics", "utc": "2026-12-18T01:38:18.009680+00:00", "success": true, "failure": null}
+{"attempt_id": "train_01_02_01", "placement_id": "train_01_02", "event": "physics", "utc": "2026-12-18T01:38:18.016428+00:00", "success": true, "failure": null}
+{"attempt_id": "train_09_02_01", "placement_id": "train_09_02", "event": "physics", "utc": "2026-12-18T01:38:18.061361+00:00", "success": true, "failure": null}
+{"attempt_id": "train_06_02_01", "placement_id": "train_06_02", "event": "physics", "utc": "2026-12-18T01:38:18.096651+00:00", "success": true, "failure": null}
+{"attempt_id": "train_05_02_01", "placement_id": "train_05_02", "event": "physics", "utc": "2026-12-18T01:38:20.465611+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_02_01", "placement_id": "train_07_02", "event": "physics", "utc": "2026-12-18T01:38:21.626115+00:00", "success": true, "failure": null}
+{"attempt_id": "train_08_02_01", "placement_id": "train_08_02", "event": "physics", "utc": "2026-12-18T01:38:21.641532+00:00", "success": true, "failure": null}
+{"attempt_id": "train_04_02_01", "placement_id": "train_04_02", "event": "complete", "utc": "2026-12-18T01:38:22.141453+00:00", "success": true, "seconds": 6.412134979851544, "audit": "e18b6ea6327bc91014217fc2443a1eacfa2746f3e83dd1dcb24a5dc1cf966758"}
+{"attempt_id": "train_10_02_01", "placement_id": "train_10_02", "event": "reserved", "utc": "2026-12-18T01:38:22.142043+00:00"}
+{"attempt_id": "train_00_02_01", "placement_id": "train_00_02", "event": "complete", "utc": "2026-12-18T01:38:22.188653+00:00", "success": true, "seconds": 6.459811306558549, "audit": "d49f97d3e3e1f1b69addb8a7fccc617aa772803fd67b58f4e2dd50418b540f69"}
+{"attempt_id": "train_11_02_01", "placement_id": "train_11_02", "event": "reserved", "utc": "2026-12-18T01:38:22.189193+00:00"}
+{"attempt_id": "train_02_02_01", "placement_id": "train_02_02", "event": "complete", "utc": "2026-12-18T01:38:22.265946+00:00", "success": true, "seconds": 6.536872646771371, "audit": "2a00721967708da1180db0d5d768c6f7cfb71b1a03257b579e083ee3f315183f"}
+{"attempt_id": "train_12_02_01", "placement_id": "train_12_02", "event": "reserved", "utc": "2026-12-18T01:38:22.266571+00:00"}
+{"attempt_id": "train_03_02_01", "placement_id": "train_03_02", "event": "complete", "utc": "2026-12-18T01:38:22.309033+00:00", "success": true, "seconds": 6.579833221621811, "audit": "0771b1c8fcfc0f3b51f6ea2a030d8c63511c07d00d8104b3c670a069b6100846"}
+{"attempt_id": "train_13_02_01", "placement_id": "train_13_02", "event": "reserved", "utc": "2026-12-18T01:38:22.309444+00:00"}
+{"attempt_id": "train_09_02_01", "placement_id": "train_09_02", "event": "complete", "utc": "2026-12-18T01:38:22.341117+00:00", "success": true, "seconds": 6.611247439868748, "audit": "6f268fd0ecbf70e299450779f82b36f2e2fcf397e023ae8f43dc000548de3ba9"}
+{"attempt_id": "train_14_02_01", "placement_id": "train_14_02", "event": "reserved", "utc": "2026-12-18T01:38:22.341501+00:00"}
+{"attempt_id": "train_01_02_01", "placement_id": "train_01_02", "event": "complete", "utc": "2026-12-18T01:38:22.355821+00:00", "success": true, "seconds": 6.626821692101657, "audit": "280df038d7e8a8b461f9f330f12f53dbedb72e0348f1437efc3f0d3a60f7f597"}
+{"attempt_id": "train_15_02_01", "placement_id": "train_15_02", "event": "reserved", "utc": "2026-12-18T01:38:22.356445+00:00"}
+{"attempt_id": "train_06_02_01", "placement_id": "train_06_02", "event": "complete", "utc": "2026-12-18T01:38:22.390954+00:00", "success": true, "seconds": 6.661312201991677, "audit": "776a7c11cb168242274e566b0fd4c14a6714565917ef31ac0705d241d74d3da7"}
+{"attempt_id": "train_16_02_01", "placement_id": "train_16_02", "event": "reserved", "utc": "2026-12-18T01:38:22.391511+00:00"}
+{"attempt_id": "train_10_02_01", "placement_id": "train_10_02", "event": "physics", "utc": "2026-12-18T01:38:24.451444+00:00", "success": true, "failure": null}
+{"attempt_id": "train_11_02_01", "placement_id": "train_11_02", "event": "physics", "utc": "2026-12-18T01:38:24.492987+00:00", "success": true, "failure": null}
+{"attempt_id": "train_12_02_01", "placement_id": "train_12_02", "event": "physics", "utc": "2026-12-18T01:38:24.493072+00:00", "success": true, "failure": null}
+{"attempt_id": "train_13_02_01", "placement_id": "train_13_02", "event": "physics", "utc": "2026-12-18T01:38:24.607266+00:00", "success": true, "failure": null}
+{"attempt_id": "train_14_02_01", "placement_id": "train_14_02", "event": "physics", "utc": "2026-12-18T01:38:24.611447+00:00", "success": true, "failure": null}
+{"attempt_id": "train_05_02_01", "placement_id": "train_05_02", "event": "complete", "utc": "2026-12-18T01:38:24.634665+00:00", "success": true, "seconds": 8.905165831558406, "audit": "86db8f5dfedcb70e813e9ce59188e0debe7b5c9eab0633bed3552db591ae74e9"}
+{"attempt_id": "train_17_02_01", "placement_id": "train_17_02", "event": "reserved", "utc": "2026-12-18T01:38:24.635198+00:00"}
+{"attempt_id": "train_15_02_01", "placement_id": "train_15_02", "event": "physics", "utc": "2026-12-18T01:38:24.712520+00:00", "success": true, "failure": null}
+{"attempt_id": "train_16_02_01", "placement_id": "train_16_02", "event": "physics", "utc": "2026-12-18T01:38:25.843904+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_02_01", "placement_id": "train_07_02", "event": "complete", "utc": "2026-12-18T01:38:25.992570+00:00", "success": true, "seconds": 10.262819699943066, "audit": "ff923fdc657447ac8288b79519c9b2f392a6e59b4619261dd4fa77c47bab28cb"}
+{"attempt_id": "train_18_02_01", "placement_id": "train_18_02", "event": "reserved", "utc": "2026-12-18T01:38:25.992998+00:00"}
+{"attempt_id": "train_08_02_01", "placement_id": "train_08_02", "event": "complete", "utc": "2026-12-18T01:38:26.030834+00:00", "success": true, "seconds": 10.3009476903826, "audit": "0e309097bbece387436de1058b80d73933ca92d90eeb8bf38bad08a0b694e917"}
+{"attempt_id": "train_19_02_01", "placement_id": "train_19_02", "event": "reserved", "utc": "2026-12-18T01:38:26.031371+00:00"}
+{"attempt_id": "train_18_02_01", "placement_id": "train_18_02", "event": "physics", "utc": "2026-12-18T01:38:28.289472+00:00", "success": true, "failure": null}
+{"attempt_id": "train_19_02_01", "placement_id": "train_19_02", "event": "physics", "utc": "2026-12-18T01:38:28.331055+00:00", "success": true, "failure": null}
+{"attempt_id": "train_10_02_01", "placement_id": "train_10_02", "event": "complete", "utc": "2026-12-18T01:38:28.737082+00:00", "success": true, "seconds": 6.595065717585385, "audit": "19e81e9ea7520958b3d357a8dd5a5c22db2160a678040245ae1a6ea4e2620408"}
+{"attempt_id": "train_20_02_01", "placement_id": "train_20_02", "event": "reserved", "utc": "2026-12-18T01:38:28.737690+00:00"}
+{"attempt_id": "train_12_02_01", "placement_id": "train_12_02", "event": "complete", "utc": "2026-12-18T01:38:28.750150+00:00", "success": true, "seconds": 6.483611019328237, "audit": "9b3395800ded5226514a5b66f52cdf6e456471d7bd6668c07096f01c701bf187"}
+{"attempt_id": "train_21_02_01", "placement_id": "train_21_02", "event": "reserved", "utc": "2026-12-18T01:38:28.750588+00:00"}
+{"attempt_id": "train_11_02_01", "placement_id": "train_11_02", "event": "complete", "utc": "2026-12-18T01:38:28.753710+00:00", "success": true, "seconds": 6.564539439044893, "audit": "8b4a29ca80f42eb2760855bef20c3a6827047f367870d2ffd074ccf8573b00b6"}
+{"attempt_id": "train_22_02_01", "placement_id": "train_22_02", "event": "reserved", "utc": "2026-12-18T01:38:28.754217+00:00"}
+{"attempt_id": "train_14_02_01", "placement_id": "train_14_02", "event": "complete", "utc": "2026-12-18T01:38:28.808344+00:00", "success": true, "seconds": 6.466856589540839, "audit": "2a8356feb7997c1c60ed2d0ed51730d970d46ad3e778dbe83a9064499bb9919a"}
+{"attempt_id": "train_23_02_01", "placement_id": "train_23_02", "event": "reserved", "utc": "2026-12-18T01:38:28.808772+00:00"}
+{"attempt_id": "train_13_02_01", "placement_id": "train_13_02", "event": "complete", "utc": "2026-12-18T01:38:28.816685+00:00", "success": true, "seconds": 6.507266053929925, "audit": "72a6925e9aa5cde56eeb9fca49c88db1bb1387b47718d1698f2030e110d1bd6f"}
+{"attempt_id": "train_24_02_01", "placement_id": "train_24_02", "event": "reserved", "utc": "2026-12-18T01:38:28.817085+00:00"}
+{"attempt_id": "train_15_02_01", "placement_id": "train_15_02", "event": "complete", "utc": "2026-12-18T01:38:28.931397+00:00", "success": true, "seconds": 6.57502449862659, "audit": "96f39a9b0f39ae5b4666b9e17f44b9816f99391c78597c9d3e3426d1162235e8"}
+{"attempt_id": "train_17_02_01", "placement_id": "train_17_02", "event": "physics", "utc": "2026-12-18T01:38:29.165872+00:00", "success": true, "failure": null}
+{"attempt_id": "train_16_02_01", "placement_id": "train_16_02", "event": "complete", "utc": "2026-12-18T01:38:30.077302+00:00", "success": true, "seconds": 7.685791458003223, "audit": "703492cd4266cfba4b24828daf88a6eacb7424b5154fce72009650ff6c04e93b"}
+{"attempt_id": "train_21_02_01", "placement_id": "train_21_02", "event": "physics", "utc": "2026-12-18T01:38:30.988476+00:00", "success": true, "failure": null}
+{"attempt_id": "train_22_02_01", "placement_id": "train_22_02", "event": "physics", "utc": "2026-12-18T01:38:31.011765+00:00", "success": true, "failure": null}
+{"attempt_id": "train_23_02_01", "placement_id": "train_23_02", "event": "physics", "utc": "2026-12-18T01:38:31.032375+00:00", "success": true, "failure": null}
+{"attempt_id": "train_24_02_01", "placement_id": "train_24_02", "event": "physics", "utc": "2026-12-18T01:38:31.064554+00:00", "success": true, "failure": null}
+{"attempt_id": "train_20_02_01", "placement_id": "train_20_02", "event": "physics", "utc": "2026-12-18T01:38:31.702219+00:00", "success": true, "failure": null}
+{"attempt_id": "train_19_02_01", "placement_id": "train_19_02", "event": "complete", "utc": "2026-12-18T01:38:32.576847+00:00", "success": true, "seconds": 6.545500736683607, "audit": "d2d5a695ec4deb8c397496faa3c02c181305f88c3b75cf6c049f02e400230549"}
+{"attempt_id": "train_18_02_01", "placement_id": "train_18_02", "event": "complete", "utc": "2026-12-18T01:38:32.597317+00:00", "success": true, "seconds": 6.6043103486299515, "audit": "08f984e1b51570bbb3933f1ebb71d056d76c45362fd6b87707d66b80d349d13b"}
+{"attempt_id": "train_17_02_01", "placement_id": "train_17_02", "event": "complete", "utc": "2026-12-18T01:38:33.214914+00:00", "success": true, "seconds": 8.579757158644497, "audit": "5cb37fa90c2332a2e561958c3fde18063c91b0a1708140477ab893835834cc2f"}
+{"attempt_id": "train_21_02_01", "placement_id": "train_21_02", "event": "complete", "utc": "2026-12-18T01:38:35.183879+00:00", "success": true, "seconds": 6.433308161795139, "audit": "2b3a07c672fa6f24c1f452fa8a420ca8a46b60f6767de4c36c9901af3bb2d98d"}
+{"attempt_id": "train_22_02_01", "placement_id": "train_22_02", "event": "complete", "utc": "2026-12-18T01:38:35.235663+00:00", "success": true, "seconds": 6.481460826471448, "audit": "910b22755e97b75ce9b266d52f0aa2cda266d2ac803f7cbfd3b789bd43ca3451"}
+{"attempt_id": "train_23_02_01", "placement_id": "train_23_02", "event": "complete", "utc": "2026-12-18T01:38:35.238172+00:00", "success": true, "seconds": 6.429424139671028, "audit": "ff2f2dd9f673925af90890974d6ef3e942149315de2bcfc14938588a83725c2a"}
+{"attempt_id": "train_24_02_01", "placement_id": "train_24_02", "event": "complete", "utc": "2026-12-18T01:38:35.248647+00:00", "success": true, "seconds": 6.431586414575577, "audit": "90e8a50f3b25b2edf29b2b44a94e5f04699fc461e2178e5cc0d9ff7b99ebfd32"}
+{"attempt_id": "train_20_02_01", "placement_id": "train_20_02", "event": "complete", "utc": "2026-12-18T01:38:35.816649+00:00", "success": true, "seconds": 7.079006706364453, "audit": "ca1dba2ca292dbcafcb2a167151972b7d44e033934c953e00567900771ba206e"}
+{"attempt_id": "train_00_03_01", "placement_id": "train_00_03", "event": "reserved", "utc": "2026-12-18T01:38:35.818583+00:00"}
+{"attempt_id": "train_01_03_01", "placement_id": "train_01_03", "event": "reserved", "utc": "2026-12-18T01:38:35.818734+00:00"}
+{"attempt_id": "train_02_03_01", "placement_id": "train_02_03", "event": "reserved", "utc": "2026-12-18T01:38:35.818800+00:00"}
+{"attempt_id": "train_03_03_01", "placement_id": "train_03_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819161+00:00"}
+{"attempt_id": "train_04_03_01", "placement_id": "train_04_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819283+00:00"}
+{"attempt_id": "train_05_03_01", "placement_id": "train_05_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819409+00:00"}
+{"attempt_id": "train_06_03_01", "placement_id": "train_06_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819547+00:00"}
+{"attempt_id": "train_07_03_01", "placement_id": "train_07_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819703+00:00"}
+{"attempt_id": "train_08_03_01", "placement_id": "train_08_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819823+00:00"}
+{"attempt_id": "train_09_03_01", "placement_id": "train_09_03", "event": "reserved", "utc": "2026-12-18T01:38:35.819986+00:00"}
+{"attempt_id": "train_00_03_01", "placement_id": "train_00_03", "event": "physics", "utc": "2026-12-18T01:38:38.070125+00:00", "success": true, "failure": null}
+{"attempt_id": "train_02_03_01", "placement_id": "train_02_03", "event": "physics", "utc": "2026-12-18T01:38:38.084906+00:00", "success": true, "failure": null}
+{"attempt_id": "train_08_03_01", "placement_id": "train_08_03", "event": "physics", "utc": "2026-12-18T01:38:38.101101+00:00", "success": true, "failure": null}
+{"attempt_id": "train_01_03_01", "placement_id": "train_01_03", "event": "physics", "utc": "2026-12-18T01:38:38.125680+00:00", "success": true, "failure": null}
+{"attempt_id": "train_09_03_01", "placement_id": "train_09_03", "event": "physics", "utc": "2026-12-18T01:38:38.129141+00:00", "success": true, "failure": null}
+{"attempt_id": "train_03_03_01", "placement_id": "train_03_03", "event": "physics", "utc": "2026-12-18T01:38:38.153238+00:00", "success": true, "failure": null}
+{"attempt_id": "train_05_03_01", "placement_id": "train_05_03", "event": "physics", "utc": "2026-12-18T01:38:38.176560+00:00", "success": true, "failure": null}
+{"attempt_id": "train_04_03_01", "placement_id": "train_04_03", "event": "physics", "utc": "2026-12-18T01:38:38.219728+00:00", "success": true, "failure": null}
+{"attempt_id": "train_06_03_01", "placement_id": "train_06_03", "event": "physics", "utc": "2026-12-18T01:38:38.353596+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_03_01", "placement_id": "train_07_03", "event": "physics", "utc": "2026-12-18T01:38:41.440083+00:00", "success": true, "failure": null}
+{"attempt_id": "train_00_03_01", "placement_id": "train_00_03", "event": "complete", "utc": "2026-12-18T01:38:42.198827+00:00", "success": true, "seconds": 6.380268822424114, "audit": "79a33444eff0cee8a7becf6b3bfd63bd2760a4c6c657de03e67565ad7fe06f44"}
+{"attempt_id": "train_10_03_01", "placement_id": "train_10_03", "event": "reserved", "utc": "2026-12-18T01:38:42.203264+00:00"}
+{"attempt_id": "train_02_03_01", "placement_id": "train_02_03", "event": "complete", "utc": "2026-12-18T01:38:42.436769+00:00", "success": true, "seconds": 6.617965786717832, "audit": "ea1d1caddad70aa4cebce6153a5744979f5847317b8a54427114b20c1aa15b34"}
+{"attempt_id": "train_11_03_01", "placement_id": "train_11_03", "event": "reserved", "utc": "2026-12-18T01:38:42.437294+00:00"}
+{"attempt_id": "train_08_03_01", "placement_id": "train_08_03", "event": "complete", "utc": "2026-12-18T01:38:42.446034+00:00", "success": true, "seconds": 6.626234203577042, "audit": "5719c2aed7a45e267880b3401b35f71b6b056e630a6207ceb08df81a78c96242"}
+{"attempt_id": "train_12_03_01", "placement_id": "train_12_03", "event": "reserved", "utc": "2026-12-18T01:38:42.446512+00:00"}
+{"attempt_id": "train_09_03_01", "placement_id": "train_09_03", "event": "complete", "utc": "2026-12-18T01:38:42.466998+00:00", "success": true, "seconds": 6.647180385887623, "audit": "16adf00d25c526593f8a362e58ebca15dc63b6a1eb7ecc4cf551c5d9cc4c74a1"}
+{"attempt_id": "train_13_03_01", "placement_id": "train_13_03", "event": "reserved", "utc": "2026-12-18T01:38:42.467676+00:00"}
+{"attempt_id": "train_05_03_01", "placement_id": "train_05_03", "event": "complete", "utc": "2026-12-18T01:38:42.550700+00:00", "success": true, "seconds": 6.7313158037140965, "audit": "82d0772fc7f97df8b253aed3145b3521f8798d928cf5ac98e3f860c35a592789"}
+{"attempt_id": "train_14_03_01", "placement_id": "train_14_03", "event": "reserved", "utc": "2026-12-18T01:38:42.551104+00:00"}
+{"attempt_id": "train_04_03_01", "placement_id": "train_04_03", "event": "complete", "utc": "2026-12-18T01:38:42.559808+00:00", "success": true, "seconds": 6.7405453426763415, "audit": "05de7a82c44180a33428b1c3c5325681c390dbd3faafa7c7fe5aaef92372839c"}
+{"attempt_id": "train_15_03_01", "placement_id": "train_15_03", "event": "reserved", "utc": "2026-12-18T01:38:42.560202+00:00"}
+{"attempt_id": "train_01_03_01", "placement_id": "train_01_03", "event": "complete", "utc": "2026-12-18T01:38:42.578375+00:00", "success": true, "seconds": 6.759637872688472, "audit": "ca6aaaee89e2e9092a0bfe4e62bf17fb58dda3c404755931e91303d4dfb469da"}
+{"attempt_id": "train_16_03_01", "placement_id": "train_16_03", "event": "reserved", "utc": "2026-12-18T01:38:42.578907+00:00"}
+{"attempt_id": "train_03_03_01", "placement_id": "train_03_03", "event": "complete", "utc": "2026-12-18T01:38:42.584918+00:00", "success": true, "seconds": 6.765753387473524, "audit": "4317b9a0378db96a003674bbb879833311d19fd794bdb306e4ea895c55695d81"}
+{"attempt_id": "train_17_03_01", "placement_id": "train_17_03", "event": "reserved", "utc": "2026-12-18T01:38:42.585482+00:00"}
+{"attempt_id": "train_06_03_01", "placement_id": "train_06_03", "event": "complete", "utc": "2026-12-18T01:38:42.617553+00:00", "success": true, "seconds": 6.797994023188949, "audit": "c07f940d5ad1000952dcb692b60fcec5e8e551c87bff8c6352533db5e6e886a8"}
+{"attempt_id": "train_18_03_01", "placement_id": "train_18_03", "event": "reserved", "utc": "2026-12-18T01:38:42.618179+00:00"}
+{"attempt_id": "train_10_03_01", "placement_id": "train_10_03", "event": "physics", "utc": "2026-12-18T01:38:44.602020+00:00", "success": true, "failure": null}
+{"attempt_id": "train_12_03_01", "placement_id": "train_12_03", "event": "physics", "utc": "2026-12-18T01:38:44.701089+00:00", "success": true, "failure": null}
+{"attempt_id": "train_11_03_01", "placement_id": "train_11_03", "event": "physics", "utc": "2026-12-18T01:38:44.733551+00:00", "success": true, "failure": null}
+{"attempt_id": "train_13_03_01", "placement_id": "train_13_03", "event": "physics", "utc": "2026-12-18T01:38:44.759199+00:00", "success": true, "failure": null}
+{"attempt_id": "train_14_03_01", "placement_id": "train_14_03", "event": "physics", "utc": "2026-12-18T01:38:44.826707+00:00", "success": true, "failure": null}
+{"attempt_id": "train_17_03_01", "placement_id": "train_17_03", "event": "physics", "utc": "2026-12-18T01:38:44.835903+00:00", "success": true, "failure": null}
+{"attempt_id": "train_15_03_01", "placement_id": "train_15_03", "event": "physics", "utc": "2026-12-18T01:38:44.845010+00:00", "success": true, "failure": null}
+{"attempt_id": "train_16_03_01", "placement_id": "train_16_03", "event": "physics", "utc": "2026-12-18T01:38:44.878084+00:00", "success": true, "failure": null}
+{"attempt_id": "train_07_03_01", "placement_id": "train_07_03", "event": "complete", "utc": "2026-12-18T01:38:45.865896+00:00", "success": true, "seconds": 10.046215394511819, "audit": "358f682e86e171c197f114ef7b596d66a4f3b916fbe096c04056fff8663adf4b"}
+{"attempt_id": "train_19_03_01", "placement_id": "train_19_03", "event": "reserved", "utc": "2026-12-18T01:38:45.866309+00:00"}
+{"attempt_id": "train_19_03_01", "placement_id": "train_19_03", "event": "physics", "utc": "2026-12-18T01:38:48.137501+00:00", "success": true, "failure": null}
+{"attempt_id": "train_18_03_01", "placement_id": "train_18_03", "event": "physics", "utc": "2026-12-18T01:38:48.594555+00:00", "success": true, "failure": null}
+{"attempt_id": "train_10_03_01", "placement_id": "train_10_03", "event": "complete", "utc": "2026-12-18T01:38:48.858489+00:00", "success": true, "seconds": 6.659118954092264, "audit": "74f62ffd88a2d0cdfb4c8852434e0cffd84c4e4cf85d0bce65694aab8e4d9868"}
+{"attempt_id": "train_20_03_01", "placement_id": "train_20_03", "event": "reserved", "utc": "2026-12-18T01:38:48.858982+00:00"}
+{"attempt_id": "train_11_03_01", "placement_id": "train_11_03", "event": "complete", "utc": "2026-12-18T01:38:48.898055+00:00", "success": true, "seconds": 6.460787054151297, "audit": "f65b4be1851cdd30d0f8917cb6c45035e6bccf3534fa24451e0c5d4cc9133e03"}
+{"attempt_id": "train_21_03_01", "placement_id": "train_21_03", "event": "reserved", "utc": "2026-12-18T01:38:48.898601+00:00"}
+{"attempt_id": "train_12_03_01", "placement_id": "train_12_03", "event": "complete", "utc": "2026-12-18T01:38:48.954681+00:00", "success": true, "seconds": 6.508191525936127, "audit": "3c4de33e2ba753dd60b0f38f63f9f747c4c4bbfea101a615ac74a4a425b63da9"}
+{"attempt_id": "train_22_03_01", "placement_id": "train_22_03", "event": "reserved", "utc": "2026-12-18T01:38:48.955243+00:00"}
+{"attempt_id": "train_13_03_01", "placement_id": "train_13_03", "event": "complete", "utc": "2026-12-18T01:38:49.019969+00:00", "success": true, "seconds": 6.55231795925647, "audit": "aa183db600475d4008d652a72268facd36821e6661ab204c9aa6c6613eb956d0"}
+{"attempt_id": "train_23_03_01", "placement_id": "train_23_03", "event": "reserved", "utc": "2026-12-18T01:38:49.020373+00:00"}
+{"attempt_id": "train_17_03_01", "placement_id": "train_17_03", "event": "complete", "utc": "2026-12-18T01:38:49.097204+00:00", "success": true, "seconds": 6.511765548028052, "audit": "14276ee7890d467eaa6bd43d1875fbb4addffdb15e0e631c73cb0d052780dd33"}
+{"attempt_id": "train_24_03_01", "placement_id": "train_24_03", "event": "reserved", "utc": "2026-12-18T01:38:49.097630+00:00"}
+{"attempt_id": "train_14_03_01", "placement_id": "train_14_03", "event": "complete", "utc": "2026-12-18T01:38:49.103136+00:00", "success": true, "seconds": 6.552054869942367, "audit": "c5b55f93f6a7160e9a290aa00077a0fd8496790e9a9a9c82cb3036c2f19a873c"}
+{"attempt_id": "train_16_03_01", "placement_id": "train_16_03", "event": "complete", "utc": "2026-12-18T01:38:49.108735+00:00", "success": true, "seconds": 6.529883934184909, "audit": "7f51176ec76d5a914b4ff1ccbf9767ca31a4e470a9b2a618b3885f2897decb84"}
+{"attempt_id": "train_15_03_01", "placement_id": "train_15_03", "event": "complete", "utc": "2026-12-18T01:38:49.123022+00:00", "success": true, "seconds": 6.562804507091641, "audit": "cb9ee70eda6b9e1215cc5296cf9fcf56c24a440cd64f42d07eb6c4de246911bb"}
+{"attempt_id": "train_20_03_01", "placement_id": "train_20_03", "event": "physics", "utc": "2026-12-18T01:38:51.105958+00:00", "success": true, "failure": null}
+{"attempt_id": "train_21_03_01", "placement_id": "train_21_03", "event": "physics", "utc": "2026-12-18T01:38:51.133681+00:00", "success": true, "failure": null}
+{"attempt_id": "train_22_03_01", "placement_id": "train_22_03", "event": "physics", "utc": "2026-12-18T01:38:51.234836+00:00", "success": true, "failure": null}
+{"attempt_id": "train_23_03_01", "placement_id": "train_23_03", "event": "physics", "utc": "2026-12-18T01:38:51.255811+00:00", "success": true, "failure": null}
+{"attempt_id": "train_24_03_01", "placement_id": "train_24_03", "event": "physics", "utc": "2026-12-18T01:38:51.358148+00:00", "success": true, "failure": null}
+{"attempt_id": "train_19_03_01", "placement_id": "train_19_03", "event": "complete", "utc": "2026-12-18T01:38:52.165843+00:00", "success": true, "seconds": 6.299547862261534, "audit": "35b8fec9aee394babe6ef9a6b989ec42af986e537eaefe6b44b7427108e64a94"}
+{"attempt_id": "train_18_03_01", "placement_id": "train_18_03", "event": "complete", "utc": "2026-12-18T01:38:52.770071+00:00", "success": true, "seconds": 10.151945246383548, "audit": "1fb923663feabf1b6b23a7f1ec2b69ab6e97ec24957fcac83f98a75ed95745b4"}
+{"attempt_id": "train_21_03_01", "placement_id": "train_21_03", "event": "complete", "utc": "2026-12-18T01:38:55.311371+00:00", "success": true, "seconds": 6.412784663029015, "audit": "60a2e189ed368460523f55daac43fbeaeb48edd9a31a6461d57a0c9115761dd6"}
+{"attempt_id": "train_20_03_01", "placement_id": "train_20_03", "event": "complete", "utc": "2026-12-18T01:38:55.314202+00:00", "success": true, "seconds": 6.455235573463142, "audit": "e804a7f5712e06bd595ec7df0c5cc72357fb678390958e5926de3a088376273c"}
+{"attempt_id": "train_23_03_01", "placement_id": "train_23_03", "event": "complete", "utc": "2026-12-18T01:38:55.371466+00:00", "success": true, "seconds": 6.3511019088327885, "audit": "440518d294c249f932ee8edb8d5ea586c1c8ae085cabb96c13d54614cf01fb05"}
+{"attempt_id": "train_22_03_01", "placement_id": "train_22_03", "event": "complete", "utc": "2026-12-18T01:38:55.375605+00:00", "success": true, "seconds": 6.420384260825813, "audit": "b280d3b4169f18f56e25772daa4d21bf050bad04f06064b169e84265dbee6d82"}
+{"attempt_id": "train_24_03_01", "placement_id": "train_24_03", "event": "complete", "utc": "2026-12-18T01:38:55.498492+00:00", "success": true, "seconds": 6.400878066197038, "audit": "22a841ffa67f1ad63ff239103bca470cc772430a2150226b13a5d2f8489e1a64"}

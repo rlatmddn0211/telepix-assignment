@@ -1,0 +1,33 @@
+<mujoco model="A0912 with Robotiq 2F-85">
+  <compiler angle="radian" eulerseq="XYZ" autolimits="true"/>
+  <option timestep="0.001" gravity="0 0 -9.81" cone="elliptic" impratio="10" integrator="implicitfast"/>
+  <statistic center="0.32 0 0.38" extent="1.25"/>
+  <visual>
+    <global offwidth="1600" offheight="1200" azimuth="106" elevation="-18"/>
+    <quality shadowsize="3072" offsamples="4"/>
+    <headlight ambient=".30 .33 .38" diffuse=".30 .31 .32" specular=".10 .10 .10"/>
+    <map znear=".012" zfar="12" shadowscale="1.1" fogstart="3.2" haze="0" fogend="4.4"/>
+    <rgba haze=".141 .196 .263 1" fog=".141 .196 .263 1"/>
+  </visual>
+  <asset>
+    <material name="ceramic" rgba=".72 .745 .78 1" specular=".36" shininess=".4"/>
+    <material name="alloy" rgba=".275 .33 .41 1" specular=".6" shininess=".5"/>
+    <material name="graphite" rgba=".15 .18 .24 1" specular=".55" shininess=".35"/>
+    <material name="bench" rgba=".265 .32 .375 1" specular=".09" shininess=".45"/>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1=".141 .196 .263" rgb2=".141 .196 .263" width="512" height="512"/>
+  </asset>
+  <worldbody>
+    <light pos="0 -1 2.4" dir=".16 .4 -1" diffuse=".61 .59 .56" specular=".45 .42 .4" cutoff="42"/>
+    <light pos=".45 1.4 1.9" dir="0 -1 -1" directional="true" diffuse=".41 .47 .56" specular=".38 .42 .51" castshadow="false"/>
+    <light pos="1.65 -.78 .64" dir="-1 .6 -.1" diffuse=".32 .33 .35" specular=".4 .4 .4" castshadow="false"/>
+    <geom type="box" pos="0 1.13 1" size="6 .01 2" rgba=".62 .71 .80 1" contype="0" conaffinity="0"/>
+    <geom name="floor" type="plane" size="0 0 .1" pos="0 0 -.82" rgba=".30 .38 .47 1"/>
+    <geom name="worktop" type="box" pos=".4 0 -.03" size=".80 .59 .03" material="bench"/>
+    <body name="markings">
+      <geom type="box" size=".77 .001 .0001" pos=".4 -.55 0" rgba=".51 .62 .70 1" contype="0" conaffinity="0"/>
+      <geom type="box" size=".77 .001 .0001" pos=".4 .55 0" rgba=".51 .62 .70 1" contype="0" conaffinity="0"/>
+    </body>
+    <geom name="rim" type="box" pos=".4 0 -.08" size=".78 .57 .02" material="graphite"/>
+    <camera name="overview" pos="1.04 -1.925 1.20" xyaxes=".94 .342 0 -.121 .334 .935" fovy="28"/>
+  </worldbody>
+</mujoco>

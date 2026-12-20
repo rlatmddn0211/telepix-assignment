@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "scope": "Fixed command fixture, not a trained model. No data admitted.",
+  "policy_camera_hz": 5,
+  "correction_camera_hz": 20,
+  "inference_calls": 89,
+  "first_action_ms": 2300,
+  "corrected_mm": 0.018132316722816462,
+  "parent_ms": 18000,
+  "diagnosis": {
+    "id": "act_train_12_00",
+    "failure": "unstable_seat",
+    "first_missing_event": "staged",
+    "last_event": "retreat",
+    "first_deviation_ms": 2200,
+    "first_violation_ms": null,
+    "termination_ms": 18000,
+    "hypothesis": "approach_xy",
+    "evidence_ms": {
+      "approach_xy": 2200,
+      "grasp_offset": 6300
+    },
+    "candidates": [
+      {
+        "kind": "pregrasp",
+        "ms": 2300,
+        "deviation_present": true,
+        "role": "correction",
+        "tcp_minus_board_mm": [
+          -0.03099822405317809,
+          0.4649461846827734
+        ]
+      },
+      {
+        "kind": "held",
+        "ms": 8700,
+        "deviation_present": true,
+        "role": "correction",
+        "tcp_minus_board_mm": [
+          3.579789336072281e-06,
+          0.4989776337277334
+        ]
+      }
+    ],
+    "limited_fraction": 0.0,
+    "limit_by_axis": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_verify_error_mm": 0.5041927912163803,
+    "success": false,
+    "placement_id": "train_12_00",
+    "branches": [
+      {
+        "id": "act_train_12_00_branch_0",
+        "accepted": false,
+        "status": "needs_observability_and_readback",
+        "error": null,
+        "correction_steps": 8
+      }
+    ]
+  }
+}

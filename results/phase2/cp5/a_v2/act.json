@@ -1,0 +1,608 @@
+{
+  "original": {
+    "n": 40,
+    "complete": 40,
+    "failed": 0,
+    "any_limited": 28,
+    "requested": {
+      "reduced_y": 37,
+      "reduced_x": 27,
+      "reduced_xy": 37,
+      "within_y": 0,
+      "within_xy": 0,
+      "below": 40,
+      "direction_n": 39,
+      "correct_direction": 37,
+      "median_abs_residual_mm": [
+        4.602966725789372,
+        2.936464351244048,
+        3.249192178973452
+      ],
+      "median_delta_z_mm": -3.2497590552447093
+    },
+    "applied": {
+      "reduced_y": 37,
+      "reduced_x": 27,
+      "reduced_xy": 37,
+      "within_y": 0,
+      "within_xy": 0,
+      "below": 40,
+      "direction_n": 39,
+      "correct_direction": 37,
+      "median_abs_residual_mm": [
+        4.48514857930752,
+        2.6991994792876497,
+        3.249192178973452
+      ],
+      "median_delta_z_mm": -3.2497590552447093
+    },
+    "measured": {
+      "reduced_y": 36,
+      "reduced_x": 27,
+      "reduced_xy": 40,
+      "within_y": 1,
+      "within_xy": 0,
+      "below": 40,
+      "held_y": 0,
+      "ever_below": 40,
+      "below_while_misaligned": 40,
+      "direction_n": 39,
+      "correct_direction": 36,
+      "median_abs_residual_mm": [
+        4.545481061936016,
+        2.6466729763903842,
+        3.0342655080017664
+      ],
+      "median_delta_z_mm": -3.034832384273024
+    },
+    "teacher": {
+      "reduced_y": 40,
+      "reduced_x": 40,
+      "reduced_xy": 40,
+      "within_y": 2,
+      "within_xy": 0,
+      "below": 0,
+      "held_y": 1,
+      "ever_below": 0,
+      "below_while_misaligned": 0,
+      "direction_n": 39,
+      "correct_direction": 39,
+      "median_abs_residual_mm": [
+        3.627612430475722,
+        3.6988164870296245,
+        0.014750985480077361
+      ],
+      "median_delta_z_mm": -0.005731613075909081
+    }
+  },
+  "by_y": {
+    "minus": {
+      "n": 30,
+      "complete": 30,
+      "failed": 0,
+      "any_limited": 24,
+      "requested": {
+        "reduced_y": 29,
+        "reduced_x": 19,
+        "reduced_xy": 27,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 30,
+        "direction_n": 30,
+        "correct_direction": 29,
+        "median_abs_residual_mm": [
+          3.754356524663933,
+          2.6991994792876497,
+          3.1158089877675437
+        ],
+        "median_delta_z_mm": -3.1217671772182953
+      },
+      "applied": {
+        "reduced_y": 29,
+        "reduced_x": 19,
+        "reduced_xy": 27,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 30,
+        "direction_n": 30,
+        "correct_direction": 29,
+        "median_abs_residual_mm": [
+          3.761989824690829,
+          2.423596212580428,
+          3.1158089877675152
+        ],
+        "median_delta_z_mm": -3.121767177218267
+      },
+      "measured": {
+        "reduced_y": 29,
+        "reduced_x": 20,
+        "reduced_xy": 30,
+        "within_y": 1,
+        "within_xy": 0,
+        "below": 30,
+        "held_y": 0,
+        "ever_below": 30,
+        "below_while_misaligned": 30,
+        "direction_n": 30,
+        "correct_direction": 29,
+        "median_abs_residual_mm": [
+          3.7593731436507483,
+          2.3654656589987226,
+          2.94576164244819
+        ],
+        "median_delta_z_mm": -2.9517198318989415
+      },
+      "teacher": {
+        "reduced_y": 30,
+        "reduced_x": 30,
+        "reduced_xy": 30,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 0,
+        "held_y": 0,
+        "ever_below": 0,
+        "below_while_misaligned": 0,
+        "direction_n": 30,
+        "correct_direction": 30,
+        "median_abs_residual_mm": [
+          3.446059807265158,
+          4.3843446656729625,
+          0.015049018527648172
+        ],
+        "median_delta_z_mm": -0.004001809180593341
+      }
+    },
+    "nominal": {
+      "n": 1,
+      "complete": 1,
+      "failed": 0,
+      "any_limited": 1,
+      "requested": {
+        "reduced_y": 0,
+        "reduced_x": 1,
+        "reduced_xy": 1,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 1,
+        "direction_n": 0,
+        "correct_direction": 0,
+        "median_abs_residual_mm": [
+          9.475529535864098,
+          2.418847600804412,
+          3.393704020768226
+        ],
+        "median_delta_z_mm": -3.4123801936712965
+      },
+      "applied": {
+        "reduced_y": 0,
+        "reduced_x": 1,
+        "reduced_xy": 1,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 1,
+        "direction_n": 0,
+        "correct_direction": 0,
+        "median_abs_residual_mm": [
+          9.475529535864098,
+          2.418847600804412,
+          3.393704020768226
+        ],
+        "median_delta_z_mm": -3.4123801936712965
+      },
+      "measured": {
+        "reduced_y": 0,
+        "reduced_x": 1,
+        "reduced_xy": 1,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 1,
+        "held_y": 0,
+        "ever_below": 1,
+        "below_while_misaligned": 1,
+        "direction_n": 0,
+        "correct_direction": 0,
+        "median_abs_residual_mm": [
+          9.343642659159173,
+          2.4273466083017894,
+          3.1958639254329597
+        ],
+        "median_delta_z_mm": -3.2145400983360304
+      },
+      "teacher": {
+        "reduced_y": 1,
+        "reduced_x": 1,
+        "reduced_xy": 1,
+        "within_y": 1,
+        "within_xy": 0,
+        "below": 0,
+        "held_y": 1,
+        "ever_below": 0,
+        "below_while_misaligned": 0,
+        "direction_n": 0,
+        "correct_direction": 0,
+        "median_abs_residual_mm": [
+          6.603129592598748,
+          0.08055046867953308,
+          0.0372181979304429
+        ],
+        "median_delta_z_mm": 0.018542025027372233
+      }
+    },
+    "plus": {
+      "n": 9,
+      "complete": 9,
+      "failed": 0,
+      "any_limited": 3,
+      "requested": {
+        "reduced_y": 8,
+        "reduced_x": 7,
+        "reduced_xy": 9,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 9,
+        "direction_n": 9,
+        "correct_direction": 8,
+        "median_abs_residual_mm": [
+          5.103075743721092,
+          3.4748716474780537,
+          3.3148287614229304
+        ],
+        "median_delta_z_mm": -3.3663233422251153
+      },
+      "applied": {
+        "reduced_y": 8,
+        "reduced_x": 7,
+        "reduced_xy": 9,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 9,
+        "direction_n": 9,
+        "correct_direction": 8,
+        "median_abs_residual_mm": [
+          5.103075743721092,
+          3.4748716474780537,
+          3.3148287614229304
+        ],
+        "median_delta_z_mm": -3.3663233422251153
+      },
+      "measured": {
+        "reduced_y": 7,
+        "reduced_x": 6,
+        "reduced_xy": 9,
+        "within_y": 0,
+        "within_xy": 0,
+        "below": 9,
+        "held_y": 0,
+        "ever_below": 9,
+        "below_while_misaligned": 9,
+        "direction_n": 9,
+        "correct_direction": 7,
+        "median_abs_residual_mm": [
+          4.953731372637435,
+          3.4748141602441365,
+          3.100675888019836
+        ],
+        "median_delta_z_mm": -3.152170468822021
+      },
+      "teacher": {
+        "reduced_y": 9,
+        "reduced_x": 9,
+        "reduced_xy": 9,
+        "within_y": 1,
+        "within_xy": 0,
+        "below": 0,
+        "held_y": 0,
+        "ever_below": 0,
+        "below_while_misaligned": 0,
+        "direction_n": 9,
+        "correct_direction": 9,
+        "median_abs_residual_mm": [
+          3.716090627530434,
+          3.0165739794640274,
+          0.009606581043001938
+        ],
+        "median_delta_z_mm": -0.03740883589512123
+      }
+    }
+  },
+  "center": {
+    "n": 26,
+    "complete": 26,
+    "failed": 0,
+    "any_limited": 3,
+    "requested": {
+      "reduced_y": 0,
+      "reduced_x": 19,
+      "reduced_xy": 18,
+      "within_y": 10,
+      "within_xy": 0,
+      "below": 26,
+      "direction_n": 0,
+      "correct_direction": 0,
+      "median_abs_residual_mm": [
+        2.8170896094536033,
+        0.32230266297990084,
+        2.6571062054891783
+      ],
+      "median_delta_z_mm": -2.661910842572702
+    },
+    "applied": {
+      "reduced_y": 0,
+      "reduced_x": 19,
+      "reduced_xy": 18,
+      "within_y": 10,
+      "within_xy": 0,
+      "below": 26,
+      "direction_n": 0,
+      "correct_direction": 0,
+      "median_abs_residual_mm": [
+        2.8170896094536033,
+        0.32230266297990084,
+        2.6571062054891783
+      ],
+      "median_delta_z_mm": -2.661910842572702
+    },
+    "measured": {
+      "reduced_y": 0,
+      "reduced_x": 21,
+      "reduced_xy": 19,
+      "within_y": 9,
+      "within_xy": 0,
+      "below": 26,
+      "held_y": 7,
+      "ever_below": 26,
+      "below_while_misaligned": 26,
+      "direction_n": 0,
+      "correct_direction": 0,
+      "median_abs_residual_mm": [
+        2.927582638047568,
+        0.33022548184410994,
+        2.4677080952490513
+      ],
+      "median_delta_z_mm": -2.472512732332575
+    },
+    "teacher": {
+      "reduced_y": 7,
+      "reduced_x": 26,
+      "reduced_xy": 26,
+      "within_y": 26,
+      "within_xy": 1,
+      "below": 0,
+      "held_y": 26,
+      "ever_below": 0,
+      "below_while_misaligned": 0,
+      "direction_n": 0,
+      "correct_direction": 0,
+      "median_abs_residual_mm": [
+        1.1454284824445722,
+        0.00047912025895868737,
+        0.012535056595659455
+      ],
+      "median_delta_z_mm": -0.016983732296274923
+    }
+  },
+  "pairs": {
+    "0.5": {
+      "available": 26,
+      "complete": 26,
+      "requested": {
+        "both_reduced_y": 9,
+        "both_reduced_xy": 16,
+        "both_within_y": 0,
+        "both_same_direction_y": 9,
+        "increasing": 26,
+        "median_y_difference_mm": 0.3708227109566167
+      },
+      "applied": {
+        "both_reduced_y": 9,
+        "both_reduced_xy": 16,
+        "both_within_y": 0,
+        "both_same_direction_y": 9,
+        "increasing": 26,
+        "median_y_difference_mm": 0.3708227109566167
+      },
+      "measured": {
+        "both_reduced_y": 10,
+        "both_reduced_xy": 19,
+        "both_within_y": 0,
+        "both_same_direction_y": 10,
+        "increasing": 26,
+        "median_y_difference_mm": 0.3744255254679345
+      },
+      "teacher": {
+        "both_reduced_y": 26,
+        "both_reduced_xy": 26,
+        "both_within_y": 14,
+        "both_same_direction_y": 26,
+        "increasing": 26,
+        "median_y_difference_mm": 0.6201547389595774
+      },
+      "lost_after_limiter": []
+    },
+    "1": {
+      "available": 26,
+      "complete": 26,
+      "requested": {
+        "both_reduced_y": 11,
+        "both_reduced_xy": 18,
+        "both_within_y": 0,
+        "both_same_direction_y": 11,
+        "increasing": 26,
+        "median_y_difference_mm": 0.7851469752901394
+      },
+      "applied": {
+        "both_reduced_y": 11,
+        "both_reduced_xy": 18,
+        "both_within_y": 0,
+        "both_same_direction_y": 11,
+        "increasing": 26,
+        "median_y_difference_mm": 0.7851469752901394
+      },
+      "measured": {
+        "both_reduced_y": 11,
+        "both_reduced_xy": 22,
+        "both_within_y": 0,
+        "both_same_direction_y": 11,
+        "increasing": 26,
+        "median_y_difference_mm": 0.7924129782048439
+      },
+      "teacher": {
+        "both_reduced_y": 26,
+        "both_reduced_xy": 26,
+        "both_within_y": 0,
+        "both_same_direction_y": 26,
+        "increasing": 26,
+        "median_y_difference_mm": 1.240308910847915
+      },
+      "lost_after_limiter": []
+    },
+    "2": {
+      "available": 22,
+      "complete": 22,
+      "requested": {
+        "both_reduced_y": 16,
+        "both_reduced_xy": 21,
+        "both_within_y": 0,
+        "both_same_direction_y": 16,
+        "increasing": 22,
+        "median_y_difference_mm": 1.6063585072719135
+      },
+      "applied": {
+        "both_reduced_y": 16,
+        "both_reduced_xy": 21,
+        "both_within_y": 0,
+        "both_same_direction_y": 16,
+        "increasing": 22,
+        "median_y_difference_mm": 1.6063585072719135
+      },
+      "measured": {
+        "both_reduced_y": 16,
+        "both_reduced_xy": 22,
+        "both_within_y": 0,
+        "both_same_direction_y": 16,
+        "increasing": 22,
+        "median_y_difference_mm": 1.6208997083632042
+      },
+      "teacher": {
+        "both_reduced_y": 22,
+        "both_reduced_xy": 22,
+        "both_within_y": 0,
+        "both_same_direction_y": 22,
+        "increasing": 22,
+        "median_y_difference_mm": 2.4808189515563512
+      },
+      "lost_after_limiter": []
+    },
+    "4": {
+      "available": 18,
+      "complete": 18,
+      "requested": {
+        "both_reduced_y": 17,
+        "both_reduced_xy": 18,
+        "both_within_y": 0,
+        "both_same_direction_y": 17,
+        "increasing": 18,
+        "median_y_difference_mm": 3.3328116765626703
+      },
+      "applied": {
+        "both_reduced_y": 17,
+        "both_reduced_xy": 18,
+        "both_within_y": 0,
+        "both_same_direction_y": 17,
+        "increasing": 18,
+        "median_y_difference_mm": 3.3328116765626703
+      },
+      "measured": {
+        "both_reduced_y": 17,
+        "both_reduced_xy": 18,
+        "both_within_y": 0,
+        "both_same_direction_y": 17,
+        "increasing": 18,
+        "median_y_difference_mm": 3.3763165992134887
+      },
+      "teacher": {
+        "both_reduced_y": 18,
+        "both_reduced_xy": 18,
+        "both_within_y": 0,
+        "both_same_direction_y": 18,
+        "increasing": 18,
+        "median_y_difference_mm": 3.699995505830742
+      },
+      "lost_after_limiter": []
+    },
+    "6": {
+      "available": 12,
+      "complete": 12,
+      "requested": {
+        "both_reduced_y": 12,
+        "both_reduced_xy": 12,
+        "both_within_y": 0,
+        "both_same_direction_y": 12,
+        "increasing": 12,
+        "median_y_difference_mm": 4.445053744543209
+      },
+      "applied": {
+        "both_reduced_y": 12,
+        "both_reduced_xy": 12,
+        "both_within_y": 0,
+        "both_same_direction_y": 12,
+        "increasing": 12,
+        "median_y_difference_mm": 4.445053744543209
+      },
+      "measured": {
+        "both_reduced_y": 12,
+        "both_reduced_xy": 12,
+        "both_within_y": 0,
+        "both_same_direction_y": 12,
+        "increasing": 12,
+        "median_y_difference_mm": 4.509832909119048
+      },
+      "teacher": {
+        "both_reduced_y": 12,
+        "both_reduced_xy": 12,
+        "both_within_y": 0,
+        "both_same_direction_y": 12,
+        "increasing": 12,
+        "median_y_difference_mm": 4.393444847455591
+      },
+      "lost_after_limiter": []
+    },
+    "8": {
+      "available": 5,
+      "complete": 5,
+      "requested": {
+        "both_reduced_y": 5,
+        "both_reduced_xy": 5,
+        "both_within_y": 0,
+        "both_same_direction_y": 5,
+        "increasing": 5,
+        "median_y_difference_mm": 5.987821576886958
+      },
+      "applied": {
+        "both_reduced_y": 5,
+        "both_reduced_xy": 5,
+        "both_within_y": 0,
+        "both_same_direction_y": 5,
+        "increasing": 5,
+        "median_y_difference_mm": 5.987821576886958
+      },
+      "measured": {
+        "both_reduced_y": 5,
+        "both_reduced_xy": 5,
+        "both_within_y": 0,
+        "both_same_direction_y": 5,
+        "increasing": 5,
+        "median_y_difference_mm": 6.101201365946011
+      },
+      "teacher": {
+        "both_reduced_y": 5,
+        "both_reduced_xy": 5,
+        "both_within_y": 0,
+        "both_same_direction_y": 5,
+        "increasing": 5,
+        "median_y_difference_mm": 6.345298205476951
+      },
+      "lost_after_limiter": []
+    }
+  }
+}

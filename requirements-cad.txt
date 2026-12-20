@@ -1,0 +1,5 @@
+# Python 3.12, geometry conversion only
+numpy==2.3.5
+cadquery-ocp==8.0.1.1.0
+ezdxf==1.4.5
+shapely==2.2.0

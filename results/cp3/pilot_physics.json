@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "episodes": 1,
+  "max_tip_mm": 0.006120275291508067,
+  "cases": {
+    "case_01": {
+      "success": true,
+      "tip_mm": 0.006120275291508067,
+      "seated_ms": 13237,
+      "sha256": "e853f9b136e2bce6b9c5c016bba7e064552f3b5d15a2e53d57f3fe2d94ece440"
+    }
+  }
+}

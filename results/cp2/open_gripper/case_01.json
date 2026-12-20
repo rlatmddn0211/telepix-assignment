@@ -1,0 +1,151 @@
+{
+  "xy_m": [
+    0.6,
+    -0.14
+  ],
+  "xy_mm": [
+    600.0,
+    -140.0
+  ],
+  "closure": 0,
+  "stages": [
+    {
+      "stage": "settle",
+      "start_s": 0.0,
+      "end_s": 0.3,
+      "tcp_error_mm": 1e-05,
+      "angle_error_deg": 0.0,
+      "tip_mm": [
+        600.0,
+        -140.0,
+        -0.0171
+      ],
+      "gap_mm": 85.1343,
+      "depth_mm": 28.0171,
+      "radial_mm": 280.0,
+      "tilt_deg": 0.00472,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "approach",
+      "start_s": 0.3,
+      "end_s": 2.3,
+      "tcp_error_mm": 0.06916,
+      "angle_error_deg": 0.00654,
+      "tip_mm": [
+        600.0,
+        -140.0001,
+        -0.0124
+      ],
+      "gap_mm": 85.1208,
+      "depth_mm": 28.0124,
+      "radial_mm": 280.0001,
+      "tilt_deg": 0.00487,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "descend",
+      "start_s": 2.3,
+      "end_s": 3.5,
+      "tcp_error_mm": 0.15435,
+      "angle_error_deg": 0.01458,
+      "tip_mm": [
+        600.0,
+        -140.0001,
+        -0.0172
+      ],
+      "gap_mm": 85.1204,
+      "depth_mm": 28.0172,
+      "radial_mm": 280.0001,
+      "tilt_deg": 0.00532,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "close",
+      "start_s": 3.5,
+      "end_s": 4.2,
+      "tcp_error_mm": 0.0,
+      "angle_error_deg": 0.0,
+      "tip_mm": [
+        600.0,
+        -140.0001,
+        -0.0168
+      ],
+      "gap_mm": 85.121,
+      "depth_mm": 28.0168,
+      "radial_mm": 280.0001,
+      "tilt_deg": 0.00342,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    },
+    {
+      "stage": "grasp",
+      "start_s": 4.2,
+      "end_s": 4.7,
+      "tcp_error_mm": 0.0,
+      "angle_error_deg": 0.0,
+      "tip_mm": [
+        600.0,
+        -140.0001,
+        -0.017
+      ],
+      "gap_mm": 85.121,
+      "depth_mm": 28.017,
+      "radial_mm": 280.0001,
+      "tilt_deg": 0.01135,
+      "left_N": 0.0,
+      "right_N": 0.0,
+      "socket_N": 0.0
+    }
+  ],
+  "success": false,
+  "failure": "grasp_failed",
+  "detail": "Expected 100 ms bilateral grip within gap limits",
+  "duration_s": 4.7,
+  "last_stage": "grasp",
+  "max_speed_rad_s": [
+    0.27645,
+    0.19641,
+    0.17904,
+    0.00578,
+    0.29619,
+    0.27584
+  ],
+  "max_torque_Nm": [
+    6.46481,
+    68.63396,
+    30.34187,
+    2.92901,
+    1.06619,
+    0.12686
+  ],
+  "metrics": {
+    "peak_lift_mm": 0.006074377003493021,
+    "held_ms": 0,
+    "grip_left_N": 0.0,
+    "grip_right_N": 0.0,
+    "grip_gap_mm": 85.12104733693693,
+    "max_slip_mm": 0.0,
+    "deepest_held_mm": 0.0,
+    "release_depth_mm": 0.0,
+    "retreat_mm": 0.0,
+    "stable_ms": 0,
+    "support_ms": 0,
+    "depth_mm": 28.017017694997897,
+    "radial_mm": 280.0001175420603,
+    "tilt_deg": 0.011348311310897353,
+    "gap_mm": 85.12104733693693,
+    "left_N": 0.0,
+    "right_N": 0.0,
+    "socket_force_N": 0.0,
+    "max_socket_force_N": 0.0,
+    "max_penetration_mm": 0.08338803982478472
+  }
+}

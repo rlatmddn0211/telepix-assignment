@@ -1,0 +1,607 @@
+{
+  "passed": true,
+  "episodes": 100,
+  "max_tip_mm": 0.03561034817831206,
+  "cases": {
+    "train_00_00": {
+      "success": true,
+      "tip_mm": 0.00710976861849087,
+      "seated_ms": 13237,
+      "sha256": "0fb93a592b623a17b5d9377024eb58592a9d173f544f38e3a365d255d424fe78"
+    },
+    "train_04_00": {
+      "success": true,
+      "tip_mm": 0.005840482649282765,
+      "seated_ms": 13237,
+      "sha256": "6e97245e68c1f3127d822e98650143cdcd9f443dd5cc9f0010221022c5d6ae6a"
+    },
+    "train_06_00": {
+      "success": true,
+      "tip_mm": 0.007063511227899082,
+      "seated_ms": 13237,
+      "sha256": "ceb5e74af7cfb9762651b3d1d1cb37aacc8e6c9ed964aab91e3c1aee829dab23"
+    },
+    "train_07_00": {
+      "success": true,
+      "tip_mm": 0.005769229206751886,
+      "seated_ms": 13237,
+      "sha256": "b21b6995502d33b4b71f920473f5408de10b900da570a426716d17af3fdd7939"
+    },
+    "train_12_00": {
+      "success": true,
+      "tip_mm": 0.006721363556098382,
+      "seated_ms": 13237,
+      "sha256": "66fe9d020c0b1404ec1df4b4fc2f08feb8075fea26a088850b3d8fd17b038126"
+    },
+    "train_13_00": {
+      "success": true,
+      "tip_mm": 0.007744254036468884,
+      "seated_ms": 13237,
+      "sha256": "1a53a9183c50ca430a9e21ee8e710aaf258cb38d9c28f40572aaa56e36d35d3b"
+    },
+    "train_16_00": {
+      "success": true,
+      "tip_mm": 0.00011475487545982328,
+      "seated_ms": 13237,
+      "sha256": "f72ac4e5fe794255a57339ee97fad0673ae534e5627acd33127aa4d2669a0b2c"
+    },
+    "train_18_00": {
+      "success": true,
+      "tip_mm": 0.005143214807217509,
+      "seated_ms": 13237,
+      "sha256": "7f980db8ca0f3c24c8978438839351f8a701d1ec776696e41c355b10dcef80cc"
+    },
+    "train_20_00": {
+      "success": true,
+      "tip_mm": 0.004386984667600431,
+      "seated_ms": 13237,
+      "sha256": "cd99d0d65b2d035b4f7004e65ca2438c024b07e87b2bcc92c176746ffe263867"
+    },
+    "train_24_00": {
+      "success": true,
+      "tip_mm": 0.007057336854147851,
+      "seated_ms": 13237,
+      "sha256": "20a5cb352b15b9a4860313ce26f878a161b19c5ac6521f33bc4f4b286343d57a"
+    },
+    "train_00_01": {
+      "success": true,
+      "tip_mm": 0.003314720130604066,
+      "seated_ms": 13237,
+      "sha256": "f5476ea803b004a5c4cbeb2fd0a4824d28e7b5acad569c28d70f93501453b9f9"
+    },
+    "train_00_02": {
+      "success": true,
+      "tip_mm": 0.006366179036503409,
+      "seated_ms": 13237,
+      "sha256": "0ca714532cf81ac2546930bdf061b8fa4a4fde3b32d5aec2d8ce47666de8e147"
+    },
+    "train_00_03": {
+      "success": true,
+      "tip_mm": 7.966074378658668e-05,
+      "seated_ms": 13237,
+      "sha256": "6aef068be57bf2756b2f32aeb5a9949db96030f849141f665c073292ae295ab3"
+    },
+    "train_01_00": {
+      "success": true,
+      "tip_mm": 9.673242595350006e-05,
+      "seated_ms": 13237,
+      "sha256": "572d30bb1a9a2ee9100e0da8282bb0ec83c6a8b073b31f90df3b80fc03622ca4"
+    },
+    "train_01_01": {
+      "success": true,
+      "tip_mm": 0.0030885851266735493,
+      "seated_ms": 13237,
+      "sha256": "2e450c18fdb1a2b031effd000f69ffc587a8b3de3bdc6aff306c351e18682b43"
+    },
+    "train_01_02": {
+      "success": true,
+      "tip_mm": 0.011040618700672774,
+      "seated_ms": 13237,
+      "sha256": "55932c9f80a0b0776d32fe6c2abccdf4a156c6afce01c5d7d8a46d0ab12c6d2a"
+    },
+    "train_01_03": {
+      "success": true,
+      "tip_mm": 0.00012163406195429222,
+      "seated_ms": 13237,
+      "sha256": "999dcef53ef4c771830fa0286c8d59bd6b9b19596b5f0246a7395ac7f68d0561"
+    },
+    "train_02_00": {
+      "success": true,
+      "tip_mm": 0.0025447772057819846,
+      "seated_ms": 13237,
+      "sha256": "07ef017fd4afd98a42cc07751826ee5edb5a8172651f5ddcad2815ad96db9a2c"
+    },
+    "train_02_01": {
+      "success": true,
+      "tip_mm": 0.00838584024646481,
+      "seated_ms": 13237,
+      "sha256": "35b1d0d79dc17b150cadccc13c1f08632b43e94aa253bc41fc4f1f6e8385ce04"
+    },
+    "train_02_02": {
+      "success": true,
+      "tip_mm": 0.012479854822867033,
+      "seated_ms": 13237,
+      "sha256": "47d5c7b7c95677b4cc50a3d64716711e3c4c94cf4ab0471e9200745acfce5a22"
+    },
+    "train_02_03": {
+      "success": true,
+      "tip_mm": 8.41773082050326e-05,
+      "seated_ms": 13237,
+      "sha256": "4f8dd62e0deab42817af2b027e03b45a5b86b739ba99ef20286cd27ba00dfec7"
+    },
+    "train_03_00": {
+      "success": true,
+      "tip_mm": 0.00014313193545717595,
+      "seated_ms": 13237,
+      "sha256": "2a4359469d99757ae794edaf6658e09f1e61b2c6c485604e89d458458b064eb2"
+    },
+    "train_03_01": {
+      "success": true,
+      "tip_mm": 0.006781397085359472,
+      "seated_ms": 13237,
+      "sha256": "110c87ec2b6cc7818ccf25177d18d23cdfbb2450cebbdad34f114cbeb3650f1e"
+    },
+    "train_03_02": {
+      "success": true,
+      "tip_mm": 0.0061656449087769205,
+      "seated_ms": 13237,
+      "sha256": "403bf8da24402bdfc8fe90fcf4f55fd05307e4ce8856f8b06f7c36522386c338"
+    },
+    "train_03_03": {
+      "success": true,
+      "tip_mm": 0.005808567998660971,
+      "seated_ms": 13237,
+      "sha256": "069206c93b08d3a74812e71f9150ac7f7c764e634d625744d14e699979be2c9b"
+    },
+    "train_04_01": {
+      "success": true,
+      "tip_mm": 0.008355270703096484,
+      "seated_ms": 13237,
+      "sha256": "5623212bc09f79b682000075a68723e4b68e2c0592a3e6a55d3a22ed7d38d657"
+    },
+    "train_04_02": {
+      "success": true,
+      "tip_mm": 0.014332007809945237,
+      "seated_ms": 13237,
+      "sha256": "157d8851723e6069eeabd30a8a0e274627636782606e2eff5cccdf2933e936a8"
+    },
+    "train_04_03": {
+      "success": true,
+      "tip_mm": 0.0066150040083966365,
+      "seated_ms": 13237,
+      "sha256": "8ae32f0026a017a2ea9a8fe611b09968d02fe1ddd04ebbf32401b4defcb855c2"
+    },
+    "train_05_00": {
+      "success": true,
+      "tip_mm": 0.0035330645120975686,
+      "seated_ms": 13237,
+      "sha256": "fd4c9babf52c61cb1f527b174fa6587be233a2ad978dfbe5fe1567f8b7f03b96"
+    },
+    "train_05_01": {
+      "success": true,
+      "tip_mm": 0.010864246857991179,
+      "seated_ms": 13237,
+      "sha256": "684c9d0bb94532571858146df947ec2a87ce34cfd78aa296c9e48772d3feb00c"
+    },
+    "train_05_02": {
+      "success": true,
+      "tip_mm": 0.006690842188500035,
+      "seated_ms": 13237,
+      "sha256": "2ae2d94bc0fbf271412fb8ff96af2cb0a1581cfc9dba4f50c60f5691a8b5b575"
+    },
+    "train_05_03": {
+      "success": true,
+      "tip_mm": 0.0025391106042613023,
+      "seated_ms": 13237,
+      "sha256": "d5094554a49de8c85b34a29d554c187aac10c2692c52122d1a3c3c4ebbf0d644"
+    },
+    "train_06_01": {
+      "success": true,
+      "tip_mm": 0.016128341041941278,
+      "seated_ms": 13237,
+      "sha256": "4d67418c423d3cb9cf0992226e5e3f50ee2529e20209788ed54e45612daf0ac2"
+    },
+    "train_06_02": {
+      "success": true,
+      "tip_mm": 0.010454778603117002,
+      "seated_ms": 13237,
+      "sha256": "29dc3c0d4ed898d6e410d5191292634b8d40d278f93500eb40d28c1cada6a41f"
+    },
+    "train_06_03": {
+      "success": true,
+      "tip_mm": 0.002411902564131447,
+      "seated_ms": 13237,
+      "sha256": "50d4baa3ada55606131a017457bd33fd6fccb4411e806a883a405998a9615072"
+    },
+    "train_07_01": {
+      "success": true,
+      "tip_mm": 0.009978512383560133,
+      "seated_ms": 13237,
+      "sha256": "55aa0517e89e8ca33b59cbc9a5bff39f1e53b7470dd4a935b6f6c1bec2bc3130"
+    },
+    "train_07_02": {
+      "success": true,
+      "tip_mm": 0.005823058014132264,
+      "seated_ms": 13237,
+      "sha256": "9295e4c80fb3a59c0f90a5e05aaa91a14b3873c77274972ff521df96df6e4d37"
+    },
+    "train_07_03": {
+      "success": true,
+      "tip_mm": 7.008145593870862e-05,
+      "seated_ms": 13237,
+      "sha256": "28a7dc2231a91f8c53faa78c3799157b918f704122abab146085177eafb1615e"
+    },
+    "train_08_00": {
+      "success": true,
+      "tip_mm": 0.010316394949122022,
+      "seated_ms": 13237,
+      "sha256": "97babf391afb442b8d35f67f67f18b407476d431fad69b4130b4cd5bad5bc976"
+    },
+    "train_08_01": {
+      "success": true,
+      "tip_mm": 0.008029684810361985,
+      "seated_ms": 13237,
+      "sha256": "6c5543d791f55e8b7b340ca984a8f465e3103f51516faafb1f3d3b66a70c1045"
+    },
+    "train_08_02": {
+      "success": true,
+      "tip_mm": 0.00564040067770228,
+      "seated_ms": 13237,
+      "sha256": "0f9de8f604eeea77f657d93e32d20ca3664129f68cf9f1f953131ad2f8c3e7d9"
+    },
+    "train_08_03": {
+      "success": true,
+      "tip_mm": 7.202918170618882e-05,
+      "seated_ms": 13237,
+      "sha256": "ebe8b224d8526d31d7d448cbbc58329ad74119efe8686e4327953065a97c1d56"
+    },
+    "train_09_00": {
+      "success": true,
+      "tip_mm": 0.006073493679592391,
+      "seated_ms": 13237,
+      "sha256": "6ddd3358285b48ae710f8922fa7ff97addebd98f8818a21c16f1db539c84c19f"
+    },
+    "train_09_01": {
+      "success": true,
+      "tip_mm": 0.004869297335363402,
+      "seated_ms": 13237,
+      "sha256": "756d2a16883ac8d9bb358f82790229c9f1b9a6b7807a567e45d2f399ce3fb0f5"
+    },
+    "train_09_02": {
+      "success": true,
+      "tip_mm": 0.008441841595422193,
+      "seated_ms": 13237,
+      "sha256": "250a48ace8234c126c0ebe9dde13760d08c9e9cf234992cd25c3c0277866938b"
+    },
+    "train_09_03": {
+      "success": true,
+      "tip_mm": 0.006200267444672102,
+      "seated_ms": 13237,
+      "sha256": "69fb9d846c51baed17449ae996be15eb31496f1c3d10dd7689e7a82a7ee9adc3"
+    },
+    "train_10_00": {
+      "success": true,
+      "tip_mm": 8.601137369823758e-05,
+      "seated_ms": 13237,
+      "sha256": "cac4172346bed4969c4d7a688953769f3a9d3891a782df5338bf753767d6e87e"
+    },
+    "train_10_01": {
+      "success": true,
+      "tip_mm": 0.00667523793834104,
+      "seated_ms": 13237,
+      "sha256": "d9d6c6f6f9943ee4661f76f6572ceb144717e657c5f7b303356fc161c76a6669"
+    },
+    "train_10_02": {
+      "success": true,
+      "tip_mm": 0.004013853794208303,
+      "seated_ms": 13237,
+      "sha256": "8cdde297d9175d96a6509bdab775e1965178fc342cdea57de17e7d0cad388148"
+    },
+    "train_10_03": {
+      "success": true,
+      "tip_mm": 0.015297717139361592,
+      "seated_ms": 13237,
+      "sha256": "5ca27dc1d093b9747d3abeb0a14e35ece2701ecf200bc19bc741a3e92f975b6f"
+    },
+    "train_11_00": {
+      "success": true,
+      "tip_mm": 0.007640024549333771,
+      "seated_ms": 13237,
+      "sha256": "04291e24bf5772980fc4dd0e180676f9424a658cc0e76ec2e1d71b6d254ce86f"
+    },
+    "train_11_01": {
+      "success": true,
+      "tip_mm": 0.002405365119477285,
+      "seated_ms": 13237,
+      "sha256": "b9e508ae83787813dad2c0c46b4026d1e2f82bab75655b25ed0e1b10372c17a1"
+    },
+    "train_11_02": {
+      "success": true,
+      "tip_mm": 0.00017825789939147357,
+      "seated_ms": 13237,
+      "sha256": "5234e075dff16cd309fbd6659fb66dd66a5bfce36df85d5f5644c5a95ff7a873"
+    },
+    "train_11_03": {
+      "success": true,
+      "tip_mm": 0.011864862918259047,
+      "seated_ms": 13237,
+      "sha256": "efe46af186ffdda46d780d82eab39c3cba4fc8bcca3967214a5e0c1b7bdecd6f"
+    },
+    "train_12_01": {
+      "success": true,
+      "tip_mm": 0.030919154871131598,
+      "seated_ms": 13237,
+      "sha256": "b282bcb5cafbd956b9f84e5acef940b29016ac4d38510357cde178f4e1aa2f04"
+    },
+    "train_12_02": {
+      "success": true,
+      "tip_mm": 0.004754119935761749,
+      "seated_ms": 13237,
+      "sha256": "3acb33250198a41019bbbfa80016559097d1a70ef5cf989b77102a915a199c31"
+    },
+    "train_12_03": {
+      "success": true,
+      "tip_mm": 0.006653610462744044,
+      "seated_ms": 13237,
+      "sha256": "13bcc02b2331381f89b9abb98e8255df5f3bc045cd98f159aed96c210fb25430"
+    },
+    "train_13_01": {
+      "success": true,
+      "tip_mm": 0.005514851121507989,
+      "seated_ms": 13237,
+      "sha256": "e942ff49582f661de6d35ae462e68df0415ce5801df0a0be041aeda891d51cfc"
+    },
+    "train_13_02": {
+      "success": true,
+      "tip_mm": 0.015817864737467918,
+      "seated_ms": 13237,
+      "sha256": "49dc452102c42b1961cfe25352194a4ce17d8809a617a80bf4ccfc09965bc196"
+    },
+    "train_13_03": {
+      "success": true,
+      "tip_mm": 0.006794048126517588,
+      "seated_ms": 13237,
+      "sha256": "3afdccb1b9aab1a4889ea22d41498916718dee736b18e9cc2df7f1249b5a8329"
+    },
+    "train_14_00": {
+      "success": true,
+      "tip_mm": 0.006669804023263604,
+      "seated_ms": 13237,
+      "sha256": "5dba4441c38d201583d8a889bb5f6e273cc4dfa6b50cc6faa78fd7308044f499"
+    },
+    "train_14_01": {
+      "success": true,
+      "tip_mm": 0.006978366632888154,
+      "seated_ms": 13237,
+      "sha256": "6a551b2761906b536dede7ded7e215748327fb3982678a9e58ea63b947e16850"
+    },
+    "train_14_02": {
+      "success": true,
+      "tip_mm": 0.006992607566630421,
+      "seated_ms": 13237,
+      "sha256": "a4e82458468f370ebab9c0fe7baec16cc47d049f2a84a7b58f12db2931c33d7b"
+    },
+    "train_14_03": {
+      "success": true,
+      "tip_mm": 0.009030298808526457,
+      "seated_ms": 13237,
+      "sha256": "1b6dfcaf05a9fa731ec058b6d8fea3ae130e38041c17c0c6f99a4b6ef953df49"
+    },
+    "train_15_00": {
+      "success": true,
+      "tip_mm": 0.004651379262712889,
+      "seated_ms": 13237,
+      "sha256": "5583f869b073daa28c026fcea95c6acfd1d299017af2f098050070ae520fbe32"
+    },
+    "train_15_01": {
+      "success": true,
+      "tip_mm": 0.014344586924539732,
+      "seated_ms": 13237,
+      "sha256": "44028a7fbfabd150b16b45a9f2c91c9536aee235819908d025ed80b872b25333"
+    },
+    "train_15_02": {
+      "success": true,
+      "tip_mm": 7.05300283957732e-05,
+      "seated_ms": 13237,
+      "sha256": "961adc5142de5e4e4678cd77f64398d64c77523e978a73e818ea477078cfba3f"
+    },
+    "train_15_03": {
+      "success": true,
+      "tip_mm": 0.009057583162680684,
+      "seated_ms": 13237,
+      "sha256": "cfb2ec9e2798de49135ab3e52c99005d8e977ebeb001c559f5194d6b1e6c82f9"
+    },
+    "train_16_01": {
+      "success": true,
+      "tip_mm": 0.008061506398664788,
+      "seated_ms": 13237,
+      "sha256": "9ff4125334a2913d9c7e28cb218f32aa985329c2dffd6061b352c00e66b44154"
+    },
+    "train_16_02": {
+      "success": true,
+      "tip_mm": 0.00598543223419647,
+      "seated_ms": 13237,
+      "sha256": "91afdbd73736ed3bca31e91b0f1227fe4b8e6dae1041addbd5855da305aa7a82"
+    },
+    "train_16_03": {
+      "success": true,
+      "tip_mm": 7.439950274217728e-05,
+      "seated_ms": 13237,
+      "sha256": "a31245c99f943bebfdc5de46d72c01b6f2bf5cbf8e052b540ed35349014b54c1"
+    },
+    "train_17_00": {
+      "success": true,
+      "tip_mm": 0.011274151492815123,
+      "seated_ms": 13237,
+      "sha256": "e8003c4c6c220629e1212735e6de51f5ba9f72a228d6a978dadf2a9c709aac69"
+    },
+    "train_17_01": {
+      "success": true,
+      "tip_mm": 0.007595727607057406,
+      "seated_ms": 13237,
+      "sha256": "1074d1dc541843aba5189692fb972ef7c80e660ca3cd71557173c85a400d4060"
+    },
+    "train_17_02": {
+      "success": true,
+      "tip_mm": 0.005652029263992924,
+      "seated_ms": 13237,
+      "sha256": "d2f974a65ec28ac57427c736c33cbe7ffacf4b2a1cc8e9f9cc21982057b67f05"
+    },
+    "train_17_03": {
+      "success": true,
+      "tip_mm": 0.00010879416605839828,
+      "seated_ms": 13237,
+      "sha256": "8997e1955972475ccbaba4e7479a1919d341718a4537108e1ce380b9a7908ab8"
+    },
+    "train_18_01": {
+      "success": true,
+      "tip_mm": 0.004419642605642147,
+      "seated_ms": 13237,
+      "sha256": "1c0ed0ebb9be6465f13226f3853cdf6024c956049b80384115935312c362ce34"
+    },
+    "train_18_02": {
+      "success": true,
+      "tip_mm": 0.006272267037189025,
+      "seated_ms": 13237,
+      "sha256": "dd1a644f5c1bdceb5e851ef21926b54f2b752e6860625d5967f2eb6b630b9e1f"
+    },
+    "train_18_03": {
+      "success": true,
+      "tip_mm": 0.006463672770498665,
+      "seated_ms": 13237,
+      "sha256": "d989afac1c5e689aaf1389cf46e98abeacace8891c8aa6d53c5f85e715510382"
+    },
+    "train_19_00": {
+      "success": true,
+      "tip_mm": 0.008412810795479822,
+      "seated_ms": 13237,
+      "sha256": "8a871a59af284ef0ba8179c0bd386847aa290e5fa09b90de309dd44c2607367d"
+    },
+    "train_19_01": {
+      "success": true,
+      "tip_mm": 0.005978492524494672,
+      "seated_ms": 13237,
+      "sha256": "93d530e9f4546dce26ef094bb947f6139cbc2bddde49a09f5dbd98a98197d352"
+    },
+    "train_19_02": {
+      "success": true,
+      "tip_mm": 0.007972034758110516,
+      "seated_ms": 13237,
+      "sha256": "038fc4e216a55a67bd8d73e52670c8077a03d75de929267c2cb9b8b83510d649"
+    },
+    "train_19_03": {
+      "success": true,
+      "tip_mm": 0.0060553542686253405,
+      "seated_ms": 13237,
+      "sha256": "0e2557b4e434782dc4ef41a5c331e17ae23b3e6ee220201fcc87e5430fa3376e"
+    },
+    "train_20_01": {
+      "success": true,
+      "tip_mm": 0.03561034817831206,
+      "seated_ms": 13237,
+      "sha256": "83db6a04469691a0a831a778dce09a73d8c811fad4984fb1eb9333e89621c6da"
+    },
+    "train_20_02": {
+      "success": true,
+      "tip_mm": 0.00689013893644501,
+      "seated_ms": 13237,
+      "sha256": "fbdf8e44dae78378815524e74006576b93e6a936695c309c1f739b0d89835e67"
+    },
+    "train_20_03": {
+      "success": true,
+      "tip_mm": 0.0051352577107660145,
+      "seated_ms": 13237,
+      "sha256": "8dbe8f92b352e6c915f2b79b78d5ac1072be3b820dbcdac31de84855480c394e"
+    },
+    "train_21_00": {
+      "success": true,
+      "tip_mm": 0.004924228955756814,
+      "seated_ms": 13237,
+      "sha256": "4c3a675498731b1392f2395661866c4d818b0eefbcd7bda4a2c4c0aabe9021b4"
+    },
+    "train_21_01": {
+      "success": true,
+      "tip_mm": 9.721305016949454e-05,
+      "seated_ms": 13237,
+      "sha256": "dee80d6ce0ea822373cd4687baacb2a374646b8d9c3f57741e9c03891bc17132"
+    },
+    "train_21_02": {
+      "success": true,
+      "tip_mm": 0.010531418770868705,
+      "seated_ms": 13237,
+      "sha256": "20dec54cbfc149be6b398ac0c5e0292ed10a4fb3d1ca2d787df9e6ad5d22f765"
+    },
+    "train_21_03": {
+      "success": true,
+      "tip_mm": 0.005861561511649618,
+      "seated_ms": 13237,
+      "sha256": "63c1bdc31ce45c06c4044ff1ce629ea6b64ee875ceb70c1b49375d7e31491d26"
+    },
+    "train_22_00": {
+      "success": true,
+      "tip_mm": 0.004991695617922129,
+      "seated_ms": 13237,
+      "sha256": "dead683724ffe3d1ec59bdbc3b3d8f774a881ab4830c61dc05fcd84b51234cbf"
+    },
+    "train_22_01": {
+      "success": true,
+      "tip_mm": 0.0057976723273858305,
+      "seated_ms": 13237,
+      "sha256": "8bec2d0e28c385ed0d644bcef8b8680025f3d6312d9cf6ea4b0ff78024e6ee04"
+    },
+    "train_22_02": {
+      "success": true,
+      "tip_mm": 0.005787008892842752,
+      "seated_ms": 13237,
+      "sha256": "f1a5ce032acc6c554fcb3965a861554c97c88630c74c5e708acc65004210882e"
+    },
+    "train_22_03": {
+      "success": true,
+      "tip_mm": 0.03308549146158477,
+      "seated_ms": 13237,
+      "sha256": "81201da8b87ad5f256aa5a6214027db10f53eafa8ba160589181cd865b5341f4"
+    },
+    "train_23_00": {
+      "success": true,
+      "tip_mm": 0.006806913915102768,
+      "seated_ms": 13237,
+      "sha256": "9a0c3b992a67f7c4d68fb18fabc49d884f296e30da6a06fde1a65599d869ca56"
+    },
+    "train_23_01": {
+      "success": true,
+      "tip_mm": 0.005991223248545865,
+      "seated_ms": 13237,
+      "sha256": "5fa52e9eee1c6dfff86e1b997f9bddfbd47c58d630fb50c8b34f009010c176b3"
+    },
+    "train_23_02": {
+      "success": true,
+      "tip_mm": 0.007018488778562323,
+      "seated_ms": 13237,
+      "sha256": "d57c92d4213cae8a102611235665fc3070a8c05409a9c2a4dcd69532b52f38a6"
+    },
+    "train_23_03": {
+      "success": true,
+      "tip_mm": 0.006349541977983242,
+      "seated_ms": 13237,
+      "sha256": "1c76132ff562ebb723260b6b25f1bc4ce0a59f642c285d99a45cc37542af28c9"
+    },
+    "train_24_01": {
+      "success": true,
+      "tip_mm": 0.007950268900358163,
+      "seated_ms": 13237,
+      "sha256": "1f3581b39ec854e8634bb364350ec0435c25ce63e408d94bcea573a9aa39a155"
+    },
+    "train_24_02": {
+      "success": true,
+      "tip_mm": 0.00639588858301326,
+      "seated_ms": 13237,
+      "sha256": "557ec2c8a1702f02989f70db9da658dccff9193107b06c119955018c180d1cc6"
+    },
+    "train_24_03": {
+      "success": true,
+      "tip_mm": 0.004308122540926347,
+      "seated_ms": 13237,
+      "sha256": "865ab30ebcafdb75a36cdccec8c87f86681eaf329460c41cb70c068fc261a71e"
+    }
+  }
+}

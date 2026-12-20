@@ -1,0 +1,83 @@
+{
+  "version": "a_v2",
+  "approved": 0,
+  "cp6_ready": false,
+  "optimizer_steps": 0,
+  "reason": "Original A_y at handover remains below the CP5 v1 class floor. Stage-specific diagnostics are not a substitute admission test.",
+  "original_handover_y_recall": {
+    "minus": 0.9032258064516129,
+    "nominal": 0.975,
+    "plus": 0.6666666666666666
+  },
+  "original_parents": 40,
+  "planned": 284,
+  "attempted": 284,
+  "native_ok": 284,
+  "inverse_ok": 284,
+  "failed": [],
+  "original": {
+    "count": 40,
+    "coarse": 33,
+    "centered_without_coarse": 7,
+    "max_duration_ms": 17100,
+    "max_high_error_mm": 0.07456158596265539,
+    "min_open_mm": 85.1176489330514,
+    "max_descent_mm": 0.1424149655799738,
+    "max_hole_mm": 0.01817888587930057,
+    "max_inverse_hole_mm": 0.01819417604217371,
+    "max_inverse_error": 1.1920928955078125e-07,
+    "geometry_covered": 40,
+    "geometry_correct": 39
+  },
+  "synthetic": {
+    "count": 244,
+    "coarse": 138,
+    "centered_without_coarse": 106,
+    "max_duration_ms": 17100,
+    "max_high_error_mm": 0.08326510921553165,
+    "min_open_mm": 85.11783528833573,
+    "max_descent_mm": 0.14257248438195802,
+    "max_hole_mm": 0.018215598061960273,
+    "max_inverse_hole_mm": 0.018271177091746325,
+    "max_inverse_error": 1.1920928955078125e-07,
+    "geometry_covered": 244,
+    "geometry_correct": 244
+  },
+  "synthetic_parents": 26,
+  "pairs_designed": {
+    "0.5": 26,
+    "1": 26,
+    "2": 22,
+    "4": 18,
+    "6": 12,
+    "8": 5
+  },
+  "pairs_complete": {
+    "0.5": 26,
+    "1": 26,
+    "2": 22,
+    "4": 18,
+    "6": 12,
+    "8": 5
+  },
+  "matched_pairs": 99,
+  "matched_episodes": 264,
+  "query_count": 1632,
+  "reserve_initial": 18,
+  "reserve_post_hoc": 19,
+  "evidence": {
+    "matched/manifest.json": "e091230b7082cdbd27cfd981d5d9b795e9cb43f132d01ac8d9f86960d6cf713c",
+    "matched/anchors.jsonl": "90d2130cdc7a5122df914719a33b460ee0b5b9604bf07a91d161b5410c9e95e6",
+    "observe/matched.json": "a2c3476eb72892fd74bc6b16a30a1d2f941e26c16aa0e77748fda1da74c684f4",
+    "confirmation/budget.json": "e845d77e6902984efc817c3ea9683eec19bec1155f32209d483622cf609c4e2e",
+    "protocol.json": "7d13cd6a16f2f549ef035cd30836be8db22d446f98502322aabc914e1073aed1",
+    "design.jsonl": "76ff34498fd4f43ae73fe4a2b59f8d1b42d9153100ea7ad881e21b46b3a2b700",
+    "attempts.jsonl": "3d9530331d12391896a4fce8d27bf6ff9de646da0e558e3de6c7b18f3c9fffbb",
+    "physical.jsonl": "3d9530331d12391896a4fce8d27bf6ff9de646da0e558e3de6c7b18f3c9fffbb",
+    "dataset/manifest.json": "db92e0120d2c3bb87bad0e2d69be44ddfa7e186c735a39ee73e38e182e9a887d",
+    "dataset/verification.json": "d106e97fd98ffc1d6ee3de5af06568f23eaa4fcf05f6de57c0c3ef814a6bec8b",
+    "observe/results.json": "52de540d03ae849e99aebf3986373506cf847061e77f4b11d7296034e7481f53",
+    "confirmation/results.json": "e1ed206451f66acc85d6dab3c539270634c83bc4ca1908c96bbbadfef49e1934",
+    "act.json": "9211b993339f1c9b05f8fda1e8f701a8c4cc7a26b2be4db3c1a30de515ee321e"
+  }
+}

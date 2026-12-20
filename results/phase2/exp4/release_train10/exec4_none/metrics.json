@@ -1,0 +1,18 @@
+{
+  "kind": "expert_handover",
+  "autonomous": false,
+  "handover_ms": 11100,
+  "forecast_history_ticks": 20,
+  "subset": "release_train10",
+  "checkpoint": "bc77671ff234f5040190507bc65d4587b62acee1a9f209c38ad3a97e9d9dd5e6",
+  "execute": 4,
+  "ensemble": "none",
+  "exact_replays": 10,
+  "reached": {
+    "release": 9,
+    "retreat": 8,
+    "staged": 8,
+    "strict": 0
+  },
+  "trials_sha256": "fe7f8df8a5732229eecb8e42f76513a1a5d4a09eb8048cf1c2c88a1baff7540f"
+}

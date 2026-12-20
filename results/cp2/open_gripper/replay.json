@@ -1,0 +1,10 @@
+[
+  {
+    "trial": "case_01",
+    "actions": 94,
+    "states": 95,
+    "max_abs_qpos_error": 0.0,
+    "max_abs_qvel_error": 0.0,
+    "rgb_pairs": 94
+  }
+]

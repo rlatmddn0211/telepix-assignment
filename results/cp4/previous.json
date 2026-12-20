@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "completed_utc": "2026-12-18T02:59:16+00:00",
+  "rerun": ".venv/bin/python -m tools.verify_previous",
+  "script_sha256": "aa679a2860fddb1a7bd198788b8ffb55698c9d3fa1f64846d79b02947ee8064a",
+  "input": "outputs/cp3/v1",
+  "output": "outputs/cp4_verify/previous",
+  "commands": [
+    {
+      "command": ".venv/bin/python -m telepix.validate --output outputs/cp4_verify/previous/checks.json",
+      "seconds": 2.0
+    },
+    {
+      "command": ".venv/bin/python -m telepix.validate_cp2 --out outputs/cp4_verify/previous/cp2",
+      "seconds": 23.19
+    },
+    {
+      "command": ".venv/bin/python -m telepix.replay_cp2 outputs/cp4_verify/previous/cp2 --rgb",
+      "seconds": 12.56
+    },
+    {
+      "command": ".venv/bin/python -m telepix.validate_cp2 --out outputs/cp4_verify/previous/cp2/open_gripper --open-gripper",
+      "seconds": 1.32
+    },
+    {
+      "command": ".venv/bin/python -m telepix.replay_cp2 outputs/cp4_verify/previous/cp2/open_gripper --rgb",
+      "seconds": 1.21
+    },
+    {
+      "command": ".venv-act/bin/python -m telepix.cp3_dataset verify outputs/cp4_verify/previous/cp3 train10",
+      "seconds": 8.78
+    },
+    {
+      "command": ".venv-act/bin/python -m telepix.cp3_dataset verify outputs/cp4_verify/previous/cp3 train100",
+      "seconds": 79.05
+    },
+    {
+      "command": ".venv-act/bin/python -m telepix.act_smoke outputs/cp4_verify/previous/cp3/train10 --out outputs/cp4_verify/previous/cp3/reports/train10_act.json",
+      "seconds": 4.92
+    },
+    {
+      "command": ".venv-act/bin/python -m telepix.act_smoke outputs/cp4_verify/previous/cp3/train100 --out outputs/cp4_verify/previous/cp3/reports/train100_act.json",
+      "seconds": 4.78
+    },
+    {
+      "command": ".venv/bin/python -m telepix.cp3_physics outputs/cp4_verify/previous/cp3 train10 --jobs 4",
+      "seconds": 10.6
+    },
+    {
+      "command": ".venv/bin/python -m telepix.cp3_physics outputs/cp4_verify/previous/cp3 train100 --jobs 4",
+      "seconds": 84.96
+    }
+  ],
+  "internal_checks": [
+    "raw_physics(4)",
+    "camera_check()"
+  ],
+  "cp1": {
+    "result": "PASS",
+    "sha256": "3cbc791d856d61853793e97d8d35f21b45c0c5945dfc046f65ea0833d907cdc2",
+    "identical_to_reference": true,
+    "poses": 18,
+    "max_tcp_drift_mm": 0.0001627604452200798,
+    "unexpected_contacts": 0
+  },
+  "cp2": {
+    "expert": {
+      "attempts": 10,
+      "successes": 10,
+      "failures": [],
+      "max_duration_s": 13.9,
+      "states": 2790,
+      "rgb_pairs": 2780,
+      "max_qpos_error": 0.0,
+      "max_qvel_error": 0.0,
+      "json_and_npz_match": true
+    },
+    "negative_control": {
+      "attempts": 1,
+      "successes": 0,
+      "failures": [
+        "grasp_failed"
+      ],
+      "max_duration_s": 4.7,
+      "states": 95,
+      "rgb_pairs": 94,
+      "max_qpos_error": 0.0,
+      "max_qvel_error": 0.0,
+      "json_and_npz_match": true
+    }
+  },
+  "cp3": {
+    "raw": {
+      "dev": {
+        "episodes": 50,
+        "verified_events": 50,
+        "verified_files": 200,
+        "actions": 13900,
+        "states": 13950,
+        "max_qpos_error": 0.0,
+        "max_qvel_error": 0.0,
+        "render_check": {
+          "rgb_pairs": 1950,
+          "max_rgb_delta": 1
+        },
+        "audit_hashes_matched": 50
+      },
+      "train": {
+        "episodes": 100,
+        "verified_events": 100,
+        "verified_files": 400,
+        "actions": 27800,
+        "states": 27900,
+        "max_qpos_error": 0.0,
+        "max_qvel_error": 0.0,
+        "render_check": {
+          "rgb_pairs": 3900,
+          "max_rgb_delta": 1
+        },
+        "audit_hashes_matched": 100
+      }
+    },
+    "datasets": {
+      "train10": {
+        "episodes": 10,
+        "rows": 2720,
+        "images": 5440,
+        "dataset_checksums_matched": 7,
+        "rows_images_and_metadata_identical": true,
+        "float32_successes": 10,
+        "float32_max_tip_error_mm": 0.007744254036468884,
+        "float32_report_identical": true,
+        "act": {
+          "passed": true,
+          "device": "cuda",
+          "torch": "2.12.1+cu130",
+          "lerobot": "0.7.1",
+          "loss": 83.06452941894531,
+          "parameter_gradient_norm": 1133.30224609375,
+          "nonzero_padded_gradients": 0,
+          "chunk_shape": [
+            1,
+            20,
+            7
+          ],
+          "actions_after_reset": 4,
+          "optimizer_steps": 0
+        },
+        "act_structure_matches": true,
+        "act_loss_abs_change": 0.0
+      },
+      "train100": {
+        "episodes": 100,
+        "rows": 27200,
+        "images": 54400,
+        "dataset_checksums_matched": 17,
+        "rows_images_and_metadata_identical": true,
+        "float32_successes": 100,
+        "float32_max_tip_error_mm": 0.03561034817831206,
+        "float32_report_identical": true,
+        "act": {
+          "passed": true,
+          "device": "cuda",
+          "torch": "2.12.1+cu130",
+          "lerobot": "0.7.1",
+          "loss": 83.04439544677734,
+          "parameter_gradient_norm": 1133.850341796875,
+          "nonzero_padded_gradients": 0,
+          "chunk_shape": [
+            1,
+            20,
+            7
+          ],
+          "actions_after_reset": 4,
+          "optimizer_steps": 0
+        },
+        "act_structure_matches": true,
+        "act_loss_abs_change": 0.0
+      }
+    },
+    "collection_lists_opened": [
+      "dev",
+      "train"
+    ],
+    "new_expert_or_policy_trials": 0,
+    "subset_overlap": 10
+  }
+}

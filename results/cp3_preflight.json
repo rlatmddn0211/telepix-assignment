@@ -1,0 +1,206 @@
+{
+  "numpy": "2.3.5",
+  "mujoco": "3.3.0",
+  "split_dry_run": {
+    "seed": 20261218,
+    "counts": {
+      "test": 100,
+      "val": 50,
+      "dev": 50,
+      "train": 500
+    },
+    "excluded_lattice": 25,
+    "min_distance_mm": 3.100451902545821,
+    "max_draws_for_one_point": 343,
+    "proposed_list_sha256": "97c9c4393de8426f46f310cb325d07d9c56297749d8f7a6b1407cfda48f8870d"
+  },
+  "case_01_hold": {
+    "raw_indices": [
+      130,
+      138
+    ],
+    "equal_float32_state": true,
+    "max_arm_difference_1s_earlier_rad": 0.040241122245788574,
+    "max_chunk_difference_rad": 0.1105798115507953,
+    "mean_abs_rgb_difference_0_to_255": {
+      "external": 0.00019097222222222223,
+      "wrist": 0.003806423611111111
+    }
+  },
+  "camera_ranges": {
+    "approach/external": {
+      "peg_px": [
+        1024,
+        1559
+      ],
+      "peg_margin_px": [
+        13,
+        73
+      ],
+      "socket_px": [
+        1475,
+        1482
+      ]
+    },
+    "approach/wrist": {
+      "peg_px": [
+        385,
+        466
+      ],
+      "peg_margin_px": [
+        65,
+        93
+      ],
+      "socket_px": [
+        1881,
+        1886
+      ]
+    },
+    "grasp/external": {
+      "peg_px": [
+        575,
+        795
+      ],
+      "socket_px": [
+        1475,
+        1482
+      ]
+    },
+    "grasp/wrist": {
+      "peg_px": [
+        3606,
+        3609
+      ],
+      "socket_px": [
+        7,
+        8
+      ]
+    },
+    "insert/external": {
+      "peg_px": [
+        670,
+        670
+      ],
+      "socket_px": [
+        1344,
+        1344
+      ]
+    },
+    "insert/wrist": {
+      "peg_px": [
+        3599,
+        3606
+      ],
+      "socket_px": [
+        3269,
+        3275
+      ]
+    },
+    "release/external": {
+      "peg_px": [
+        511,
+        512
+      ],
+      "socket_px": [
+        1076,
+        1076
+      ]
+    },
+    "release/wrist": {
+      "peg_px": [
+        3423,
+        3430
+      ],
+      "socket_px": [
+        3273,
+        3281
+      ]
+    }
+  },
+  "cp2": {
+    "episodes": 10,
+    "init_commands": 6,
+    "policy_rows": 2720,
+    "rgb_bytes_uint8": 1253376000,
+    "max_float32_rounding_by_axis": [
+      1.4860283947815134e-08,
+      2.8820524744510578e-08,
+      1.179820081631533e-07,
+      1.1920135412069044e-07,
+      5.927362245472523e-08,
+      1.4860165264973801e-08,
+      1.907348634588857e-08
+    ],
+    "action_std_by_axis": [
+      0.21248365711732214,
+      0.07808529101509344,
+      0.08846175783686733,
+      7.289148622775742e-05,
+      0.11274790138338898,
+      0.21248278376841034,
+      0.24827541882073859
+    ],
+    "float32_replays": {
+      "case_01": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.006120275291508067
+      },
+      "case_02": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.0046829454385146525
+      },
+      "case_03": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.00374422560925177
+      },
+      "case_04": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.004942950470019782
+      },
+      "case_05": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.028328652941774935
+      },
+      "case_06": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.005819925167286122
+      },
+      "case_07": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.01649201164812488
+      },
+      "case_08": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.012295254682325807
+      },
+      "case_09": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.0035287477351415232
+      },
+      "case_10": {
+        "success": true,
+        "failure": null,
+        "last_time_s": 13.9,
+        "max_tip_error_mm": 0.011261490223165563
+      }
+    }
+  }
+}

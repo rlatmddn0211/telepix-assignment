@@ -1,0 +1,301 @@
+experiment,mode_or_step,placement,terminal,reason,contact,stand_bilateral_max_ms,grasp_ms,lift_ms,hold_ms,transfer_ms,seat_ms,peak_lift_mm,min_tcp_above_center_mm,max_target_progress_after_hold_pct,min_xy_distance_after_hold_mm,min_worst_hole_after_hold_mm,terminal_ms
+4,exec1_all_exp,val_01_00,no_grasp,lifted without 100 ms of bilateral contact,1,38,,,,,,0.1015,5.0216,,,,4174
+4,exec1_all_exp,val_02_00,no_grasp,lifted without 100 ms of bilateral contact,1,67,,,,,,0.1001,5.0412,,,,4213
+4,exec1_all_exp,val_03_00,no_grasp,lifted without 100 ms of bilateral contact,1,74,,,,,,0.1036,5.0534,,,,4224
+4,exec1_all_exp,val_04_00,slip,lost bilateral load before seating,1,107,4393,5229,6228,6228,,63.539,5.0994,91.836,20.602,20.614,10420
+4,exec1_all_exp,val_05_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.2838,,,,3768
+4,exec1_all_exp,val_07_00,no_grasp,lifted without 100 ms of bilateral contact,1,66,,,,,,0.1137,5.0028,,,,4213
+4,exec1_all_exp,val_08_00,no_grasp,lifted without 100 ms of bilateral contact,1,87,,,,,,0.1039,5.1054,,,,4225
+4,exec1_all_exp,val_09_00,no_grasp,lifted without 100 ms of bilateral contact,1,69,,,,,,0.1048,5.0715,,,,4225
+4,exec1_all_exp,val_10_00,no_grasp,lifted without 100 ms of bilateral contact,1,81,,,,,,0.1027,5.0869,,,,4224
+4,exec1_all_exp,val_11_00,no_grasp,lifted without 100 ms of bilateral contact,1,88,,,,,,0.1009,5.0709,,,,4295
+4,exec1_all_exp,val_13_00,slip,lost bilateral load before seating,1,220,4234,5272,6271,6271,,63.5457,5.0884,32.924,161.89,161.891,8006
+4,exec1_all_exp,val_14_00,slip,lost bilateral load before seating,1,217,4246,5281,6280,6280,,63.6235,5.1111,58.076,100.725,100.729,10053
+4,exec1_all_exp,val_15_00,slip,lost bilateral load before seating,1,163,4399,5252,6251,6251,,63.422,5.1384,94.301,14.097,14.118,9555
+4,exec1_all_exp,val_16_00,slip,lost bilateral load before seating,1,366,4231,5378,6377,6377,,63.3479,5.0527,95.659,10.704,11.15,9855
+4,exec1_all_exp,val_17_00,slip,lost bilateral load before seating,1,172,4238,5208,6207,6207,,63.6874,5.0834,79.649,48.573,48.584,8653
+4,exec1_all_exp,val_19_00,unstable_seat,missing seat,1,354,4260,5358,6357,6357,,63.9724,5.0696,28.492,167.908,167.913,18000
+4,exec1_all_exp,val_20_00,drop,returned to the initial stand,1,235,4233,,,,,0.0069,5.0389,,,,4370
+4,exec1_all_exp,val_21_00,no_grasp,lifted without 100 ms of bilateral contact,1,82,,,,,,0.1032,5.2711,,,,4263
+4,exec1_all_exp,val_22_00,slip,lost bilateral load before seating,1,120,4233,5170,6169,6169,,63.6717,5.1717,65.325,80.932,81.108,8404
+4,exec1_all_exp,val_23_00,slip,lost bilateral load before seating,1,130,4223,5173,6172,6172,,63.7185,5.1995,74.491,59.85,59.906,8415
+4,exec1_gripper_exp,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_gripper_exp,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_gripper_exp,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.6523,,,,18000
+4,exec1_gripper_exp,val_04_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_gripper_exp,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,10.9232,,,,18000
+4,exec1_gripper_exp,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,13.3382,,,,18000
+4,exec1_gripper_exp,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.838,,,,18000
+4,exec1_gripper_exp,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.667,,,,18000
+4,exec1_gripper_exp,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,6.6429,,,,18000
+4,exec1_gripper_exp,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_gripper_exp,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.497,,,,18000
+4,exec1_gripper_exp,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,227.9928,,,,18000
+4,exec1_gripper_exp,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.8051,,,,18000
+4,exec1_gripper_exp,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_gripper_exp,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_gripper_exp,val_19_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.8982,,,,18000
+4,exec1_gripper_exp,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.8106,,,,18000
+4,exec1_gripper_exp,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.6493,,,,18000
+4,exec1_gripper_exp,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.8021,,,,18000
+4,exec1_gripper_exp,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_none,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_none,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_none,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.9756,,,,18000
+4,exec1_none,val_04_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_none,val_05_00,collision,left_pad1 / support,0,0,,,,,,0.0,-0.7551,,,,2261
+4,exec1_none,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.5733,,,,18000
+4,exec1_none,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.7262,,,,18000
+4,exec1_none,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.5299,,,,18000
+4,exec1_none,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,-5.5583,,,,18000
+4,exec1_none,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_none,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.3972,,,,18000
+4,exec1_none,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.8207,,,,18000
+4,exec1_none,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.793,,,,18000
+4,exec1_none,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.9498,,,,18000
+4,exec1_none,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.9357,,,,18000
+4,exec1_none,val_19_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec1_none,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.7446,,,,18000
+4,exec1_none,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.659,,,,18000
+4,exec1_none,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,228.6828,,,,18000
+4,exec1_none,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,232.7416,,,,18000
+4,exec4_gripper_pair,val_01_00,no_grasp,lifted without 100 ms of bilateral contact,1,5,,,,,,0.1013,4.9791,,,,4546
+4,exec4_gripper_pair,val_02_00,slip,lost bilateral load before seating,1,149,4252,5654,6653,6653,,63.9989,4.9526,18.744,201.491,201.509,8254
+4,exec4_gripper_pair,val_03_00,no_grasp,lifted without 100 ms of bilateral contact,1,96,,,,,,0.1013,4.8964,,,,4126
+4,exec4_gripper_pair,val_04_00,slip,lost bilateral load before seating,1,112,4089,4879,,,,54.3241,4.8407,,,,5165
+4,exec4_gripper_pair,val_05_00,no_grasp,lifted without 100 ms of bilateral contact,1,9,,,,,,0.1007,5.0079,,,,4256
+4,exec4_gripper_pair,val_07_00,no_grasp,lifted without 100 ms of bilateral contact,1,97,,,,,,0.1025,4.9957,,,,4509
+4,exec4_gripper_pair,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,21.7787,,,,18000
+4,exec4_gripper_pair,val_09_00,slip,lost bilateral load before seating,1,106,4295,,,,,8.7162,4.8899,,,,4405
+4,exec4_gripper_pair,val_10_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,6.3963,,,,4034
+4,exec4_gripper_pair,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,40.2538,,,,18000
+4,exec4_gripper_pair,val_13_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3188,,,,3454
+4,exec4_gripper_pair,val_14_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3283,,,,3734
+4,exec4_gripper_pair,val_15_00,unstable_seat,missing seat,1,107,4493,5203,6202,6202,,63.8956,5.0158,17.518,195.164,195.174,18000
+4,exec4_gripper_pair,val_16_00,no_grasp,lifted without 100 ms of bilateral contact,1,2,,,,,,0.104,5.0474,,,,4358
+4,exec4_gripper_pair,val_17_00,no_grasp,lifted without 100 ms of bilateral contact,1,86,,,,,,0.1014,4.8362,,,,4213
+4,exec4_gripper_pair,val_19_00,no_grasp,lifted without 100 ms of bilateral contact,1,94,,,,,,0.1228,4.9376,,,,5509
+4,exec4_gripper_pair,val_20_00,slip,lost bilateral load before seating,1,117,4284,,,,,8.2767,4.9836,,,,4403
+4,exec4_gripper_pair,val_21_00,slip,lost bilateral load before seating,1,104,4697,5245,6244,6244,,63.8027,5.0296,9.862,208.26,208.274,7354
+4,exec4_gripper_pair,val_22_00,slip,lost bilateral load before seating,1,299,4502,5449,,,,50.7218,4.9971,,,,5605
+4,exec4_gripper_pair,val_23_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3231,,,,3572
+4,exec4_none,val_01_00,slip,lost bilateral load before seating,1,110,4496,5327,6326,6326,,63.8711,4.9354,45.113,136.902,136.924,6953
+4,exec4_none,val_02_00,drop,returned to the initial stand,1,156,4247,,,,,1.2076,4.9538,,,,4423
+4,exec4_none,val_03_00,no_grasp,lifted without 100 ms of bilateral contact,1,91,,,,,,0.1153,4.888,,,,4308
+4,exec4_none,val_04_00,no_grasp,lifted without 100 ms of bilateral contact,1,69,,,,,,0.1203,4.9747,,,,3908
+4,exec4_none,val_05_00,no_grasp,lifted without 100 ms of bilateral contact,1,1,,,,,,0.1022,5.0086,,,,4147
+4,exec4_none,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,5.4202,,,,18000
+4,exec4_none,val_08_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.5101,,,,9032
+4,exec4_none,val_09_00,slip,lost bilateral load before seating,1,158,4251,,,,,46.9857,4.9629,,,,5204
+4,exec4_none,val_10_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.4328,,,,5276
+4,exec4_none,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,40.7403,,,,18000
+4,exec4_none,val_13_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3477,,,,3668
+4,exec4_none,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,23.3617,,,,18000
+4,exec4_none,val_15_00,slip,lost bilateral load before seating,1,100,4301,,,,,2.6704,4.9534,,,,4355
+4,exec4_none,val_16_00,no_grasp,lifted without 100 ms of bilateral contact,1,4,,,,,,0.1014,5.054,,,,4374
+4,exec4_none,val_17_00,no_grasp,lifted without 100 ms of bilateral contact,1,93,,,,,,0.1026,4.9775,,,,3925
+4,exec4_none,val_19_00,no_grasp,lifted without 100 ms of bilateral contact,1,77,,,,,,0.1247,4.9462,,,,6509
+4,exec4_none,val_20_00,slip,lost bilateral load before seating,1,130,4271,,,,,2.0946,4.9904,,,,4347
+4,exec4_none,val_21_00,slip,lost bilateral load before seating,1,108,4494,,,,,14.9304,5.0242,,,,4941
+4,exec4_none,val_22_00,slip,lost bilateral load before seating,1,111,4490,,,,,45.7124,5.0605,,,,5153
+4,exec4_none,val_23_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3269,,,,3575
+5,205000,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.2639,,,,18000
+5,205000,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.5182,,,,18000
+5,205000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.6077,,,,18000
+5,205000,val_04_00,no_grasp,missing grasp,0,0,,,,,,0.0,55.8627,,,,18000
+5,205000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,64.0597,,,,18000
+5,205000,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,52.9746,,,,18000
+5,205000,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,39.5341,,,,18000
+5,205000,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,46.8547,,,,18000
+5,205000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,51.4421,,,,18000
+5,205000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,57.1084,,,,18000
+5,205000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,39.5979,,,,18000
+5,205000,val_14_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3115,,,,3016
+5,205000,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,52.1744,,,,18000
+5,205000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,53.3315,,,,18000
+5,205000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,53.7971,,,,18000
+5,205000,val_19_00,no_grasp,missing grasp,0,0,,,,,,0.0,56.246,,,,18000
+5,205000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,52.5457,,,,18000
+5,205000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,61.765,,,,18000
+5,205000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,58.0658,,,,18000
+5,205000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,44.1069,,,,18000
+5,210000,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,60.6174,,,,18000
+5,210000,val_02_00,no_grasp,lifted without 100 ms of bilateral contact,1,70,,,,,,0.1247,4.8205,,,,4708
+5,210000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,61.7073,,,,18000
+5,210000,val_04_00,no_grasp,missing grasp,0,0,,,,,,0.0,54.4354,,,,18000
+5,210000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.346,,,,18000
+5,210000,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,13.5145,,,,18000
+5,210000,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.7692,,,,18000
+5,210000,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,65.4325,,,,18000
+5,210000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,62.4844,,,,18000
+5,210000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.7581,,,,18000
+5,210000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.1405,,,,18000
+5,210000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,65.8566,,,,18000
+5,210000,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.6928,,,,18000
+5,210000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,67.6265,,,,18000
+5,210000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.9493,,,,18000
+5,210000,val_19_00,no_grasp,missing grasp,0,0,,,,,,0.0,65.6195,,,,18000
+5,210000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,63.4687,,,,18000
+5,210000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,64.0032,,,,18000
+5,210000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,64.6311,,,,18000
+5,210000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,65.0804,,,,18000
+5,215000,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,57.486,,,,18000
+5,215000,val_02_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.1796,,,,10350
+5,215000,val_03_00,slip,lost bilateral load before seating,1,129,11071,,,,,2.4691,4.6776,,,,11152
+5,215000,val_04_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3203,,,,17354
+5,215000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,45.8638,,,,18000
+5,215000,val_07_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.1585,,,,5550
+5,215000,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9699,,,,18000
+5,215000,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,61.6405,,,,18000
+5,215000,val_10_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.338,,,,4152
+5,215000,val_11_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3462,,,,3555
+5,215000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,49.9752,,,,18000
+5,215000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,59.0071,,,,18000
+5,215000,val_15_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3515,,,,6146
+5,215000,val_16_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.8077,,,,3418
+5,215000,val_17_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3352,,,,4941
+5,215000,val_19_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3361,,,,7746
+5,215000,val_20_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3324,,,,8793
+5,215000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,69.2853,,,,18000
+5,215000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.1998,,,,18000
+5,215000,val_23_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3312,,,,8541
+5,220000,val_01_00,slip,lost bilateral load before seating,1,111,4089,,,,,0.7526,4.736,,,,4123
+5,220000,val_02_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3348,,,,5931
+5,220000,val_03_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3374,,,,4243
+5,220000,val_04_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.327,,,,3432
+5,220000,val_05_00,no_grasp,lifted without 100 ms of bilateral contact,1,43,,,,,,0.1027,4.8238,,,,9114
+5,220000,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.7418,,,,18000
+5,220000,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9225,,,,18000
+5,220000,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,69.1951,,,,18000
+5,220000,val_10_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3608,,,,3654
+5,220000,val_11_00,slip,lost bilateral load before seating,1,131,17470,,,,,0.9713,4.6881,,,,17528
+5,220000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.4982,,,,18000
+5,220000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.961,,,,18000
+5,220000,val_15_00,slip,lost bilateral load before seating,1,147,5853,,,,,1.4924,4.7894,,,,5936
+5,220000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,66.9886,,,,18000
+5,220000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.5879,,,,18000
+5,220000,val_19_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3108,,,,8695
+5,220000,val_20_00,no_grasp,lifted without 100 ms of bilateral contact,1,93,,,,,,0.1072,4.9214,,,,9515
+5,220000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,34.5919,,,,18000
+5,220000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.3676,,,,18000
+5,220000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,49.3546,,,,18000
+5,225000,val_01_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3084,,,,5532
+5,225000,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,35.4059,,,,18000
+5,225000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.8548,,,,18000
+5,225000,val_04_00,no_grasp,lifted without 100 ms of bilateral contact,1,77,,,,,,0.1012,5.0158,,,,7766
+5,225000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.7729,,,,18000
+5,225000,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,45.8437,,,,18000
+5,225000,val_08_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3146,,,,7168
+5,225000,val_09_00,collision,left_pad1 / pcb,1,0,,,,,,0.0118,4.6919,,,,9308
+5,225000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9004,,,,18000
+5,225000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.8486,,,,18000
+5,225000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,48.48,,,,18000
+5,225000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,39.3873,,,,18000
+5,225000,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.875,,,,18000
+5,225000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9117,,,,18000
+5,225000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,36.2104,,,,18000
+5,225000,val_19_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.7213,,,,13376
+5,225000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.3371,,,,18000
+5,225000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,65.7576,,,,18000
+5,225000,val_22_00,drop,returned to the initial stand,1,107,9094,,,,,1.5722,4.9468,,,,9233
+5,225000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,26.9066,,,,18000
+5,230000,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.3331,,,,18000
+5,230000,val_02_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3185,,,,10654
+5,230000,val_03_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3124,,,,10908
+5,230000,val_04_00,no_grasp,missing grasp,0,0,,,,,,0.0,58.1076,,,,18000
+5,230000,val_05_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.4827,,,,7731
+5,230000,val_07_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.5928,,,,17267
+5,230000,val_08_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3133,,,,4884
+5,230000,val_09_00,drop,returned to the initial stand,1,143,7660,,,,,1.2041,4.6128,,,,7829
+5,230000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,66.6206,,,,18000
+5,230000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,40.8026,,,,18000
+5,230000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,45.7201,,,,18000
+5,230000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,23.058,,,,18000
+5,230000,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,46.4456,,,,18000
+5,230000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,64.7333,,,,18000
+5,230000,val_17_00,collision,right_pad1 / support,1,0,,,,,,0.0,4.1213,,,,16296
+5,230000,val_19_00,no_grasp,lifted without 100 ms of bilateral contact,1,26,,,,,,0.1174,4.6136,,,,5512
+5,230000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,29.3081,,,,18000
+5,230000,val_21_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,6.1387,,,,8102
+5,230000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,46.7771,,,,18000
+5,230000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,30.0319,,,,18000
+5,235000,val_01_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3091,,,,10796
+5,235000,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9293,,,,18000
+5,235000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,66.0445,,,,18000
+5,235000,val_04_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.4489,,,,7051
+5,235000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.7213,,,,18000
+5,235000,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,54.7516,,,,18000
+5,235000,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9579,,,,18000
+5,235000,val_09_00,slip,lost bilateral load before seating,1,146,6854,,,,,3.1265,4.5832,,,,6981
+5,235000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,69.0202,,,,18000
+5,235000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,59.4473,,,,18000
+5,235000,val_13_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3316,,,,6013
+5,235000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,45.567,,,,18000
+5,235000,val_15_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3728,,,,15351
+5,235000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.9386,,,,18000
+5,235000,val_17_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3167,,,,4348
+5,235000,val_19_00,slip,lost bilateral load before seating,1,150,6250,,,,,2.1391,4.63,,,,6347
+5,235000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,27.4989,,,,18000
+5,235000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,6.3512,,,,18000
+5,235000,val_22_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3508,,,,10013
+5,235000,val_23_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3055,,,,10245
+5,240000,val_01_00,no_grasp,lifted without 100 ms of bilateral contact,1,33,,,,,,0.1091,4.9803,,,,7513
+5,240000,val_02_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.4161,,,,7374
+5,240000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.5411,,,,18000
+5,240000,val_04_00,collision,left_pad1 / pcb,1,0,,,,,,0.0062,4.9651,,,,5977
+5,240000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,67.2007,,,,18000
+5,240000,val_07_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3567,,,,4036
+5,240000,val_08_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.4685,,,,4577
+5,240000,val_09_00,collision,left_pad1 / pcb,1,0,,,,,,0.0098,4.8501,,,,3459
+5,240000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,53.1924,,,,18000
+5,240000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,56.1544,,,,18000
+5,240000,val_13_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3412,,,,5856
+5,240000,val_14_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.4626,,,,10059
+5,240000,val_15_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.4356,,,,6917
+5,240000,val_16_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.365,,,,7572
+5,240000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,67.0973,,,,18000
+5,240000,val_19_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3013,,,,9455
+5,240000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,53.6519,,,,18000
+5,240000,val_21_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3644,,,,6609
+5,240000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,38.1051,,,,18000
+5,240000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,5.0299,,,,18000
+5,245000,val_01_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3565,,,,4769
+5,245000,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,61.3126,,,,18000
+5,245000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.7664,,,,18000
+5,245000,val_04_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3377,,,,3173
+5,245000,val_05_00,no_grasp,lifted without 100 ms of bilateral contact,1,62,,,,,,0.1157,4.7765,,,,9709
+5,245000,val_07_00,no_grasp,missing grasp,0,0,,,,,,0.0,67.8771,,,,18000
+5,245000,val_08_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.773,,,,18000
+5,245000,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.6862,,,,18000
+5,245000,val_10_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3734,,,,11760
+5,245000,val_11_00,collision,right_pad1 / pcb,1,0,,,,,,0.0,5.3507,,,,9146
+5,245000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.823,,,,18000
+5,245000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.7783,,,,18000
+5,245000,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,17.3829,,,,18000
+5,245000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,51.5726,,,,18000
+5,245000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,16.2986,,,,18000
+5,245000,val_19_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.736,,,,18000
+5,245000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,7.425,,,,18000
+5,245000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,12.0416,,,,18000
+5,245000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,40.9999,,,,18000
+5,245000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,67.5542,,,,18000
+5,250000,val_01_00,no_grasp,missing grasp,0,0,,,,,,0.0,34.8751,,,,18000
+5,250000,val_02_00,no_grasp,missing grasp,0,0,,,,,,0.0,56.9245,,,,18000
+5,250000,val_03_00,no_grasp,missing grasp,0,0,,,,,,0.0,66.2782,,,,18000
+5,250000,val_04_00,no_grasp,missing grasp,0,0,,,,,,0.0,47.8046,,,,18000
+5,250000,val_05_00,no_grasp,missing grasp,0,0,,,,,,0.0,34.859,,,,18000
+5,250000,val_07_00,no_grasp,lifted without 100 ms of bilateral contact,1,89,,,,,,0.1215,4.8486,,,,4110
+5,250000,val_08_00,collision,left_pad1 / pcb,1,0,,,,,,0.0,5.3248,,,,5534
+5,250000,val_09_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.8874,,,,18000
+5,250000,val_10_00,no_grasp,missing grasp,0,0,,,,,,0.0,53.6972,,,,18000
+5,250000,val_11_00,no_grasp,missing grasp,0,0,,,,,,0.0,39.5108,,,,18000
+5,250000,val_13_00,no_grasp,missing grasp,0,0,,,,,,0.0,60.657,,,,18000
+5,250000,val_14_00,no_grasp,missing grasp,0,0,,,,,,0.0,58.0898,,,,18000
+5,250000,val_15_00,no_grasp,missing grasp,0,0,,,,,,0.0,50.3904,,,,18000
+5,250000,val_16_00,no_grasp,missing grasp,0,0,,,,,,0.0,53.8314,,,,18000
+5,250000,val_17_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.2753,,,,18000
+5,250000,val_19_00,no_grasp,missing grasp,0,0,,,,,,0.0,50.7673,,,,18000
+5,250000,val_20_00,no_grasp,missing grasp,0,0,,,,,,0.0,54.5709,,,,18000
+5,250000,val_21_00,no_grasp,missing grasp,0,0,,,,,,0.0,68.4379,,,,18000
+5,250000,val_22_00,no_grasp,missing grasp,0,0,,,,,,0.0,62.5907,,,,18000
+5,250000,val_23_00,no_grasp,missing grasp,0,0,,,,,,0.0,31.4667,,,,18000

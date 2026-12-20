@@ -1,0 +1,9 @@
+.venv/
+.venv-act/
+__pycache__/
+*.py[cod]
+assets/vendor/
+assets/a0912_2f85.xml
+assets/cp2.xml
+outputs/
+MUJOCO_LOG.TXT

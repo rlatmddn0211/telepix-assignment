@@ -1,0 +1,754 @@
+{
+  "original_sha256": "ec30361a54b46a6ea54ea4a872c073f9950214f0b5c9190e0ae4f919416078e0",
+  "reserve_sha256": "77a00c87a1dbb60ca527fb2f2f09104566ca191547f1c102d93a1fb36e2c0a25",
+  "csv_sha256": "9ef811d9bbc48db52489b952db29569b42effec3264334e730cbd1c961428386",
+  "script_sha256": "2d01fa866d6f5b9fcc76f09e1c69aaeb720d55f77fb88fc29f60caf149f535ea",
+  "summary": {
+    "train_policy": {
+      "n": 40,
+      "positions": [
+        "train_00_00",
+        "train_00_01",
+        "train_01_00",
+        "train_01_01",
+        "train_02_01",
+        "train_03_01",
+        "train_05_00",
+        "train_05_01",
+        "train_06_00",
+        "train_06_01",
+        "train_07_00",
+        "train_07_01",
+        "train_08_01",
+        "train_09_00",
+        "train_09_01",
+        "train_10_00",
+        "train_10_01",
+        "train_11_00",
+        "train_11_01",
+        "train_12_00",
+        "train_12_01",
+        "train_13_00",
+        "train_13_01",
+        "train_14_00",
+        "train_14_01",
+        "train_15_00",
+        "train_15_01",
+        "train_16_00",
+        "train_16_01",
+        "train_17_00",
+        "train_18_00",
+        "train_18_01",
+        "train_19_00",
+        "train_19_01",
+        "train_20_00",
+        "train_20_01",
+        "train_21_00",
+        "train_21_01",
+        "train_22_01",
+        "train_24_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9493314567206192,
+        "median_color_iou": 0.9658240831384386,
+        "median_visible_pixels": 4715.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2840,
+          "median_shift_px": 3.27174231945631,
+          "subpixel": 9
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2840,
+          "median_shift_px": 5.534240420010583,
+          "subpixel": 4
+        },
+        "both_subpixel": 4
+      },
+      "external": {
+        "min_color_iou": 0.9225847728726807,
+        "median_color_iou": 0.9389695723895457,
+        "median_visible_pixels": 1716.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2840,
+          "median_shift_px": 4.052343326666487,
+          "subpixel": 9
+        },
+        "plus": {
+          "median_joint_samples": 67.0,
+          "min_joint_samples": 24,
+          "total_joint_samples": 2365,
+          "median_shift_px": 3.51338027220328,
+          "subpixel": 9
+        },
+        "both_subpixel": 9
+      }
+    },
+    "train_policy_correct": {
+      "n": 34,
+      "positions": [
+        "train_00_00",
+        "train_00_01",
+        "train_01_00",
+        "train_01_01",
+        "train_03_01",
+        "train_05_01",
+        "train_06_00",
+        "train_06_01",
+        "train_07_00",
+        "train_07_01",
+        "train_08_01",
+        "train_09_00",
+        "train_09_01",
+        "train_10_00",
+        "train_10_01",
+        "train_11_00",
+        "train_11_01",
+        "train_12_00",
+        "train_12_01",
+        "train_13_00",
+        "train_13_01",
+        "train_14_00",
+        "train_14_01",
+        "train_15_01",
+        "train_16_00",
+        "train_16_01",
+        "train_17_00",
+        "train_18_00",
+        "train_18_01",
+        "train_19_01",
+        "train_20_00",
+        "train_20_01",
+        "train_21_01",
+        "train_22_01"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9493314567206192,
+        "median_color_iou": 0.9658240831384386,
+        "median_visible_pixels": 4568.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2414,
+          "median_shift_px": 3.4741913984236,
+          "subpixel": 5
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2414,
+          "median_shift_px": 5.839352036628858,
+          "subpixel": 3
+        },
+        "both_subpixel": 3
+      },
+      "external": {
+        "min_color_iou": 0.9225847728726807,
+        "median_color_iou": 0.9393893169313576,
+        "median_visible_pixels": 1752.5,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2414,
+          "median_shift_px": 4.345987170630165,
+          "subpixel": 5
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 24,
+          "total_joint_samples": 2046,
+          "median_shift_px": 3.7669211234381845,
+          "subpixel": 5
+        },
+        "both_subpixel": 5
+      }
+    },
+    "train_policy_missed": {
+      "n": 6,
+      "positions": [
+        "train_02_01",
+        "train_05_00",
+        "train_15_00",
+        "train_19_00",
+        "train_21_00",
+        "train_24_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9542140071222656,
+        "median_color_iou": 0.9730755316232989,
+        "median_visible_pixels": 5599.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 426,
+          "median_shift_px": 0.7306573359638049,
+          "subpixel": 4
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 426,
+          "median_shift_px": 1.2975361708915265,
+          "subpixel": 1
+        },
+        "both_subpixel": 1
+      },
+      "external": {
+        "min_color_iou": 0.9230287859824781,
+        "median_color_iou": 0.9264044525009024,
+        "median_visible_pixels": 1482.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 426,
+          "median_shift_px": 0.8819006537925498,
+          "subpixel": 4
+        },
+        "plus": {
+          "median_joint_samples": 50.5,
+          "min_joint_samples": 49,
+          "total_joint_samples": 319,
+          "median_shift_px": 0.7640669641015403,
+          "subpixel": 4
+        },
+        "both_subpixel": 4
+      }
+    },
+    "train_expert": {
+      "n": 40,
+      "positions": [
+        "train_00_00",
+        "train_00_01",
+        "train_01_00",
+        "train_01_01",
+        "train_02_01",
+        "train_03_01",
+        "train_05_00",
+        "train_05_01",
+        "train_06_00",
+        "train_06_01",
+        "train_07_00",
+        "train_07_01",
+        "train_08_01",
+        "train_09_00",
+        "train_09_01",
+        "train_10_00",
+        "train_10_01",
+        "train_11_00",
+        "train_11_01",
+        "train_12_00",
+        "train_12_01",
+        "train_13_00",
+        "train_13_01",
+        "train_14_00",
+        "train_14_01",
+        "train_15_00",
+        "train_15_01",
+        "train_16_00",
+        "train_16_01",
+        "train_17_00",
+        "train_18_00",
+        "train_18_01",
+        "train_19_00",
+        "train_19_01",
+        "train_20_00",
+        "train_20_01",
+        "train_21_00",
+        "train_21_01",
+        "train_22_01",
+        "train_24_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9534155003133487,
+        "median_color_iou": 0.9687798345742271,
+        "median_visible_pixels": 4832.5,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2840,
+          "median_shift_px": 0.009764068871727094,
+          "subpixel": 40
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2840,
+          "median_shift_px": 0.016325092507508108,
+          "subpixel": 40
+        },
+        "both_subpixel": 40
+      },
+      "external": {
+        "min_color_iou": 0.9198697068403909,
+        "median_color_iou": 0.9366188673647136,
+        "median_visible_pixels": 1665.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2840,
+          "median_shift_px": 0.011941963118760932,
+          "subpixel": 40
+        },
+        "plus": {
+          "median_joint_samples": 59.5,
+          "min_joint_samples": 35,
+          "total_joint_samples": 2419,
+          "median_shift_px": 0.010362356820262007,
+          "subpixel": 40
+        },
+        "both_subpixel": 40
+      }
+    },
+    "train_expert_correct": {
+      "n": 39,
+      "positions": [
+        "train_00_00",
+        "train_00_01",
+        "train_01_00",
+        "train_01_01",
+        "train_02_01",
+        "train_03_01",
+        "train_05_00",
+        "train_05_01",
+        "train_06_00",
+        "train_06_01",
+        "train_07_00",
+        "train_07_01",
+        "train_08_01",
+        "train_09_00",
+        "train_09_01",
+        "train_10_00",
+        "train_10_01",
+        "train_11_00",
+        "train_11_01",
+        "train_12_00",
+        "train_12_01",
+        "train_13_00",
+        "train_13_01",
+        "train_14_00",
+        "train_14_01",
+        "train_15_00",
+        "train_15_01",
+        "train_16_00",
+        "train_16_01",
+        "train_17_00",
+        "train_18_01",
+        "train_19_00",
+        "train_19_01",
+        "train_20_00",
+        "train_20_01",
+        "train_21_00",
+        "train_21_01",
+        "train_22_01",
+        "train_24_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9534155003133487,
+        "median_color_iou": 0.9685506601394452,
+        "median_visible_pixels": 4886.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2769,
+          "median_shift_px": 0.009884824710824412,
+          "subpixel": 39
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2769,
+          "median_shift_px": 0.01652721582327013,
+          "subpixel": 39
+        },
+        "both_subpixel": 39
+      },
+      "external": {
+        "min_color_iou": 0.9198697068403909,
+        "median_color_iou": 0.9364495798319328,
+        "median_visible_pixels": 1645.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 2769,
+          "median_shift_px": 0.011860697322103554,
+          "subpixel": 39
+        },
+        "plus": {
+          "median_joint_samples": 57.0,
+          "min_joint_samples": 35,
+          "total_joint_samples": 2348,
+          "median_shift_px": 0.010295929504059602,
+          "subpixel": 39
+        },
+        "both_subpixel": 39
+      }
+    },
+    "train_expert_missed": {
+      "n": 1,
+      "positions": [
+        "train_18_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9817777777777777,
+        "median_color_iou": 0.9817777777777777,
+        "median_visible_pixels": 4418.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 71,
+          "median_shift_px": 0.009643313032629778,
+          "subpixel": 1
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 71,
+          "median_shift_px": 0.01586128874871258,
+          "subpixel": 1
+        },
+        "both_subpixel": 1
+      },
+      "external": {
+        "min_color_iou": 0.9428873611845584,
+        "median_color_iou": 0.9428873611845584,
+        "median_visible_pixels": 1783.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 71,
+          "median_shift_px": 0.01205542370761735,
+          "subpixel": 1
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 71,
+          "median_shift_px": 0.01043840277160469,
+          "subpixel": 1
+        },
+        "both_subpixel": 1
+      }
+    },
+    "reserve_policy": {
+      "n": 19,
+      "positions": [
+        "reserve_00_00",
+        "reserve_01_00",
+        "reserve_03_00",
+        "reserve_05_00",
+        "reserve_06_00",
+        "reserve_07_00",
+        "reserve_08_00",
+        "reserve_09_00",
+        "reserve_10_00",
+        "reserve_11_00",
+        "reserve_12_00",
+        "reserve_13_00",
+        "reserve_14_00",
+        "reserve_15_00",
+        "reserve_16_00",
+        "reserve_18_00",
+        "reserve_19_00",
+        "reserve_20_00",
+        "reserve_21_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9556878306878307,
+        "median_color_iou": 0.9666335650446872,
+        "median_visible_pixels": 4542.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 2.6235382862970416,
+          "subpixel": 3
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 4.34715207775974,
+          "subpixel": 3
+        },
+        "both_subpixel": 3
+      },
+      "external": {
+        "min_color_iou": 0.9204545454545454,
+        "median_color_iou": 0.937730870712401,
+        "median_visible_pixels": 1703.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 3.2605975230191704,
+          "subpixel": 3
+        },
+        "plus": {
+          "median_joint_samples": 61.0,
+          "min_joint_samples": 38,
+          "total_joint_samples": 1138,
+          "median_shift_px": 2.827907804505347,
+          "subpixel": 3
+        },
+        "both_subpixel": 3
+      }
+    },
+    "reserve_policy_correct": {
+      "n": 17,
+      "positions": [
+        "reserve_01_00",
+        "reserve_03_00",
+        "reserve_05_00",
+        "reserve_06_00",
+        "reserve_07_00",
+        "reserve_08_00",
+        "reserve_09_00",
+        "reserve_10_00",
+        "reserve_11_00",
+        "reserve_12_00",
+        "reserve_13_00",
+        "reserve_14_00",
+        "reserve_15_00",
+        "reserve_16_00",
+        "reserve_18_00",
+        "reserve_19_00",
+        "reserve_20_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9556878306878307,
+        "median_color_iou": 0.9657132032581929,
+        "median_visible_pixels": 4499.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1207,
+          "median_shift_px": 2.6235382862970416,
+          "subpixel": 2
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1207,
+          "median_shift_px": 4.34715207775974,
+          "subpixel": 2
+        },
+        "both_subpixel": 2
+      },
+      "external": {
+        "min_color_iou": 0.9204545454545454,
+        "median_color_iou": 0.9379888268156424,
+        "median_visible_pixels": 1728.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1207,
+          "median_shift_px": 3.2605975230191704,
+          "subpixel": 2
+        },
+        "plus": {
+          "median_joint_samples": 67.0,
+          "min_joint_samples": 38,
+          "total_joint_samples": 1022,
+          "median_shift_px": 2.827907804505347,
+          "subpixel": 2
+        },
+        "both_subpixel": 2
+      }
+    },
+    "reserve_policy_missed": {
+      "n": 2,
+      "positions": [
+        "reserve_00_00",
+        "reserve_21_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.966878773046174,
+        "median_color_iou": 0.9682566311341461,
+        "median_visible_pixels": 5549.5,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 142,
+          "median_shift_px": 1.4849729621498517,
+          "subpixel": 1
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 142,
+          "median_shift_px": 2.571474003649429,
+          "subpixel": 1
+        },
+        "both_subpixel": 1
+      },
+      "external": {
+        "min_color_iou": 0.9279633267845449,
+        "median_color_iou": 0.930273798223733,
+        "median_visible_pixels": 1497.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 142,
+          "median_shift_px": 1.795313911609865,
+          "subpixel": 1
+        },
+        "plus": {
+          "median_joint_samples": 58.0,
+          "min_joint_samples": 55,
+          "total_joint_samples": 116,
+          "median_shift_px": 1.5567947041058667,
+          "subpixel": 1
+        },
+        "both_subpixel": 1
+      }
+    },
+    "reserve_expert": {
+      "n": 19,
+      "positions": [
+        "reserve_00_00",
+        "reserve_01_00",
+        "reserve_03_00",
+        "reserve_05_00",
+        "reserve_06_00",
+        "reserve_07_00",
+        "reserve_08_00",
+        "reserve_09_00",
+        "reserve_10_00",
+        "reserve_11_00",
+        "reserve_12_00",
+        "reserve_13_00",
+        "reserve_14_00",
+        "reserve_15_00",
+        "reserve_16_00",
+        "reserve_18_00",
+        "reserve_19_00",
+        "reserve_20_00",
+        "reserve_21_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9534155003133487,
+        "median_color_iou": 0.9698665518725785,
+        "median_visible_pixels": 4779.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 0.008781666343621144,
+          "subpixel": 19
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 0.014807370626552347,
+          "subpixel": 19
+        },
+        "both_subpixel": 19
+      },
+      "external": {
+        "min_color_iou": 0.9137577002053389,
+        "median_color_iou": 0.9373923032739805,
+        "median_visible_pixels": 1690.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 0.010799117507060361,
+          "subpixel": 19
+        },
+        "plus": {
+          "median_joint_samples": 63.0,
+          "min_joint_samples": 53,
+          "total_joint_samples": 1207,
+          "median_shift_px": 0.009363826226815355,
+          "subpixel": 19
+        },
+        "both_subpixel": 19
+      }
+    },
+    "reserve_expert_correct": {
+      "n": 19,
+      "positions": [
+        "reserve_00_00",
+        "reserve_01_00",
+        "reserve_03_00",
+        "reserve_05_00",
+        "reserve_06_00",
+        "reserve_07_00",
+        "reserve_08_00",
+        "reserve_09_00",
+        "reserve_10_00",
+        "reserve_11_00",
+        "reserve_12_00",
+        "reserve_13_00",
+        "reserve_14_00",
+        "reserve_15_00",
+        "reserve_16_00",
+        "reserve_18_00",
+        "reserve_19_00",
+        "reserve_20_00",
+        "reserve_21_00"
+      ],
+      "wrist": {
+        "min_color_iou": 0.9534155003133487,
+        "median_color_iou": 0.9698665518725785,
+        "median_visible_pixels": 4779.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 0.008781666343621144,
+          "subpixel": 19
+        },
+        "plus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 0.014807370626552347,
+          "subpixel": 19
+        },
+        "both_subpixel": 19
+      },
+      "external": {
+        "min_color_iou": 0.9137577002053389,
+        "median_color_iou": 0.9373923032739805,
+        "median_visible_pixels": 1690.0,
+        "minus": {
+          "median_joint_samples": 71.0,
+          "min_joint_samples": 71,
+          "total_joint_samples": 1349,
+          "median_shift_px": 0.010799117507060361,
+          "subpixel": 19
+        },
+        "plus": {
+          "median_joint_samples": 63.0,
+          "min_joint_samples": 53,
+          "total_joint_samples": 1207,
+          "median_shift_px": 0.009363826226815355,
+          "subpixel": 19
+        },
+        "both_subpixel": 19
+      }
+    },
+    "reserve_expert_missed": {
+      "n": 0,
+      "positions": []
+    }
+  },
+  "training_eligible": false,
+  "updates": 0,
+  "resolution": [
+    320,
+    240
+  ],
+  "samples_per_edge": 71,
+  "edge_inset_mm": 3,
+  "shift": "Ideal projected world Y error of top edge midpoint vs same pose centred only in Y. Magnitude in pixels, even when occluded.",
+  "sample": "At x=-35..35, y=+-47 mm on board top, nearest pixel in frame. Joint means both replayed geom ID and recorded RGB cyan. Not independent pixel counts.",
+  "caveat": "Offline only. Uses camera calibration and ground truth pose. Sensor noise and real-world appearance are not tested."
+}

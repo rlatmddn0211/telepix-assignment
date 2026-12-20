@@ -1,0 +1,22 @@
+{
+  "arm": "recovery",
+  "updated_at": "2026-12-20T11:05:43+00:00",
+  "global_step": 250000,
+  "added": 50000,
+  "target": 250000,
+  "samples": {
+    "normal": 760000,
+    "original": 20000,
+    "minus": 9000,
+    "plus": 9000,
+    "center": 2000
+  },
+  "loss": 0.009054229073226451,
+  "last_loss": 0.007966369390487671,
+  "grad_norm": 1.4664387702941895,
+  "seconds_per_step": 0.26980367001146077,
+  "avg_seconds_per_step": 0.27755322220630946,
+  "peak_gpu_mb": 1974,
+  "sha256": "21edb2135c329cb0b2c461129a8b8300f1457c4064a8ead653e5b3a0ae896bd8",
+  "checkpoint": "outputs/phase2/exp5/recovery/step_250000.pt"
+}

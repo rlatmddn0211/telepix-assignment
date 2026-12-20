@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "check_count": 10,
+  "trials": 200,
+  "index_sha256": "6f4eae9f84f0caa001fbfc57b9c19c146dfda81f666f50d115ab775b4d912b94",
+  "schedule_sha256": "03882ec555f62f0eb6a1bf91769726efeada4b3090b07538c0d08d867ee918ff",
+  "final_selection": null
+}

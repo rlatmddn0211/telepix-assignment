@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "episodes": 10,
+  "max_tip_mm": 0.007744254036468884,
+  "cases": {
+    "train_00_00": {
+      "success": true,
+      "tip_mm": 0.00710976861849087,
+      "seated_ms": 13237,
+      "sha256": "0fb93a592b623a17b5d9377024eb58592a9d173f544f38e3a365d255d424fe78"
+    },
+    "train_04_00": {
+      "success": true,
+      "tip_mm": 0.005840482649282765,
+      "seated_ms": 13237,
+      "sha256": "6e97245e68c1f3127d822e98650143cdcd9f443dd5cc9f0010221022c5d6ae6a"
+    },
+    "train_06_00": {
+      "success": true,
+      "tip_mm": 0.007063511227899082,
+      "seated_ms": 13237,
+      "sha256": "ceb5e74af7cfb9762651b3d1d1cb37aacc8e6c9ed964aab91e3c1aee829dab23"
+    },
+    "train_07_00": {
+      "success": true,
+      "tip_mm": 0.005769229206751886,
+      "seated_ms": 13237,
+      "sha256": "b21b6995502d33b4b71f920473f5408de10b900da570a426716d17af3fdd7939"
+    },
+    "train_12_00": {
+      "success": true,
+      "tip_mm": 0.006721363556098382,
+      "seated_ms": 13237,
+      "sha256": "66fe9d020c0b1404ec1df4b4fc2f08feb8075fea26a088850b3d8fd17b038126"
+    },
+    "train_13_00": {
+      "success": true,
+      "tip_mm": 0.007744254036468884,
+      "seated_ms": 13237,
+      "sha256": "1a53a9183c50ca430a9e21ee8e710aaf258cb38d9c28f40572aaa56e36d35d3b"
+    },
+    "train_16_00": {
+      "success": true,
+      "tip_mm": 0.00011475487545982328,
+      "seated_ms": 13237,
+      "sha256": "f72ac4e5fe794255a57339ee97fad0673ae534e5627acd33127aa4d2669a0b2c"
+    },
+    "train_18_00": {
+      "success": true,
+      "tip_mm": 0.005143214807217509,
+      "seated_ms": 13237,
+      "sha256": "7f980db8ca0f3c24c8978438839351f8a701d1ec776696e41c355b10dcef80cc"
+    },
+    "train_20_00": {
+      "success": true,
+      "tip_mm": 0.004386984667600431,
+      "seated_ms": 13237,
+      "sha256": "cd99d0d65b2d035b4f7004e65ca2438c024b07e87b2bcc92c176746ffe263867"
+    },
+    "train_24_00": {
+      "success": true,
+      "tip_mm": 0.007057336854147851,
+      "seated_ms": 13237,
+      "sha256": "20a5cb352b15b9a4860313ce26f878a161b19c5ac6521f33bc4f4b286343d57a"
+    }
+  }
+}
