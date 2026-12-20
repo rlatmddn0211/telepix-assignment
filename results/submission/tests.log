@@ -1,0 +1,309 @@
+test_official_act_forward_backward_and_reset (test_act.ACTTests.test_official_act_forward_backward_and_reset) ... .venv-act/lib/python3.12/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ok
+test_reject_lookahead_and_mask_corruption (test_act.ACTTests.test_reject_lookahead_and_mask_corruption) ... ok
+test_reject_privileged_signals (test_act.ACTTests.test_reject_privileged_signals) ... ok
+test_two_unequal_episodes (test_act.ACTTests.test_two_unequal_episodes) ... ok
+test_detect_joint_sign (test_cp1.CP1Tests.test_detect_joint_sign) ... ok
+test_detect_missing_table_contacts (test_cp1.CP1Tests.test_detect_missing_table_contacts) ... ok
+test_detect_tcp_offset (test_cp1.CP1Tests.test_detect_tcp_offset) ... ok
+test_detect_wrong_torque (test_cp1.CP1Tests.test_detect_wrong_torque) ... ok
+test_gravity_hold_away_from_home (test_cp1.CP1Tests.test_gravity_hold_away_from_home) ... ok
+test_joint_and_actuator_order_used_by_step (test_cp1.CP1Tests.test_joint_and_actuator_order_used_by_step) ... ok
+test_mass_center_and_inertia_in_link_coordinates (test_cp1.CP1Tests.test_mass_center_and_inertia_in_link_coordinates) ... ok
+test_opening_sweep_and_return (test_cp1.CP1Tests.test_opening_sweep_and_return) ... ok
+test_complete_motion_and_early_release (test_cp2.AssemblyTests.test_complete_motion_and_early_release) ... ok
+test_failed_attempts_remain_in_denominator (test_cp2.AssemblyTests.test_failed_attempts_remain_in_denominator) ... ok
+test_no_grasp_is_not_a_success (test_cp2.AssemblyTests.test_no_grasp_is_not_a_success) ... ok
+test_saved_actions_reproduce_live_states (test_cp2.AssemblyTests.test_saved_actions_reproduce_live_states) ... ok
+test_missing_or_duplicate_attempt_cannot_pass (test_cp3_collection.CollectionTests.test_missing_or_duplicate_attempt_cannot_pass) ... ok
+test_missing_or_failed_gate_stops_scale_up (test_cp3_collection.CollectionTests.test_missing_or_failed_gate_stops_scale_up) ... ok
+test_resume_conversion_after_io_error (test_cp3_collection.CollectionTests.test_resume_conversion_after_io_error) ... ok
+test_audit_requires_both_cameras_and_checks_every_byte (test_cp3_raw.RawTests.test_audit_requires_both_cameras_and_checks_every_byte) ... ok
+test_black_frame_is_rejected_at_capture (test_cp3_raw.RawTests.test_black_frame_is_rejected_at_capture) ... ok
+test_camera_alignment_and_tolerance (test_cp3_raw.RawTests.test_camera_alignment_and_tolerance) ... ok
+test_float32_rows_are_pre_action_without_terminal_or_peg (test_cp3_raw.RawTests.test_float32_rows_are_pre_action_without_terminal_or_peg) ... ok
+test_partial_interval_in_the_middle_of_a_failed_trial (test_cp3_raw.RawTests.test_partial_interval_in_the_middle_of_a_failed_trial) ... ok
+test_rejects_wrong_units_timing_shapes_and_nonfinite_values (test_cp3_raw.RawTests.test_rejects_wrong_units_timing_shapes_and_nonfinite_values) ... ok
+test_shifted_learning_labels_and_initial_pose_are_rejected (test_cp3_raw.RawTests.test_shifted_learning_labels_and_initial_pose_are_rejected) ... ok
+test_all_axes_brake_before_both_limits (test_cp4_control.ControlTests.test_all_axes_brake_before_both_limits) ... ok
+test_bad_requests_fail_before_integration (test_cp4_control.ControlTests.test_bad_requests_fail_before_integration) ... ok
+test_closure_range_slew_and_counter_reset (test_cp4_control.ControlTests.test_closure_range_slew_and_counter_reset) ... ok
+test_cp2_replay_stops_on_first_success_and_open_control_fails (test_cp4_control.ControlTests.test_cp2_replay_stops_on_first_success_and_open_control_fails) ... ok
+test_immediate_failure_during_interval (test_cp4_control.ControlTests.test_immediate_failure_during_interval) ... ok
+test_partial_release_regrasp_withdrawal_then_drop (test_cp4_control.ControlTests.test_partial_release_regrasp_withdrawal_then_drop) ... ok
+test_small_inversion_merged_and_infeasible_interval_rejected (test_cp4_control.ControlTests.test_small_inversion_merged_and_infeasible_interval_rejected) ... ok
+test_timeout_allows_last_two_commands (test_cp4_control.ControlTests.test_timeout_allows_last_two_commands) ... ok
+test_velocity_is_continuous_across_four_action_blocks_and_reversal (test_cp4_control.ControlTests.test_velocity_is_continuous_across_four_action_blocks_and_reversal) ... ok
+test_warmup_first_goal_and_clean_restart (test_cp4_control.ControlTests.test_warmup_first_goal_and_clean_restart) ... ok
+test_bad_predictions_images_and_state_are_not_sent (test_cp4_policy.PolicyTests.test_bad_predictions_images_and_state_are_not_sent) ... ok
+test_closed_loop_timeout_partial_queue_swap_and_invalid_action (test_cp4_policy.PolicyTests.test_closed_loop_timeout_partial_queue_swap_and_invalid_action) ... ok
+test_cp3_precision_and_units (test_cp4_policy.PolicyTests.test_cp3_precision_and_units) ... ok
+test_history_matches_training_even_at_boundary_and_between_queries (test_cp4_policy.PolicyTests.test_history_matches_training_even_at_boundary_and_between_queries) ... ok
+test_sealed_splits_and_pairing (test_cp4_policy.PolicyTests.test_sealed_splits_and_pairing) ... ok
+test_two_camera_order_queue_and_reset (test_cp4_policy.PolicyTests.test_two_camera_order_queue_and_reset) ... ok
+test_validation_checksums_and_coverage_in_isolated_fixture (test_cp4_policy.PolicyTests.test_validation_checksums_and_coverage_in_isolated_fixture) ... ok
+test_center_hold_and_early_descent (test_cp5_a_act.AlignmentDiagnostics.test_center_hold_and_early_descent) ... ok
+test_match_and_limited_command (test_cp5_a_act.AlignmentDiagnostics.test_match_and_limited_command) ... ok
+test_missing_or_truncated_half (test_cp5_a_act.AlignmentDiagnostics.test_missing_or_truncated_half) ... ok
+test_overshoot_separate_from_direction (test_cp5_a_act.AlignmentDiagnostics.test_overshoot_separate_from_direction) ... ok
+test_one_late_transfer (test_cp5_a_budget.BudgetTests.test_one_late_transfer) ... ok
+test_retiming_requires_verified_hold (test_cp5_a_budget.BudgetTests.test_retiming_requires_verified_hold) ... ok
+test_alignment_requires_query_and_original_prefix (test_cp5_a_collect.MatchedDesign.test_alignment_requires_query_and_original_prefix) ... ok
+test_exclude_both_signs_at_boundary (test_cp5_a_collect.MatchedDesign.test_exclude_both_signs_at_boundary) ... ok
+test_normalization_and_non_finite (test_cp5_a_collect.MatchedDesign.test_normalization_and_non_finite) ... ok
+test_one_reference_per_family (test_cp5_a_collect.MatchedDesign.test_one_reference_per_family) ... ok
+test_exact_observations_and_no_crossing (test_cp5_a_dataset.AdapterTests.test_exact_observations_and_no_crossing) ... ok
+test_forbidden_success_subset (test_cp5_a_dataset.AdapterTests.test_forbidden_success_subset) ... ok
+test_forged_mask_or_unreplayed_inverse (test_cp5_a_dataset.AdapterTests.test_forged_mask_or_unreplayed_inverse) ... ok
+test_index_and_cohort_binding (test_cp5_a_dataset.AdapterTests.test_index_and_cohort_binding) ... ok
+test_equal_stage_parent_sign_and_radius_mass (test_cp5_a_dataset.AnchorTests.test_equal_stage_parent_sign_and_radius_mass) ... ok
+test_synthetic_only_at_alignment (test_cp5_a_dataset.AnchorTests.test_synthetic_only_at_alignment) ... ok
+test_fine_boundary_and_truncated_pair (test_cp5_a_matched.MatchedTests.test_fine_boundary_and_truncated_pair) ... ok
+test_preserve_original_and_pair_counts (test_cp5_a_matched.MatchedTests.test_preserve_original_and_pair_counts) ... ok
+test_same_first_phase_different_duration (test_cp5_a_matched.MatchedTests.test_same_first_phase_different_duration) ... ok
+test_fractional_radius_shared_center_and_incomplete_pairs (test_cp5_a_observe.StagedProbeTests.test_fractional_radius_shared_center_and_incomplete_pairs) ... ok
+test_out_of_parent_matches_cp5_and_controls_never_leak (test_cp5_a_observe.StagedProbeTests.test_out_of_parent_matches_cp5_and_controls_never_leak) ... ok
+test_rejects_asymmetric_state_or_wrong_labels (test_cp5_a_observe.StagedProbeTests.test_rejects_asymmetric_state_or_wrong_labels) ... ok
+test_rejects_held_out_or_changed_parent (test_cp5_a_observe.StagedProbeTests.test_rejects_held_out_or_changed_parent) ... ok
+test_stage_at_start_of_command (test_cp5_a_observe.StagedProbeTests.test_stage_at_start_of_command) ... ok
+test_coarse_only_outside_four_mm (test_cp5_a_plan.StagedContracts.test_coarse_only_outside_four_mm) ... ok
+test_every_tick_meets_height_and_gap (test_cp5_a_plan.StagedContracts.test_every_tick_meets_height_and_gap) ... ok
+test_single_tick_misalignment_prevents_descent (test_cp5_a_plan.StagedContracts.test_single_tick_misalignment_prevents_descent) ... ok
+test_query_boundaries_and_complete_paths (test_cp5_a_plan.StagedRollouts.test_query_boundaries_and_complete_paths) ... ok
+test_interval_end_is_exclusive (test_cp5_branches.Contracts.test_interval_end_is_exclusive) ... ok
+test_missing_first_frame_and_repeated_write (test_cp5_branches.Contracts.test_missing_first_frame_and_repeated_write) ... ok
+test_brake_collision_uses_actual_tick (test_cp5_branches.Prefixes.test_brake_collision_uses_actual_tick) ... ok
+test_contact_history_blocks_a (test_cp5_branches.Prefixes.test_contact_history_blocks_a) ... ok
+test_new_clipping_refused_and_timeout (test_cp5_branches.Prefixes.test_new_clipping_refused_and_timeout) ... ok
+test_stop_and_wrist_preserve_original_limits (test_cp5_branches.Prefixes.test_stop_and_wrist_preserve_original_limits) ... ok
+test_external_holdout_equals_original_probe_fold (test_cp5_confirm.ConfirmTest.test_external_holdout_equals_original_probe_fold) ... ok
+test_handover_gap_bins_and_paired_experts (test_cp5_confirm.ConfirmTest.test_handover_gap_bins_and_paired_experts) ... ok
+test_missing_class_and_equal_location_weights (test_cp5_confirm.ConfirmTest.test_missing_class_and_equal_location_weights) ... ok
+test_sustained_a_only (test_cp5_confirm.ConfirmTest.test_sustained_a_only) ... ok
+test_duplicate_parent_is_never_admitted (test_cp5_export.ExportTests.test_duplicate_parent_is_never_admitted) ...
+Map:   0%|          | 0/2 [00:00<?, ? examples/s]
+Map: 100%|██████████| 2/2 [00:00<00:00, 709.10 examples/s]
+Exported b0 2
+
+Map:   0%|          | 0/2 [00:00<?, ? examples/s]
+Map: 100%|██████████| 2/2 [00:00<00:00, 945.94 examples/s]
+Exported other 2
+Verified b0 2
+Verified other 2
+ok
+test_reject_shift_clip_foreign_xy_and_wrong_parent (test_cp5_export.ExportTests.test_reject_shift_clip_foreign_xy_and_wrong_parent) ... ok
+test_rerender_rounding_and_lossless_readback (test_cp5_export.ExportTests.test_rerender_rounding_and_lossless_readback) ...
+Map:   0%|          | 0/3 [00:00<?, ? examples/s]
+Map: 100%|██████████| 3/3 [00:00<00:00, 1112.74 examples/s]
+Exported b0 3
+Verified b0 3
+ok
+test_short_episodes_masks_and_approved_view (test_cp5_export.ExportTests.test_short_episodes_masks_and_approved_view) ...
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]
+Map: 100%|██████████| 1/1 [00:00<00:00, 551.81 examples/s]
+Exported b0 1
+
+Map:   0%|          | 0/19 [00:00<?, ? examples/s]
+Map: 100%|██████████| 19/19 [00:00<00:00, 2739.68 examples/s]
+Exported b1 19
+
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]
+Map: 100%|██████████| 20/20 [00:00<00:00, 2819.51 examples/s]
+Exported b2 20
+
+Map:   0%|          | 0/21 [00:00<?, ? examples/s]
+Map: 100%|██████████| 21/21 [00:00<00:00, 2823.27 examples/s]
+Exported b3 21
+Verified b0 1
+Verified b1 19
+Verified b2 20
+Verified b3 21
+ok
+test_groups_are_deterministic_balanced_and_stratified (test_cp5_observe.ObserveTest.test_groups_are_deterministic_balanced_and_stratified) ... ok
+test_labels_match_current_observation_and_close_controls (test_cp5_observe.ObserveTest.test_labels_match_current_observation_and_close_controls) ... ok
+test_linear_probe_and_thresholds (test_cp5_observe.ObserveTest.test_linear_probe_and_thresholds) ... ok
+test_no_standardization_on_held_out_data (test_cp5_observe.ObserveTest.test_no_standardization_on_held_out_data) ... ok
+test_refuses_wrong_parent_prevention_violation_or_rgb_divergence (test_cp5_observe.ObserveTest.test_refuses_wrong_parent_prevention_violation_or_rgb_divergence) ... ok
+test_same_position_duplicate_frames_have_one_vote (test_cp5_observe.ObserveTest.test_same_position_duplicate_frames_have_one_vote) ... ok
+test_event_boundary (test_cp5_quality.Quality.test_event_boundary) ... ok
+test_one_weak_direction_blocks_chain (test_cp5_quality.Quality.test_one_weak_direction_blocks_chain) ... ok
+test_quota_and_order (test_cp5_quality.Quality.test_quota_and_order) ... ok
+test_bank_summary_and_prevention_roles (test_cp5_sources.FrozenBankTests.test_bank_summary_and_prevention_roles) ... ok
+test_tiny_closure_and_native_prefix (test_cp5_sources.FrozenBankTests.test_tiny_closure_and_native_prefix) ... ok
+test_untrusted_parent_non_query_and_terminal (test_cp5_sources.FrozenBankTests.test_untrusted_parent_non_query_and_terminal) ... ok
+test_chunk_tail_and_unused_predictions (test_cp5_sources.SignalTests.test_chunk_tail_and_unused_predictions) ... ok
+test_no_overwrite_on_repeat (test_cp5_sources.SignalTests.test_no_overwrite_on_repeat) ... ok
+test_prevention_and_contact_roles_are_causal (test_cp5_sources.SignalTests.test_prevention_and_contact_roles_are_causal) ... ok
+test_stall_requires_hold_and_pcb_displacement (test_cp5_sources.SignalTests.test_stall_requires_hold_and_pcb_displacement) ... ok
+test_sustained_signal_and_touch_history (test_cp5_sources.SignalTests.test_sustained_signal_and_touch_history) ... ok
+test_actual_and_probe_errors_are_different (test_cp5_y.YDiagnostics.test_actual_and_probe_errors_are_different) ... ok
+test_boundaries_and_folds (test_cp5_y.YDiagnostics.test_boundaries_and_folds) ... ok
+test_censoring_exactly_at_one_second (test_cp5_y.YDiagnostics.test_censoring_exactly_at_one_second) ... ok
+test_geometry_rejects_bad_support (test_cp5_y.YDiagnostics.test_geometry_rejects_bad_support) ... ok
+test_original_and_split_sensitivity (test_cp5_y.YDiagnostics.test_original_and_split_sensitivity) ... ok
+test_pair_completeness_and_matching (test_cp5_y.YDiagnostics.test_pair_completeness_and_matching) ... ok
+test_assignment_respects_phase_valid_count_and_unique_indices (test_cp6_controls.ControlTests.test_assignment_respects_phase_valid_count_and_unique_indices) ... ok
+test_diagnostic_bank (test_cp6_controls.ControlTests.test_diagnostic_bank) ... ok
+test_telemetry_requires_the_actual_observation_time (test_cp6_controls.ControlTests.test_telemetry_requires_the_actual_observation_time) ... ok
+test_existing_cp4_reference_and_changed_normalization (test_cp6_eval.PairedEvaluation.test_existing_cp4_reference_and_changed_normalization) ... 2026-12-20T13:49:38+00:00 missing CP4 reference train50
+ok
+test_fixed_milestones_and_no_test_bank (test_cp6_eval.PairedEvaluation.test_fixed_milestones_and_no_test_bank) ... ok
+test_pairing_is_by_placement (test_cp6_eval.PairedEvaluation.test_pairing_is_by_placement) ... ok
+test_progress_tracks_loaded_board (test_cp6_eval.PairedEvaluation.test_progress_tracks_loaded_board) ... ok
+test_ready_arm_does_not_wait_for_peer_and_restarts_safely (test_cp6_eval.PairedEvaluation.test_ready_arm_does_not_wait_for_peer_and_restarts_safely) ... 2026-12-20T13:49:38+00:00 start Task(arm='recovery', step=205000, subset='val20')
+2026-12-20T13:49:38+00:00 start Task(arm='recovery', step=205000, subset='val20')
+2026-12-20T13:49:38+00:00 Task(arm='recovery', step=205000, subset='val20') 0 / 20
+2026-12-20T13:49:38+00:00 start Task(arm='base', step=205000, subset='val20')
+2026-12-20T13:49:38+00:00 Task(arm='base', step=205000, subset='val20') 0 / 20
+2026-12-20T13:49:38+00:00 Task(arm='recovery', step=205000, subset='val20') 0 / 20
+2026-12-20T13:49:38+00:00 Task(arm='base', step=205000, subset='val20') 0 / 20
+2026-12-20T13:49:38+00:00 Task(arm='recovery', step=205000, subset='val20') 0 / 20
+ok
+test_settings_and_marker_are_checked (test_cp6_eval.PairedEvaluation.test_settings_and_marker_are_checked) ... ok
+test_invalid_sources (test_cp6_mix.CP6MixTest.test_invalid_sources) ... ok
+test_real_manifest (test_cp6_mix.CP6MixTest.test_real_manifest) ... ok
+test_seeded_and_order_independent (test_cp6_mix.CP6MixTest.test_seeded_and_order_independent) ... ok
+test_equal_padding (test_cp6_train.CP6TrainTest.test_equal_padding) ... ok
+test_resume (test_cp6_train.CP6TrainTest.test_resume) ... ok
+test_shuffle (test_cp6_train.CP6TrainTest.test_shuffle) ... ok
+test_both_pad_forces_and_gap_for_100_consecutive_ticks_before_liftoff (test_events.EventTests.test_both_pad_forces_and_gap_for_100_consecutive_ticks_before_liftoff) ... ok
+test_continuous_hold_and_last_valid_grasp_reference (test_events.EventTests.test_continuous_hold_and_last_valid_grasp_reference) ... ok
+test_invalid_tick_or_joint_state (test_events.EventTests.test_invalid_tick_or_joint_state) ... ok
+test_opening_early_or_off_axis_cannot_pass (test_events.EventTests.test_opening_early_or_off_axis_cannot_pass) ... ok
+test_original_commands_without_stage_labels (test_events.EventTests.test_original_commands_without_stage_labels) ... ok
+test_original_open_gripper_control (test_events.EventTests.test_original_open_gripper_control) ... ok
+test_return_to_table_and_loss_of_bilateral_contact (test_events.EventTests.test_return_to_table_and_loss_of_bilateral_contact) ... ok
+test_stability_and_actual_shoulder_support (test_events.EventTests.test_stability_and_actual_shoulder_support) ... ok
+test_still_held_is_not_a_release (test_events.EventTests.test_still_held_is_not_a_release) ... ok
+test_reject_wrong_ensemble_and_clock (test_exp5_eval.Experiment5Validation.test_reject_wrong_ensemble_and_clock) ... ok
+test_resume_and_publish_without_selection (test_exp5_eval.Experiment5Validation.test_resume_and_publish_without_selection) ... 2026-12-20T13:49:42+00:00 start Task(arm='recovery', step=205000, subset='val20')
+2026-12-20T13:49:42+00:00 start Task(arm='recovery', step=205000, subset='val20')
+2026-12-20T13:49:42+00:00 Task(arm='recovery', step=205000, subset='val20') 0 / 20
+2026-12-20T13:49:42+00:00 Task(arm='recovery', step=205000, subset='val20') 0 / 20
+ok
+test_schedule_and_lineage (test_exp5_eval.Experiment5Validation.test_schedule_and_lineage) ... ok
+test_full_plan_independent_checks (test_exp5_train.ExperimentFiveTests.test_full_plan_independent_checks) ... ok
+test_physical_boundaries_and_tail (test_exp5_train.ExperimentFiveTests.test_physical_boundaries_and_tail) ... ok
+test_resume_guard_and_rolling_save (test_exp5_train.ExperimentFiveTests.test_resume_guard_and_rolling_save) ... ok
+test_collision_between_clear_endpoints (test_ik.PlannerTests.test_collision_between_clear_endpoints) ... ok
+test_complete_path_and_early_retreat (test_ik.PlannerTests.test_complete_path_and_early_retreat) ... ok
+test_interpolation_timing (test_ik.PlannerTests.test_interpolation_timing) ... ok
+test_no_silent_clipping (test_ik.PlannerTests.test_no_silent_clipping) ... ok
+test_retiming_shares_one_budget (test_ik.PlannerTests.test_retiming_shares_one_budget) ... ok
+test_unloaded_approach_tracking (test_ik.PlannerTests.test_unloaded_approach_tracking) ... ok
+test_unreachable_and_nonfinite_targets (test_ik.PlannerTests.test_unreachable_and_nonfinite_targets) ... ok
+test_air_rim_partial_and_tilted_seating (test_metrics.JudgeTests.test_air_rim_partial_and_tilted_seating) ... ok
+test_drop_into_socket_cannot_pass (test_metrics.JudgeTests.test_drop_into_socket_cannot_pass) ... ok
+test_grip_force_and_gap_must_pass_together_for_last_100_ms (test_metrics.JudgeTests.test_grip_force_and_gap_must_pass_together_for_last_100_ms) ... ok
+test_hold_is_consecutive_and_uses_peg_height (test_metrics.JudgeTests.test_hold_is_consecutive_and_uses_peg_height) ... ok
+test_real_support_requires_handle_normal_on_socket_top (test_metrics.JudgeTests.test_real_support_requires_handle_normal_on_socket_top) ... ok
+test_stability_resets_and_requires_last_100_ms_of_support (test_metrics.JudgeTests.test_stability_resets_and_requires_last_100_ms_of_support) ... ok
+test_still_in_hand_and_insufficient_retreat (test_metrics.JudgeTests.test_still_in_hand_and_insufficient_retreat) ... ok
+test_tick_time_teleportation_and_external_forces (test_metrics.JudgeTests.test_tick_time_teleportation_and_external_forces) ... ok
+test_transport_contact_loss_and_slip (test_metrics.JudgeTests.test_transport_contact_loss_and_slip) ... ok
+test_bad_source_is_rejected_before_conversion (test_phase2_cad.CadTests.test_bad_source_is_rejected_before_conversion) ... ok
+test_cache_and_hashes (test_phase2_cad.CadTests.test_cache_and_hashes) ... ok
+test_mujoco_units_orientation_and_closed_shells (test_phase2_cad.CadTests.test_mujoco_units_orientation_and_closed_shells) ... ok
+test_panel_to_y_frame_alignment (test_phase2_cad.CadTests.test_panel_to_y_frame_alignment) ... ok
+test_pin_flange_and_clamp_datum (test_phase2_cad.CadTests.test_pin_flange_and_clamp_datum) ... ok
+test_wrong_scale_and_axis_fail (test_phase2_cad.CadTests.test_wrong_scale_and_axis_fail) ... ok
+test_fresh_tree_and_independent_assets (test_phase2_cp1.Bench.test_fresh_tree_and_independent_assets) ... ok
+test_missing_unit_wrong_hash_and_wrong_scale (test_phase2_cp1.Bench.test_missing_unit_wrong_hash_and_wrong_scale) ... ok
+test_reference_home_and_fk (test_phase2_cp1.Bench.test_reference_home_and_fk) ... ok
+test_right_pad_obstacle_and_empty_control (test_phase2_cp1.Bench.test_right_pad_obstacle_and_empty_control) ... ok
+test_triangle_projection_clips_to_pad_band (test_phase2_cp1.Bench.test_triangle_projection_clips_to_pad_band) ... ok
+test_all_candidates_and_reference (test_phase2_cp1.LoadedCAD.test_all_candidates_and_reference) ... ok
+test_enter_offset_and_rotation_controls (test_phase2_cp1.LoadedCAD.test_enter_offset_and_rotation_controls) ... ok
+test_equal_screen_scale (test_phase2_cp1.LoadedCAD.test_equal_screen_scale) ... ok
+test_repeatable_after_other_assets (test_phase2_cp1.LoadedCAD.test_repeatable_after_other_assets) ... ok
+test_actually_seated_and_strict_alignment_are_separate (test_phase2_cp2.Feasibility.test_actually_seated_and_strict_alignment_are_separate) ... ok
+test_batch_and_frame_registration (test_phase2_cp2.Feasibility.test_batch_and_frame_registration) ... ok
+test_command_limits_on_wider_xy_grid (test_phase2_cp2.Feasibility.test_command_limits_on_wider_xy_grid) ... ok
+test_early_collision_not_skipped (test_phase2_cp2.Feasibility.test_early_collision_not_skipped) ... ok
+test_injected_force_and_jump_rejected (test_phase2_cp2.Feasibility.test_injected_force_and_jump_rejected) ... ok
+test_open_hand_is_not_a_grasp (test_phase2_cp2.Feasibility.test_open_hand_is_not_a_grasp) ... ok
+test_pin_transport_and_contact_gates (test_phase2_cp2.Feasibility.test_pin_transport_and_contact_gates) ... ok
+test_pose_uses_every_hole_and_bore (test_phase2_cp2.Feasibility.test_pose_uses_every_hole_and_bore) ... ok
+test_unassisted_solar_rollout (test_phase2_cp2.Feasibility.test_unassisted_solar_rollout) ... ok
+test_wrong_support_or_duration_fails (test_phase2_cp2.Feasibility.test_wrong_support_or_duration_fails) ... ok
+test_export_roundtrip (test_phase2_dataset.DatasetTests.test_export_roundtrip) ...
+Map:   0%|          | 0/22 [00:00<?, ? examples/s]
+Map: 100%|██████████| 22/22 [00:00<00:00, 2824.45 examples/s]
+pilot1: exported 1/1
+pilot1: verified 1/1
+ok
+test_last_batches_cover_partials_once (test_phase2_dataset.DatasetTests.test_last_batches_cover_partials_once) ... ok
+test_parent_stats_override_child_features (test_phase2_dataset.DatasetTests.test_parent_stats_override_child_features) ...
+Map:   0%|          | 0/22 [00:00<?, ? examples/s]
+Map: 100%|██████████| 22/22 [00:00<00:00, 2839.40 examples/s]
+pilot1: exported 1/1
+ok
+test_readiness_gate_binds_evidence_without_updates (test_phase2_dataset.DatasetTests.test_readiness_gate_binds_evidence_without_updates) ...
+Map:   0%|          | 0/22 [00:00<?, ? examples/s]
+Map: 100%|██████████| 22/22 [00:00<00:00, 2802.74 examples/s]
+pilot1: exported 1/1
+pilot1: verified 1/1
+ok
+test_reject_image_time_shift (test_phase2_dataset.DatasetTests.test_reject_image_time_shift) ... ok
+test_reject_invalid_expert_source (test_phase2_dataset.DatasetTests.test_reject_invalid_expert_source) ... ok
+test_reject_split_leaks (test_phase2_dataset.DatasetTests.test_reject_split_leaks) ... ok
+test_resume_checkpoint_requires_full_state_and_ceil_batches (test_phase2_dataset.DatasetTests.test_resume_checkpoint_requires_full_state_and_ceil_batches) ... ok
+test_short_branches_keep_handover_and_do_not_mix (test_phase2_dataset.DatasetTests.test_short_branches_keep_handover_and_do_not_mix) ...
+Map:   0%|          | 0/3 [00:00<?, ? examples/s]
+Map: 100%|██████████| 3/3 [00:00<00:00, 1190.55 examples/s]
+
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]
+Map: 100%|██████████| 8/8 [00:00<00:00, 2001.10 examples/s]
+dev_corrections: exported 2/2
+dev_corrections: verified 2/2
+ok
+test_exp_uses_only_current_and_overlapping_past_chunks (test_phase2_exp4_eval.TemporalAudit.test_exp_uses_only_current_and_overlapping_past_chunks) ... ok
+test_pair_finishes_mid_chunk (test_phase2_exp4_eval.TemporalAudit.test_pair_finishes_mid_chunk) ... ok
+test_reject_stale_image_clock_and_uncombined_commands (test_phase2_exp4_eval.TemporalAudit.test_reject_stale_image_clock_and_uncombined_commands) ... ok
+test_unknown_mode_and_nonfinite_forecasts_fail (test_phase2_exp4_eval.TemporalAudit.test_unknown_mode_and_nonfinite_forecasts_fail) ... ok
+test_continue_checking_last_command_after_success (test_phase2_judge.SolarEvents.test_continue_checking_last_command_after_success) ... ok
+test_final_second_distinguishes_support_and_precision (test_phase2_judge.SolarEvents.test_final_second_distinguishes_support_and_precision) ... ok
+test_gap_alone_cannot_prove_release (test_phase2_judge.SolarEvents.test_gap_alone_cannot_prove_release) ... ok
+test_invalid_physics_and_terminal_reason (test_phase2_judge.SolarEvents.test_invalid_physics_and_terminal_reason) ... ok
+test_lift_duration_and_slip_boundaries (test_phase2_judge.SolarEvents.test_lift_duration_and_slip_boundaries) ... ok
+test_no_grasp_without_100_consecutive_ms (test_phase2_judge.SolarEvents.test_no_grasp_without_100_consecutive_ms) ... ok
+test_requires_seating_and_a_single_grasp (test_phase2_judge.SolarEvents.test_requires_seating_and_a_single_grasp) ... ok
+test_unlabelled_trajectory_and_partial_tick (test_phase2_judge.SolarEvents.test_unlabelled_trajectory_and_partial_tick) ... ok
+test_budget_with_partial_batch (test_phase2_overnight.ScheduleTest.test_budget_with_partial_batch) ... ok
+test_eval_only_uses_frozen_checkpoints_and_allowed_sets (test_phase2_overnight.ScheduleTest.test_eval_only_uses_frozen_checkpoints_and_allowed_sets) ... ok
+test_ineligible_states_and_elapsed_time (test_phase2_recovery.RecoveryTest.test_ineligible_states_and_elapsed_time) ... ok
+test_loaded_correction_preserves_grasp_and_rejects_release (test_phase2_recovery.RecoveryTest.test_loaded_correction_preserves_grasp_and_rejects_release) ... ok
+test_pregrasp_and_motion_braking (test_phase2_recovery.RecoveryTest.test_pregrasp_and_motion_braking) ... ok
+test_18s_limit_and_real_observation_queue (test_phase2_replay.ReplayTests.test_18s_limit_and_real_observation_queue) ... ok
+test_collision_partial_tick_and_restore (test_phase2_replay.ReplayTests.test_collision_partial_tick_and_restore) ... ok
+test_diagnosis_does_not_consult_scripted_errors (test_phase2_replay.ReplayTests.test_diagnosis_does_not_consult_scripted_errors) ... ok
+test_failed_control_without_step (test_phase2_replay.ReplayTests.test_failed_control_without_step) ... ok
+test_disjoint_balanced_and_protected (test_phase2_replay.SplitTests.test_disjoint_balanced_and_protected) ... ok
+test_export_retains_inference_and_discards_training_state (test_phase2_submission.SubmissionTests.test_export_retains_inference_and_discards_training_state) ... ok
+test_reports_are_complete_and_immutable (test_phase2_submission.SubmissionTests.test_reports_are_complete_and_immutable) ... ok
+test_smoke_on_clean_checkout_needs_no_other_splits (test_phase2_submission.SubmissionTests.test_smoke_on_clean_checkout_needs_no_other_splits) ... ok
+test_default_keeps_raw_predictions_at_both_query_rates (test_phase2_temporal.TemporalTests.test_default_keeps_raw_predictions_at_both_query_rates) ... ok
+test_exponential_uses_same_tick_oldest_first_and_expires_old_chunks (test_phase2_temporal.TemporalTests.test_exponential_uses_same_tick_oldest_first_and_expires_old_chunks) ... ok
+test_invalid_mode_and_nonfinite_predictions_are_rejected (test_phase2_temporal.TemporalTests.test_invalid_mode_and_nonfinite_predictions_are_rejected) ... ok
+test_pair_only_uses_last_two_queries_and_keeps_arm_unchanged (test_phase2_temporal.TemporalTests.test_pair_only_uses_last_two_queries_and_keeps_arm_unchanged) ... ok
+test_reset_drops_queued_actions_and_forecasts (test_phase2_temporal.TemporalTests.test_reset_drops_queued_actions_and_forecasts) ... ok
+test_exact_preflight_plan_and_cell_order (test_splits.SplitTests.test_exact_preflight_plan_and_cell_order) ... ok
+test_failure_never_publishes_or_replaces_a_split (test_splits.SplitTests.test_failure_never_publishes_or_replaces_a_split) ... ok
+test_frozen_lists_tampering_and_evaluation_isolation (test_splits.SplitTests.test_frozen_lists_tampering_and_evaluation_isolation) ... ok
+test_only_initialization_and_global_settled_distance (test_splits.SplitTests.test_only_initialization_and_global_settled_distance) ... ok
+test_centered_drop_seats_on_shoulder (test_task.TaskTests.test_centered_drop_seats_on_shoulder) ... ok
+test_initial_placements (test_task.TaskTests.test_initial_placements) ... ok
+test_offset_drop_stops_on_rim (test_task.TaskTests.test_offset_drop_stops_on_rim) ... ok
+test_repeatable_settling (test_task.TaskTests.test_repeatable_settling) ... ok
+test_rigid_body_and_camera_frames (test_task.TaskTests.test_rigid_body_and_camera_frames) ... ok
+test_atomic_replace_and_resume_guard (test_train_act.TrainTests.test_atomic_replace_and_resume_guard) ... ok
+test_data_hash_verification (test_train_act.TrainTests.test_data_hash_verification) ... ok
+test_reject_nonfinite_loss_and_gradient_before_step (test_train_act.TrainTests.test_reject_nonfinite_loss_and_gradient_before_step) ... ok
+test_restarted_update_includes_rng_and_optimizer (test_train_act.TrainTests.test_restarted_update_includes_rng_and_optimizer) ... ok
+test_training_subset_only (test_train_act.TrainTests.test_training_subset_only) ... ok
+
+----------------------------------------------------------------------
+Ran 232 tests in 91.877s
+
+OK

@@ -83,7 +83,7 @@ Y축은 −방향 28/31, 정상 대조 39/40, +방향 6/9였다. +Y를 놓친 �
 
 ## 4. B와 C가 알려준 점
 
-[팔과 그리퍼를 독립적으로 교체한 시험](../../../outputs/phase2/cp5/v1/diagnostics/b_controls.json)은 4.500초 같은 상태에서 시작해 원래 실패한 시점까지만 비교했다.
+[팔과 그리퍼를 독립적으로 교체한 시험](v1/diagnostics/b_controls.json)은 4.500초 같은 상태에서 시작해 원래 실패한 시점까지만 비교했다.
 
 | 위치 | ACT 유지 | 그리퍼만 교체 | 팔만 교체 | 둘 다 교체 |
 |---|---|---|---|---|
@@ -96,7 +96,7 @@ C는 정상 대조에서 정지와 운반 개시가 매우 유사했다. 6.15초
 
 ## 5. CP6 진입과 재현
 
-- [최종 품질 판정](../../../outputs/phase2/cp5/v1/quality.json) · [승인 검사 코드](../../../telepix/phase2/cp5_quality.py) · [전체 관측 판정](../../../outputs/phase2/cp5/v1/diagnostics/observe/results.json) · [예비 위치 확인](../../../outputs/phase2/cp5/reserve_v1/observe/results.json)
+- [최종 품질 판정](v1/quality.json) · [승인 검사 코드](../../../telepix/phase2/cp5_quality.py) · [전체 관측 판정](v1/diagnostics/observe/results.json) · [예비 위치 확인](reserve_v1/observe/results.json)
 - 교정 구간의 명령 시작점은 A 2,750개, B 304개, C 46개다. 동일 위치·물리 사건 구간·유효 명령 수를 만족하는 정상 대조와 일대일로 매칭한 진단용 시작점이 3,066개다. 해당 묶음의 유효 명령 61,320개 중 교정에 해당하는 명령은 52,200개다. 겹치는 창을 포함한 합계다.
 - `outputs/phase2/cp5/v1/diagnostic/`은 물리 재생 검사용이다. `approved.jsonl`과 `matched_anchors.jsonl`은 비어 있고, 학습 로더는 이 경우 입력을 거부한다. 검증 20곳과 최종 시험 100곳은 이번 수집·판별에서 사용하지 않았다.
 - CP5 회귀시험 31개가 통과했다. 기존 Phase 2 시뮬레이션 환경에서 43개가 통과했고 별도 ACT 환경에서 데이터 시험 9개가 통과했다. CP3 정상 50건과 개발용 교정 4건의 역변환 재생도 모두 정밀 성공했다.

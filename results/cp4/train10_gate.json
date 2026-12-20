@@ -1,0 +1,51 @@
+{
+  "passed": false,
+  "evaluations": [
+    {
+      "epoch": 5,
+      "successes": 0,
+      "lifts": 0,
+      "reached": {
+        "settled": 10,
+        "grasp": 0,
+        "liftoff": 0,
+        "lift": 0,
+        "hold": 0,
+        "insert": 0,
+        "depth23": 0,
+        "release": 0,
+        "retreat": 0,
+        "seated": 0
+      },
+      "outcomes": {
+        "timeout": 10
+      },
+      "commands": 2940,
+      "limited": 2940,
+      "passed": false
+    },
+    {
+      "epoch": 10,
+      "successes": 0,
+      "lifts": 0,
+      "reached": {
+        "settled": 10,
+        "grasp": 0,
+        "liftoff": 0,
+        "lift": 0,
+        "hold": 0,
+        "insert": 0,
+        "depth23": 0,
+        "release": 0,
+        "retreat": 0,
+        "seated": 0
+      },
+      "outcomes": {
+        "timeout": 10
+      },
+      "commands": 2940,
+      "limited": 2924,
+      "passed": false
+    }
+  ]
+}

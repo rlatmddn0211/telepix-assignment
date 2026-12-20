@@ -1,0 +1,4476 @@
+{
+  "protocol_sha256": "f61e950a8ac3f46ecb648b8959bd82e74d1145ae81212a32d3bd1c4eee8cbe07",
+  "source_sha256": "cee13e066c74bc043670aca1fd1b04bb5ac8842eb2f88caa2633215d641b0b4f",
+  "code_sha256": "0a8972c244f416d18ac81108a404a83fa37daa966f768384074401cd9a94876a",
+  "original_sha256": "ec30361a54b46a6ea54ea4a872c073f9950214f0b5c9190e0ae4f919416078e0",
+  "checkpoint_sha256": "5eac977ed968fb1be7f531a9d29acf8d2a0e4de1bebe34ec71cde77829a2a850",
+  "optimizer_steps": 0,
+  "training_eligible": false,
+  "approval": false,
+  "fit": {
+    "A_x": {
+      "rows": 80,
+      "parents": 40,
+      "coefficient_sha256": {
+        "state": "c71ea86966dc852f8c2c5c007e716e78290f341ec58b0fd2ffe838af9cf86c71",
+        "rgb_state": "1ca9cfd2251273f90b75af9580886d2fa948f96139327a7ce4f795b3b7fd463b"
+      }
+    },
+    "A_y": {
+      "rows": 80,
+      "parents": 40,
+      "coefficient_sha256": {
+        "state": "2412fa189939da7ac7b39d754decfef0c7531243633243c65fdfe597bc3405aa",
+        "rgb_state": "e27b081c3623c694a80b236415879d0c9cb909977eb7ab2f9021c79ed6ecd8da"
+      }
+    },
+    "A_jaw": {
+      "rows": 158,
+      "parents": 40,
+      "coefficient_sha256": {
+        "state": "154d26f9a9c166e69f461d53986c6714bb4c0cba6aa3851e0fafe975020b2be5",
+        "rgb_state": "50985e66bdf735e310b581e0f2c1bc2746d33c7921a8ddb7e151318006f68017"
+      }
+    }
+  },
+  "selected": {
+    "reserve_00_00": {
+      "ms": 2700,
+      "group": "clearance",
+      "gap_mm": 84.39704454484776,
+      "correction_xy_mm": [
+        5.0996631858990895,
+        -0.03274895711837189
+      ]
+    },
+    "reserve_01_00": {
+      "ms": 2500,
+      "group": "both",
+      "gap_mm": 84.45381816144071,
+      "correction_xy_mm": [
+        -3.85876404893736,
+        -5.041956700061277
+      ]
+    },
+    "reserve_03_00": {
+      "ms": 2900,
+      "group": "clearance",
+      "gap_mm": 85.1191204516204,
+      "correction_xy_mm": [
+        -4.611131935707704,
+        3.6609847505668824
+      ]
+    },
+    "reserve_05_00": {
+      "ms": 2700,
+      "group": "both",
+      "gap_mm": 84.12690408714674,
+      "correction_xy_mm": [
+        -15.629479093517489,
+        -4.152505684116605
+      ]
+    },
+    "reserve_06_00": {
+      "ms": 2100,
+      "group": "both",
+      "gap_mm": 84.16903115586017,
+      "correction_xy_mm": [
+        -12.45935821693024,
+        -13.259052662739023
+      ]
+    },
+    "reserve_07_00": {
+      "ms": 2100,
+      "group": "early",
+      "gap_mm": 84.2754755859485,
+      "correction_xy_mm": [
+        -7.517190416252902,
+        -4.944024675095221
+      ]
+    },
+    "reserve_08_00": {
+      "ms": 1900,
+      "group": "both",
+      "gap_mm": 84.3459948213966,
+      "correction_xy_mm": [
+        -2.870789934260074,
+        -12.95559126162155
+      ]
+    },
+    "reserve_09_00": {
+      "ms": 3100,
+      "group": "both",
+      "gap_mm": 84.74737696516921,
+      "correction_xy_mm": [
+        -6.2214507337786245,
+        -0.6709672790718457
+      ]
+    },
+    "reserve_10_00": {
+      "ms": 3100,
+      "group": "both",
+      "gap_mm": 84.16597100862955,
+      "correction_xy_mm": [
+        -11.7571350714652,
+        3.2477045422168374
+      ]
+    },
+    "reserve_11_00": {
+      "ms": 2500,
+      "group": "clearance",
+      "gap_mm": 84.39129172596094,
+      "correction_xy_mm": [
+        -9.679419826348067,
+        -11.7767369851274
+      ]
+    },
+    "reserve_12_00": {
+      "ms": 2100,
+      "group": "both",
+      "gap_mm": 84.30228569881982,
+      "correction_xy_mm": [
+        -2.475990257918852,
+        -2.6737139467897038
+      ]
+    },
+    "reserve_13_00": {
+      "ms": 2100,
+      "group": "early",
+      "gap_mm": 84.15024082288103,
+      "correction_xy_mm": [
+        -4.888856039662414,
+        -5.90406453991325
+      ]
+    },
+    "reserve_14_00": {
+      "ms": 2100,
+      "group": "early",
+      "gap_mm": 84.25061039694026,
+      "correction_xy_mm": [
+        1.7972201016123108,
+        -7.802739198139591
+      ]
+    },
+    "reserve_15_00": {
+      "ms": 2700,
+      "group": "early",
+      "gap_mm": 84.34869147757507,
+      "correction_xy_mm": [
+        -4.13113742880671,
+        -12.838322868210781
+      ]
+    },
+    "reserve_16_00": {
+      "ms": 2900,
+      "group": "both",
+      "gap_mm": 84.23334024621509,
+      "correction_xy_mm": [
+        -1.5963725626744463,
+        -5.117987673878076
+      ]
+    },
+    "reserve_18_00": {
+      "ms": 2100,
+      "group": "early",
+      "gap_mm": 84.24885637513613,
+      "correction_xy_mm": [
+        0.8612678091117232,
+        -1.0821623431260434
+      ]
+    },
+    "reserve_19_00": {
+      "ms": 5500,
+      "group": "early",
+      "gap_mm": 84.46087608726616,
+      "correction_xy_mm": [
+        5.511658745652653,
+        14.897047145381933
+      ]
+    },
+    "reserve_20_00": {
+      "ms": 2900,
+      "group": "clearance",
+      "gap_mm": 84.725603109308,
+      "correction_xy_mm": [
+        4.6936326879597345,
+        -2.9268105717785033
+      ]
+    },
+    "reserve_21_00": {
+      "ms": 2700,
+      "group": "both",
+      "gap_mm": 84.97938720086329,
+      "correction_xy_mm": [
+        -6.690967216903914,
+        5.583856923480511
+      ]
+    }
+  },
+  "unique_observations": 75,
+  "reference_thresholds": {
+    "min_class": 0.7,
+    "min_macro": 0.8,
+    "min_parents": 10
+  },
+  "bins": {
+    "all": {
+      "positions": 19,
+      "decisions": {
+        "A_x": {
+          "state": {
+            "positions": 19,
+            "rows": 38,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 14,
+              "nominal": 19,
+              "plus": 5
+            },
+            "confusion": [
+              [
+                8.0,
+                2.0,
+                4.0
+              ],
+              [
+                0.0,
+                19.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0,
+                3.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.5714285714285714,
+              "nominal": 1.0,
+              "plus": 0.6
+            },
+            "macro_recall": 0.7238095238095238,
+            "min_recall": 0.5714285714285714,
+            "parent_only": {
+              "minus": {
+                "n": 14,
+                "correct": 8
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 5,
+                "correct": 3
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_01_00",
+                "source": "policy",
+                "ms": 2500,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_03_00",
+                "source": "policy",
+                "ms": 2900,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "nominal"
+              },
+              {
+                "placement_id": "reserve_12_00",
+                "source": "policy",
+                "ms": 2100,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_14_00",
+                "source": "policy",
+                "ms": 2100,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "plus",
+                "predicted": "minus"
+              },
+              {
+                "placement_id": "reserve_15_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_16_00",
+                "source": "policy",
+                "ms": 2900,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_19_00",
+                "source": "policy",
+                "ms": 5500,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "plus",
+                "predicted": "nominal"
+              },
+              {
+                "placement_id": "reserve_21_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "nominal"
+              }
+            ],
+            "meets_recall_thresholds": false
+          },
+          "rgb_state": {
+            "positions": 19,
+            "rows": 38,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 14,
+              "nominal": 19,
+              "plus": 5
+            },
+            "confusion": [
+              [
+                12.0,
+                0.0,
+                2.0
+              ],
+              [
+                0.0,
+                19.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.8571428571428571,
+              "nominal": 1.0,
+              "plus": 0.8
+            },
+            "macro_recall": 0.8857142857142858,
+            "min_recall": 0.8,
+            "parent_only": {
+              "minus": {
+                "n": 14,
+                "correct": 12
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 5,
+                "correct": 4
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "rgb_state",
+                "label": "plus",
+                "predicted": "minus"
+              },
+              {
+                "placement_id": "reserve_15_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "rgb_state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_16_00",
+                "source": "policy",
+                "ms": 2900,
+                "decision": "A_x",
+                "mode": "rgb_state",
+                "label": "minus",
+                "predicted": "plus"
+              }
+            ],
+            "meets_recall_thresholds": true
+          }
+        },
+        "A_y": {
+          "state": {
+            "positions": 19,
+            "rows": 38,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 14,
+              "nominal": 19,
+              "plus": 4
+            },
+            "confusion": [
+              [
+                12.0,
+                0.0,
+                2.0
+              ],
+              [
+                0.0,
+                18.5,
+                0.5
+              ],
+              [
+                0.0,
+                1.0,
+                3.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.8571428571428571,
+              "nominal": 0.9736842105263158,
+              "plus": 0.75
+            },
+            "macro_recall": 0.8602756892230575,
+            "min_recall": 0.75,
+            "parent_only": {
+              "minus": {
+                "n": 14,
+                "correct": 12
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 4,
+                "correct": 3
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "nominal",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_01_00",
+                "source": "policy",
+                "ms": 2500,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_06_00",
+                "source": "policy",
+                "ms": 2100,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_21_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "plus",
+                "predicted": "nominal"
+              }
+            ],
+            "meets_recall_thresholds": true
+          },
+          "rgb_state": {
+            "positions": 19,
+            "rows": 38,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 14,
+              "nominal": 19,
+              "plus": 4
+            },
+            "confusion": [
+              [
+                14.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                18.5,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                3.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 0.9736842105263158,
+              "plus": 0.75
+            },
+            "macro_recall": 0.9078947368421053,
+            "min_recall": 0.75,
+            "parent_only": {
+              "minus": {
+                "n": 14,
+                "correct": 14
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 4,
+                "correct": 3
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "rgb_state",
+                "label": "nominal",
+                "predicted": "minus"
+              },
+              {
+                "placement_id": "reserve_21_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "rgb_state",
+                "label": "plus",
+                "predicted": "minus"
+              }
+            ],
+            "meets_recall_thresholds": true
+          }
+        },
+        "A_jaw": {
+          "state": {
+            "positions": 19,
+            "rows": 75,
+            "classes": [
+              "keep_open",
+              "reopen",
+              "close"
+            ],
+            "class_parents": {
+              "keep_open": 19,
+              "reopen": 15,
+              "close": 19
+            },
+            "confusion": [
+              [
+                17.5,
+                0.5,
+                1.0
+              ],
+              [
+                0.0,
+                13.0,
+                2.0
+              ],
+              [
+                0.0,
+                0.0,
+                19.0
+              ]
+            ],
+            "recall": {
+              "keep_open": 0.9210526315789473,
+              "reopen": 0.8666666666666667,
+              "close": 1.0
+            },
+            "macro_recall": 0.9292397660818713,
+            "min_recall": 0.8666666666666667,
+            "parent_only": {
+              "keep_open": {
+                "n": 4,
+                "correct": 3
+              },
+              "reopen": {
+                "n": 15,
+                "correct": 13
+              },
+              "close": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "reopen",
+                "predicted": "close"
+              },
+              {
+                "placement_id": "reserve_00_00",
+                "source": "expert",
+                "ms": 3050,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "keep_open",
+                "predicted": "close"
+              },
+              {
+                "placement_id": "reserve_01_00",
+                "source": "policy",
+                "ms": 2500,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "reopen",
+                "predicted": "close"
+              },
+              {
+                "placement_id": "reserve_09_00",
+                "source": "policy",
+                "ms": 3100,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "keep_open",
+                "predicted": "reopen"
+              }
+            ],
+            "meets_recall_thresholds": true
+          },
+          "rgb_state": {
+            "positions": 19,
+            "rows": 75,
+            "classes": [
+              "keep_open",
+              "reopen",
+              "close"
+            ],
+            "class_parents": {
+              "keep_open": 19,
+              "reopen": 15,
+              "close": 19
+            },
+            "confusion": [
+              [
+                19.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                15.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                19.0
+              ]
+            ],
+            "recall": {
+              "keep_open": 1.0,
+              "reopen": 1.0,
+              "close": 1.0
+            },
+            "macro_recall": 1.0,
+            "min_recall": 1.0,
+            "parent_only": {
+              "keep_open": {
+                "n": 4,
+                "correct": 4
+              },
+              "reopen": {
+                "n": 15,
+                "correct": 15
+              },
+              "close": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "errors": [],
+            "meets_recall_thresholds": true
+          }
+        }
+      },
+      "overlap": {
+        "state": {
+          "all_correct": 8,
+          "misses": {
+            "reserve_00_00": [
+              "A_y",
+              "A_jaw"
+            ],
+            "reserve_01_00": [
+              "A_x",
+              "A_y",
+              "A_jaw"
+            ],
+            "reserve_03_00": [
+              "A_x"
+            ],
+            "reserve_06_00": [
+              "A_y"
+            ],
+            "reserve_09_00": [
+              "A_jaw"
+            ],
+            "reserve_12_00": [
+              "A_x"
+            ],
+            "reserve_14_00": [
+              "A_x"
+            ],
+            "reserve_15_00": [
+              "A_x"
+            ],
+            "reserve_16_00": [
+              "A_x"
+            ],
+            "reserve_19_00": [
+              "A_x"
+            ],
+            "reserve_21_00": [
+              "A_x",
+              "A_y"
+            ]
+          },
+          "both_axes_wrong": 2
+        },
+        "rgb_state": {
+          "all_correct": 15,
+          "misses": {
+            "reserve_00_00": [
+              "A_x",
+              "A_y"
+            ],
+            "reserve_15_00": [
+              "A_x"
+            ],
+            "reserve_16_00": [
+              "A_x"
+            ],
+            "reserve_21_00": [
+              "A_y"
+            ]
+          },
+          "both_axes_wrong": 1
+        }
+      }
+    },
+    "<=84.5": {
+      "positions": 15,
+      "decisions": {
+        "A_x": {
+          "state": {
+            "positions": 15,
+            "rows": 30,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 11,
+              "nominal": 15,
+              "plus": 4
+            },
+            "confusion": [
+              [
+                7.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                15.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.0,
+                2.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.6363636363636364,
+              "nominal": 1.0,
+              "plus": 0.5
+            },
+            "macro_recall": 0.712121212121212,
+            "min_recall": 0.5,
+            "parent_only": {
+              "minus": {
+                "n": 11,
+                "correct": 7
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 4,
+                "correct": 2
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_01_00",
+                "source": "policy",
+                "ms": 2500,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_12_00",
+                "source": "policy",
+                "ms": 2100,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_14_00",
+                "source": "policy",
+                "ms": 2100,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "plus",
+                "predicted": "minus"
+              },
+              {
+                "placement_id": "reserve_15_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_16_00",
+                "source": "policy",
+                "ms": 2900,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_19_00",
+                "source": "policy",
+                "ms": 5500,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "plus",
+                "predicted": "nominal"
+              }
+            ],
+            "meets_recall_thresholds": false
+          },
+          "rgb_state": {
+            "positions": 15,
+            "rows": 30,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 11,
+              "nominal": 15,
+              "plus": 4
+            },
+            "confusion": [
+              [
+                9.0,
+                0.0,
+                2.0
+              ],
+              [
+                0.0,
+                15.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                3.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.8181818181818182,
+              "nominal": 1.0,
+              "plus": 0.75
+            },
+            "macro_recall": 0.8560606060606061,
+            "min_recall": 0.75,
+            "parent_only": {
+              "minus": {
+                "n": 11,
+                "correct": 9
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 4,
+                "correct": 3
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "rgb_state",
+                "label": "plus",
+                "predicted": "minus"
+              },
+              {
+                "placement_id": "reserve_15_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "rgb_state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_16_00",
+                "source": "policy",
+                "ms": 2900,
+                "decision": "A_x",
+                "mode": "rgb_state",
+                "label": "minus",
+                "predicted": "plus"
+              }
+            ],
+            "meets_recall_thresholds": true
+          }
+        },
+        "A_y": {
+          "state": {
+            "positions": 15,
+            "rows": 30,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 12,
+              "nominal": 15,
+              "plus": 2
+            },
+            "confusion": [
+              [
+                10.0,
+                0.0,
+                2.0
+              ],
+              [
+                0.0,
+                14.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0,
+                2.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.8333333333333334,
+              "nominal": 0.9666666666666667,
+              "plus": 1.0
+            },
+            "macro_recall": 0.9333333333333332,
+            "min_recall": 0.8333333333333334,
+            "parent_only": {
+              "minus": {
+                "n": 12,
+                "correct": 10
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 2,
+                "correct": 2
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "nominal",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_01_00",
+                "source": "policy",
+                "ms": 2500,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              },
+              {
+                "placement_id": "reserve_06_00",
+                "source": "policy",
+                "ms": 2100,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "plus"
+              }
+            ],
+            "meets_recall_thresholds": true
+          },
+          "rgb_state": {
+            "positions": 15,
+            "rows": 30,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 12,
+              "nominal": 15,
+              "plus": 2
+            },
+            "confusion": [
+              [
+                12.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.5,
+                14.5,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                2.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 0.9666666666666667,
+              "plus": 1.0
+            },
+            "macro_recall": 0.9888888888888889,
+            "min_recall": 0.9666666666666667,
+            "parent_only": {
+              "minus": {
+                "n": 12,
+                "correct": 12
+              },
+              "nominal": {
+                "n": 1,
+                "correct": 0
+              },
+              "plus": {
+                "n": 2,
+                "correct": 2
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "rgb_state",
+                "label": "nominal",
+                "predicted": "minus"
+              }
+            ],
+            "meets_recall_thresholds": true
+          }
+        },
+        "A_jaw": {
+          "state": {
+            "positions": 15,
+            "rows": 60,
+            "classes": [
+              "keep_open",
+              "reopen",
+              "close"
+            ],
+            "class_parents": {
+              "keep_open": 15,
+              "reopen": 15,
+              "close": 15
+            },
+            "confusion": [
+              [
+                14.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                13.0,
+                2.0
+              ],
+              [
+                0.0,
+                0.0,
+                15.0
+              ]
+            ],
+            "recall": {
+              "keep_open": 0.9333333333333333,
+              "reopen": 0.8666666666666667,
+              "close": 1.0
+            },
+            "macro_recall": 0.9333333333333332,
+            "min_recall": 0.8666666666666667,
+            "parent_only": {
+              "keep_open": {
+                "n": 0,
+                "correct": 0
+              },
+              "reopen": {
+                "n": 15,
+                "correct": 13
+              },
+              "close": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_00_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "reopen",
+                "predicted": "close"
+              },
+              {
+                "placement_id": "reserve_00_00",
+                "source": "expert",
+                "ms": 3050,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "keep_open",
+                "predicted": "close"
+              },
+              {
+                "placement_id": "reserve_01_00",
+                "source": "policy",
+                "ms": 2500,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "reopen",
+                "predicted": "close"
+              }
+            ],
+            "meets_recall_thresholds": true
+          },
+          "rgb_state": {
+            "positions": 15,
+            "rows": 60,
+            "classes": [
+              "keep_open",
+              "reopen",
+              "close"
+            ],
+            "class_parents": {
+              "keep_open": 15,
+              "reopen": 15,
+              "close": 15
+            },
+            "confusion": [
+              [
+                15.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                15.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                15.0
+              ]
+            ],
+            "recall": {
+              "keep_open": 1.0,
+              "reopen": 1.0,
+              "close": 1.0
+            },
+            "macro_recall": 1.0,
+            "min_recall": 1.0,
+            "parent_only": {
+              "keep_open": {
+                "n": 0,
+                "correct": 0
+              },
+              "reopen": {
+                "n": 15,
+                "correct": 15
+              },
+              "close": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "errors": [],
+            "meets_recall_thresholds": true
+          }
+        }
+      },
+      "overlap": {
+        "state": {
+          "all_correct": 7,
+          "misses": {
+            "reserve_00_00": [
+              "A_y",
+              "A_jaw"
+            ],
+            "reserve_01_00": [
+              "A_x",
+              "A_y",
+              "A_jaw"
+            ],
+            "reserve_06_00": [
+              "A_y"
+            ],
+            "reserve_12_00": [
+              "A_x"
+            ],
+            "reserve_14_00": [
+              "A_x"
+            ],
+            "reserve_15_00": [
+              "A_x"
+            ],
+            "reserve_16_00": [
+              "A_x"
+            ],
+            "reserve_19_00": [
+              "A_x"
+            ]
+          },
+          "both_axes_wrong": 1
+        },
+        "rgb_state": {
+          "all_correct": 12,
+          "misses": {
+            "reserve_00_00": [
+              "A_x",
+              "A_y"
+            ],
+            "reserve_15_00": [
+              "A_x"
+            ],
+            "reserve_16_00": [
+              "A_x"
+            ]
+          },
+          "both_axes_wrong": 1
+        }
+      }
+    },
+    ">84.5": {
+      "positions": 4,
+      "decisions": {
+        "A_x": {
+          "state": {
+            "positions": 4,
+            "rows": 8,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 3,
+              "nominal": 4,
+              "plus": 1
+            },
+            "confusion": [
+              [
+                1.0,
+                2.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "recall": {
+              "minus": 0.3333333333333333,
+              "nominal": 1.0,
+              "plus": 1.0
+            },
+            "macro_recall": 0.7777777777777777,
+            "min_recall": 0.3333333333333333,
+            "parent_only": {
+              "minus": {
+                "n": 3,
+                "correct": 1
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 1,
+                "correct": 1
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_03_00",
+                "source": "policy",
+                "ms": 2900,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "nominal"
+              },
+              {
+                "placement_id": "reserve_21_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_x",
+                "mode": "state",
+                "label": "minus",
+                "predicted": "nominal"
+              }
+            ],
+            "meets_recall_thresholds": false
+          },
+          "rgb_state": {
+            "positions": 4,
+            "rows": 8,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 3,
+              "nominal": 4,
+              "plus": 1
+            },
+            "confusion": [
+              [
+                3.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 1.0,
+              "plus": 1.0
+            },
+            "macro_recall": 1.0,
+            "min_recall": 1.0,
+            "parent_only": {
+              "minus": {
+                "n": 3,
+                "correct": 3
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 1,
+                "correct": 1
+              }
+            },
+            "errors": [],
+            "meets_recall_thresholds": true
+          }
+        },
+        "A_y": {
+          "state": {
+            "positions": 4,
+            "rows": 8,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 2,
+              "nominal": 4,
+              "plus": 2
+            },
+            "confusion": [
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 1.0,
+              "plus": 0.5
+            },
+            "macro_recall": 0.8333333333333334,
+            "min_recall": 0.5,
+            "parent_only": {
+              "minus": {
+                "n": 2,
+                "correct": 2
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 2,
+                "correct": 1
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_21_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "state",
+                "label": "plus",
+                "predicted": "nominal"
+              }
+            ],
+            "meets_recall_thresholds": false
+          },
+          "rgb_state": {
+            "positions": 4,
+            "rows": 8,
+            "classes": [
+              "minus",
+              "nominal",
+              "plus"
+            ],
+            "class_parents": {
+              "minus": 2,
+              "nominal": 4,
+              "plus": 2
+            },
+            "confusion": [
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "recall": {
+              "minus": 1.0,
+              "nominal": 1.0,
+              "plus": 0.5
+            },
+            "macro_recall": 0.8333333333333334,
+            "min_recall": 0.5,
+            "parent_only": {
+              "minus": {
+                "n": 2,
+                "correct": 2
+              },
+              "nominal": {
+                "n": 0,
+                "correct": 0
+              },
+              "plus": {
+                "n": 2,
+                "correct": 1
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_21_00",
+                "source": "policy",
+                "ms": 2700,
+                "decision": "A_y",
+                "mode": "rgb_state",
+                "label": "plus",
+                "predicted": "minus"
+              }
+            ],
+            "meets_recall_thresholds": false
+          }
+        },
+        "A_jaw": {
+          "state": {
+            "positions": 4,
+            "rows": 15,
+            "classes": [
+              "keep_open",
+              "reopen",
+              "close"
+            ],
+            "class_parents": {
+              "keep_open": 4,
+              "reopen": 0,
+              "close": 4
+            },
+            "confusion": [
+              [
+                3.5,
+                0.5,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "recall": {
+              "keep_open": 0.875,
+              "reopen": null,
+              "close": 1.0
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "keep_open": {
+                "n": 4,
+                "correct": 3
+              },
+              "reopen": {
+                "n": 0,
+                "correct": 0
+              },
+              "close": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "errors": [
+              {
+                "placement_id": "reserve_09_00",
+                "source": "policy",
+                "ms": 3100,
+                "decision": "A_jaw",
+                "mode": "state",
+                "label": "keep_open",
+                "predicted": "reopen"
+              }
+            ],
+            "meets_recall_thresholds": null
+          },
+          "rgb_state": {
+            "positions": 4,
+            "rows": 15,
+            "classes": [
+              "keep_open",
+              "reopen",
+              "close"
+            ],
+            "class_parents": {
+              "keep_open": 4,
+              "reopen": 0,
+              "close": 4
+            },
+            "confusion": [
+              [
+                4.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "recall": {
+              "keep_open": 1.0,
+              "reopen": null,
+              "close": 1.0
+            },
+            "macro_recall": null,
+            "min_recall": null,
+            "parent_only": {
+              "keep_open": {
+                "n": 4,
+                "correct": 4
+              },
+              "reopen": {
+                "n": 0,
+                "correct": 0
+              },
+              "close": {
+                "n": 0,
+                "correct": 0
+              }
+            },
+            "errors": [],
+            "meets_recall_thresholds": null
+          }
+        }
+      },
+      "overlap": {
+        "state": {
+          "all_correct": 1,
+          "misses": {
+            "reserve_03_00": [
+              "A_x"
+            ],
+            "reserve_09_00": [
+              "A_jaw"
+            ],
+            "reserve_21_00": [
+              "A_x",
+              "A_y"
+            ]
+          },
+          "both_axes_wrong": 1
+        },
+        "rgb_state": {
+          "all_correct": 3,
+          "misses": {
+            "reserve_21_00": [
+              "A_y"
+            ]
+          },
+          "both_axes_wrong": 0
+        }
+      }
+    }
+  },
+  "predictions": [
+    {
+      "placement_id": "reserve_00_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "policy",
+      "ms": 1900,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "policy",
+      "ms": 5500,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 2450,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_x",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "policy",
+      "ms": 1900,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "policy",
+      "ms": 5500,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 2450,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_x",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "policy",
+      "ms": 1900,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "policy",
+      "ms": 5500,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 2450,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "plus",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_y",
+      "mode": "state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "policy",
+      "ms": 1900,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "policy",
+      "ms": 5500,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "plus"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 2450,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "minus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "plus",
+      "predicted": "minus"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_y",
+      "mode": "rgb_state",
+      "label": "nominal",
+      "predicted": "nominal"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 3900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "policy",
+      "ms": 1900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 3700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 3900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 3900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "policy",
+      "ms": 5500,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 2450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3750,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 3650,
+      "decision": "A_jaw",
+      "mode": "state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_00_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_01_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_03_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_05_00",
+      "source": "expert",
+      "ms": 3900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_06_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_07_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "policy",
+      "ms": 1900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_08_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_09_00",
+      "source": "expert",
+      "ms": 3700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "policy",
+      "ms": 3100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_10_00",
+      "source": "expert",
+      "ms": 3900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "policy",
+      "ms": 2500,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 2800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_11_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_12_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_13_00",
+      "source": "expert",
+      "ms": 3900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_14_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 2650,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_15_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_16_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "policy",
+      "ms": 2100,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 2600,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_18_00",
+      "source": "expert",
+      "ms": 3850,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "policy",
+      "ms": 5500,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "reopen",
+      "predicted": "reopen"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 2450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_19_00",
+      "source": "expert",
+      "ms": 3800,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "policy",
+      "ms": 2900,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3050,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_20_00",
+      "source": "expert",
+      "ms": 3750,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "policy",
+      "ms": 2700,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 2750,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "keep_open",
+      "predicted": "keep_open"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 3450,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    },
+    {
+      "placement_id": "reserve_21_00",
+      "source": "expert",
+      "ms": 3650,
+      "decision": "A_jaw",
+      "mode": "rgb_state",
+      "label": "close",
+      "predicted": "close"
+    }
+  ]
+}

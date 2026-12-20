@@ -1,0 +1,44 @@
+{
+  "approved": 0,
+  "matched": 0,
+  "approved_tokens": 0,
+  "max_replacements_per_80": 16,
+  "max_fraction": 0.2,
+  "max_uses_per_pair_per_pass": 1,
+  "cp6_ready": false,
+  "optimizer_steps": 0,
+  "attempts": 50,
+  "parents": 50,
+  "physical": 48,
+  "readback": 48,
+  "recoveries": 43,
+  "eligible": 0,
+  "by_type": {
+    "A": 40,
+    "B": 7,
+    "C": 1
+  },
+  "diagnostic_matches": 3066,
+  "evidence": {
+    "source.json": "0c3428dcd90d15c672746a0ca5ecf8669b5d0df34f9120c2f208ad3a6da54704",
+    "rules.json": "000f30e862959efdf4addac76e076f240903e974ec50140e0ea6a859507eb3b9",
+    "candidates.jsonl": "20d7e26da75b4eb20f663e3f1ba7aa6907f6ccbe08f901d924e37026e7b0c966",
+    "attempts.jsonl": "5117cfc16d0fc41f7e28d3e53eb114cc60f6eef04d2964519e53eba68309901a",
+    "physical.jsonl": "043bacddc3213921f27a7c7b5482a27c6472b2d8963568b598b0b2c3354b4f83",
+    "diagnostics/observe/results.json": "ec30361a54b46a6ea54ea4a872c073f9950214f0b5c9190e0ae4f919416078e0",
+    "diagnostics/selection.json": "05d41272eab5b92c0dac6c866c769810bc7c9db71dcd65a96c795fb81091b53b",
+    "diagnostics/paired_controls.jsonl": "135458b7ce2973f16db1b681164b5c56da707d0053c0c7d5a8938a7cf7736154",
+    "diagnostic_replay.json": "0c9d5789548248a6249ff80667cce0647780f9437c2133980e4cc4183abdca83",
+    "diagnostic/verification.json": "e456813ca352aae5acd6a1ea55152e09629455fa45d35189f17de02321505cce",
+    "approved.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matched_anchors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "code": {
+    "cp5_plan.py": "eb4ea9efbeb73e1abdb713f465be6a0d67baa66856896f2467c4198f46b1a812",
+    "cp5_branches.py": "defcaa992bce562679aca5520bbddfd02583a99f0d6420b8ce9e441aed7a8d5b",
+    "cp5_sources.py": "2ede40168d33a086ab34211fdcd6158479af39bcf2fcbbd7d3caa7354d28b641",
+    "cp5_export.py": "859451a01db94ce9a8facb8caf648b73ce3e3be2fd8c0432253421369c7cfef7",
+    "cp5_observe.py": "d3aae6d75ca084845c44ec9672abf3fc9e9b7ed86b1eaeddd043f944cdad3639",
+    "cp5_quality.py": "446d31ab73da5f84c53c5b85f316bcdf4ca9cfc4ed070c4729c2b900a4aa7a90"
+  }
+}
